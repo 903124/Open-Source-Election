@@ -16580,17 +16580,17 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Maryland,MD,State Senate,18,general,Jeff Waldstreicher,Democratic,40783.0,97.68,True,True
 2026,Maryland,MD,State Senate,19,general,Benjamin F. Kramer,Democratic,37702.0,97.18,True,True
 2026,Maryland,MD,State Senate,20,general,William C. Smith Jr.,Democratic,39929.0,98.79,True,True
-2026,Maryland,MD,State Senate,21,general,James Rosapepe,Democratic,,,True,True
-2026,Maryland,MD,State Senate,21,general,Lee Havis,Republican,,,False,False
-2026,Maryland,MD,State Senate,22,general,Alonzo T. Washington,Democratic,,,True,True
-2026,Maryland,MD,State Senate,22,general,Jim Wass,Republican,,,False,False
-2026,Maryland,MD,State Senate,23,general,Ron Watson,Democratic,,,True,True
-2026,Maryland,MD,State Senate,23,general,James A. T. Amah,Republican,,,False,False
-2026,Maryland,MD,State Senate,24,general,Tiffany T. Alston,Democratic,,,True,False
-2026,Maryland,MD,State Senate,25,general,Nick Charles,Democratic,,,True,True
-2026,Maryland,MD,State Senate,26,general,C. Anthony Muse,Democratic,,,True,True
-2026,Maryland,MD,State Senate,27,general,Kevin Harris,Democratic,,,True,True
-2026,Maryland,MD,State Senate,27,general,Al Larsen,Republican,,,False,False
+2026,Maryland,MD,State Senate,21,general,James Rosapepe,Democratic,32065.0,84.79,True,True
+2026,Maryland,MD,State Senate,21,general,Lee Havis,Republican,5672.0,15.0,False,False
+2026,Maryland,MD,State Senate,22,general,Alonzo T. Washington,Democratic,30692.0,92.61,True,True
+2026,Maryland,MD,State Senate,22,general,Jim Wass,Republican,2363.0,7.13,False,False
+2026,Maryland,MD,State Senate,23,general,Ron Watson,Democratic,52441.0,90.59,True,True
+2026,Maryland,MD,State Senate,23,general,James A. T. Amah,Republican,5137.0,8.87,False,False
+2026,Maryland,MD,State Senate,24,general,Tiffany T. Alston,Democratic,42990.0,98.81,True,False
+2026,Maryland,MD,State Senate,25,general,Nick Charles,Democratic,46536.0,99.28,True,True
+2026,Maryland,MD,State Senate,26,general,C. Anthony Muse,Democratic,42485.0,98.93,True,True
+2026,Maryland,MD,State Senate,27,general,Kevin Harris,Democratic,39356.0,66.72,True,True
+2026,Maryland,MD,State Senate,27,general,Al Larsen,Republican,19558.0,33.16,False,False
 2026,Maryland,MD,State Senate,28,general,C. T. Wilson,Democratic,48477.0,97.02,True,False
 2026,Maryland,MD,State Senate,29,general,Jack Bailey,Republican,27655.0,54.44,True,True
 2026,Maryland,MD,State Senate,29,general,Chuck Borges,Democratic,23103.0,45.48,False,False
@@ -16623,7 +16623,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Maryland,MD,State Senate,45,general,Cory McCray,Democratic,31912.0,99.04,True,True
 2026,Maryland,MD,State Senate,46,general,Bill Ferguson,Democratic,30475.0,87.67,True,True
 2026,Maryland,MD,State Senate,46,general,Emmanuel Digman,Republican,4065.0,11.69,False,False
-2026,Maryland,MD,State Senate,47,general,Malcolm Augustine,Democratic,,,True,True
+2026,Maryland,MD,State Senate,47,general,Malcolm Augustine,Democratic,23338.0,98.83,True,True
 2026,Michigan,MI,State Senate,35,general,Chedrick Greene,Democratic,104891.0,55.56,True,True
 2026,Michigan,MI,State Senate,35,general,Jason Tunney,Republican,77295.0,42.95,False,False
 2026,Michigan,MI,State Senate,35,general,Ali Sledz,Libertarian,1058.0,1.7,False,False
@@ -16945,6 +16945,26 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Nebraska,NE,State Senate,48,general,Jessica Landers,Republican,880.0,18.8,True,False
 2026,Nebraska,NE,State Senate,48,general,Kurt Zadina,Republican,516.0,11.03,False,False
 2026,Nebraska,NE,State Senate,48,general,Sam Landers,Nonpartisan,417.0,8.91,False,False
+2026,Nevada,NV,State Senate,2,general,Edgar Flores,,,,True,False
+2026,Nevada,NV,State Senate,8,general,Marilyn Dondero Loop,,,,True,False
+2026,Nevada,NV,State Senate,8,general,"George E. Harris (Republican) 42.64% (22,679)",,,,False,False
+2026,Nevada,NV,State Senate,9,general,Melanie Scheible,,,,True,False
+2026,Nevada,NV,State Senate,9,general,"Maria Thompson (Republican) 37.48% (17,605)",,,,False,False
+2026,Nevada,NV,State Senate,10,general,Fabian Doñate,,,,True,False
+2026,Nevada,NV,State Senate,12,general,Julie Pazina,,,,True,False
+2026,Nevada,NV,State Senate,12,general,"Rafael Arroyo (Republican) 39.87% (20,871)",,,,False,False
+2026,Nevada,NV,State Senate,13,general,Skip Daly,,,,True,False
+2026,Nevada,NV,State Senate,13,general,"Matthew R. Buehler (Republican) 27.40% (11,377)",,,,False,False
+2026,Nevada,NV,State Senate,13,general,"Charlene Young (Independent American) 3.83% (1,592)",,,,False,False
+2026,Nevada,NV,State Senate,14,general,Ira Hansen,,,,True,False
+2026,Nevada,NV,State Senate,16,general,Lisa Krasner,,,,True,False
+2026,Nevada,NV,State Senate,16,general,"Chrystal L. Roll (Democratic) 46.14% (34,564)",,,,False,False
+2026,Nevada,NV,State Senate,17,general,Robin Titus,,,,True,False
+2026,Nevada,NV,State Senate,17,general,"Lynne Ballatore (Democratic) 31.14% (20,482)",,,,False,False
+2026,Nevada,NV,State Senate,20,general,Danielle Gallant,,,,True,False
+2026,Nevada,NV,State Senate,20,general,"Calvin Sandoval (Democratic) 43.60% (32,308)",,,,False,False
+2026,Nevada,NV,State Senate,21,general,James Ohrenschall,,,,True,False
+2026,Nevada,NV,State Senate,21,general,"Al Rojas (Republican) 33.69% (13,259)",,,,False,False
 2026,New Hampshire,NH,State Senate,1,general,David Rochefort,Republican,12987.0,53.32,True,True
 2026,New Hampshire,NH,State Senate,1,general,Cathleen Fountain,Democratic,11361.0,46.65,False,False
 2026,New Hampshire,NH,State Senate,2,general,Kurt Webber,Democratic,14563.0,52.12,True,False
@@ -17482,16 +17502,16 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Utah,UT,State Senate,6,general,Tami Tran,Republican,18430.0,56.0,True,False
 2026,Utah,UT,State Senate,6,general,Jared Neal,Democratic,11723.0,36.0,False,False
 2026,Utah,UT,State Senate,6,general,Josh Smith,Forward,2383.0,7.3,False,False
-2026,Utah,UT,State Senate,7,general,Stephanie Hollist,Republican,,,True,False
-2026,Utah,UT,State Senate,7,general,Garret Rushforth,Democratic,,,False,False
-2026,Utah,UT,State Senate,7,general,Jeffrey Ostler,Constitution,,,False,False
-2026,Utah,UT,State Senate,9,general,Jen Plumb,Democratic,,,True,False
-2026,Utah,UT,State Senate,9,general,Thaddeus A. Evans,Republican,,,False,False
-2026,Utah,UT,State Senate,9,general,J. Lowry Snow,Forward,,,False,False
+2026,Utah,UT,State Senate,7,general,Stephanie Hollist,Republican,22765.0,56.8,True,False
+2026,Utah,UT,State Senate,7,general,Garret Rushforth,Democratic,15158.0,37.8,False,False
+2026,Utah,UT,State Senate,7,general,Jeffrey Ostler,Constitution,2128.0,5.3,False,False
+2026,Utah,UT,State Senate,9,general,Jen Plumb,Democratic,34404.0,84.64,True,False
+2026,Utah,UT,State Senate,9,general,Thaddeus A. Evans,Republican,5059.0,12.45,False,False
+2026,Utah,UT,State Senate,9,general,J. Lowry Snow,Forward,1185.0,2.92,False,False
 2026,Utah,UT,State Senate,11,general,Brooks Benson,Republican,16358.0,50.19,True,False
 2026,Utah,UT,State Senate,11,general,Emily Buss,Forward,16236.0,49.81,False,True
-2026,Utah,UT,State Senate,12,general,Karen Kwan,Democratic,,,True,False
-2026,Utah,UT,State Senate,12,general,Deidre Tyler,Republican,,,False,False
+2026,Utah,UT,State Senate,12,general,Karen Kwan,Democratic,17592.0,68.89,True,False
+2026,Utah,UT,State Senate,12,general,Deidre Tyler,Republican,7944.0,31.11,False,False
 2026,Utah,UT,State Senate,13,general,Silvia Catten,Democratic,,,True,False
 2026,Utah,UT,State Senate,13,general,Ryan L. Mahoney,Republican,,,False,False
 2026,Utah,UT,State Senate,13,general,Colin Smith,Forward,,,False,False
