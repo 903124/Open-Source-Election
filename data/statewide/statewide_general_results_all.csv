@@ -4991,10 +4991,10 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Alabama,AL,governor,2026 Alabama gubernatorial election,Candidate,Doug Jones,Democratic,806868,47.87,False,False,2026 Alabama gubernatorial election
 2026,Alabama,AL,governor,2026 Alabama gubernatorial election,Write-in,,,5924,0.35,False,False,2026 Alabama gubernatorial election
 2026,Alabama,AL,governor,2026 Alabama gubernatorial election,Total,,,1685702,100.0,False,False,2026 Alabama gubernatorial election
-2026,Alaska,AK,governor,2026 Alaska gubernatorial election,Winning,Jonathan Kreiss-Tomkins Zac Johnson,Democratic,145546,51.09,True,False,2026 Alaska gubernatorial election
-2026,Alaska,AK,governor,2026 Alaska gubernatorial election,Candidate,Bernadette Wilson Mike Shower,Republican,79363,27.86,False,False,2026 Alaska gubernatorial election
-2026,Alaska,AK,governor,2026 Alaska gubernatorial election,Candidate,Dave Bronson Josh Church,Republican,38785,13.61,False,False,2026 Alaska gubernatorial election
-2026,Alaska,AK,governor,2026 Alaska gubernatorial election,Candidate,Treg Taylor Candice English,Republican,20383,7.15,False,False,2026 Alaska gubernatorial election
+2026,Alaska,AK,governor,2026 Alaska gubernatorial election,Winning,Jonathan Kreiss-Tomkins,Democratic,145546,51.09,True,False,2026 Alaska gubernatorial election
+2026,Alaska,AK,governor,2026 Alaska gubernatorial election,Candidate,Bernadette Wilson,Republican,79363,27.86,False,False,2026 Alaska gubernatorial election
+2026,Alaska,AK,governor,2026 Alaska gubernatorial election,Candidate,Dave Bronson,Republican,38785,13.61,False,False,2026 Alaska gubernatorial election
+2026,Alaska,AK,governor,2026 Alaska gubernatorial election,Candidate,Treg Taylor,Republican,20383,7.15,False,False,2026 Alaska gubernatorial election
 2026,Alaska,AK,governor,2026 Alaska gubernatorial election,Write-in,,,828,0.29,False,False,2026 Alaska gubernatorial election
 2026,Alaska,AK,governor,2026 Alaska gubernatorial election,Total,,,284905,100.0,False,False,2026 Alaska gubernatorial election
 2026,Arizona,AZ,attorney general,2026 Arizona Attorney General election,Winning,Kris Mayes,Democratic,1414242,55.49,True,True,2026 Arizona Attorney General election
@@ -5025,12 +5025,12 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Arizona,AZ,superintendent of public instruction,2026 Arizona Superintendent of Public Instruction election,Candidate,Kimberly Yee,Republican,1180320,46.66,False,False,2026 Arizona Superintendent of Public Instruction election
 2026,Arizona,AZ,superintendent of public instruction,2026 Arizona Superintendent of Public Instruction election,Write-in,,,2985,0.12,False,False,2026 Arizona Superintendent of Public Instruction election
 2026,Arizona,AZ,superintendent of public instruction,2026 Arizona Superintendent of Public Instruction election,Total,,,2529438,100.0,False,False,2026 Arizona Superintendent of Public Instruction election
-2026,Arizona,AZ,governor,2026 Arizona gubernatorial election,Winning,Katie Hobbs,Democratic,1434824,55.63,True,True,2026 Arizona gubernatorial election
-2026,Arizona,AZ,governor,2026 Arizona gubernatorial election,Candidate,Andy Biggs,Republican,1094393,42.43,False,False,2026 Arizona gubernatorial election
+2026,Arizona,AZ,governor,2026 Arizona gubernatorial election,Winning,Katie Hobbs,Democratic,1434824,55.67,True,True,2026 Arizona gubernatorial election
+2026,Arizona,AZ,governor,2026 Arizona gubernatorial election,Candidate,Andy Biggs,Republican,1094393,42.46,False,False,2026 Arizona gubernatorial election
 2026,Arizona,AZ,governor,2026 Arizona gubernatorial election,Candidate,Risa Lombardo,Green,24644,0.96,False,False,2026 Arizona gubernatorial election
 2026,Arizona,AZ,governor,2026 Arizona gubernatorial election,Candidate,Teri Ann Hourihan,Labels,23520,0.91,False,False,2026 Arizona gubernatorial election
-2026,Arizona,AZ,governor,2026 Arizona gubernatorial election,Write-in,,,1766,0.07,False,False,2026 Arizona gubernatorial election
-2026,Arizona,AZ,governor,2026 Arizona gubernatorial election,Total,,,2579147,100.0,False,False,2026 Arizona gubernatorial election
+2026,Arizona,AZ,governor,2026 Arizona gubernatorial election,Write-in,,,29,0.0,False,False,2026 Arizona gubernatorial election
+2026,Arizona,AZ,governor,2026 Arizona gubernatorial election,Total,,,2577410,100.0,False,False,2026 Arizona gubernatorial election
 2026,Arkansas,AR,attorney general,2026 Arkansas Attorney General election,Winning,Tim Griffin,Republican,684321,100.0,True,True,2026 Arkansas Attorney General election
 2026,Arkansas,AR,attorney general,2026 Arkansas Attorney General election,Total,,,684321,100.0,False,False,2026 Arkansas Attorney General election
 2026,Arkansas,AR,land commissioner,2026 Arkansas Commissioner of State Lands election,Winning,Cole Jester,Republican,528090,64.04,True,False,2026 Arkansas Commissioner of State Lands election
@@ -5047,16 +5047,16 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Arkansas,AR,judicial,"Position 3 – 2026 Arkansas Supreme Court election, position 3",Winning,Nicholas Bronni,,217332,54.71,True,True,2026 Arkansas Supreme Court election
 2026,Arkansas,AR,judicial,"Position 3 – 2026 Arkansas Supreme Court election, position 3",Candidate,John Adams,,179940,45.29,False,False,2026 Arkansas Supreme Court election
 2026,Arkansas,AR,judicial,"Position 3 – 2026 Arkansas Supreme Court election, position 3",Total,,,397272,100.0,False,False,2026 Arkansas Supreme Court election
-2026,Arkansas,AR,governor,2026 Arkansas gubernatorial election,Winning,Sarah Huckabee Sanders,Republican,477996,53.82,True,False,2026 Arkansas gubernatorial election
+2026,Arkansas,AR,governor,2026 Arkansas gubernatorial election,Winning,Sarah Huckabee Sanders,Republican,477996,53.82,True,True,2026 Arkansas gubernatorial election
 2026,Arkansas,AR,governor,2026 Arkansas gubernatorial election,Candidate,Fredrick Love,Democratic,343057,38.63,False,False,2026 Arkansas gubernatorial election
 2026,Arkansas,AR,governor,2026 Arkansas gubernatorial election,Candidate,Colt Shelby,Libertarian,67025,7.55,False,False,2026 Arkansas gubernatorial election
 2026,Arkansas,AR,governor,2026 Arkansas gubernatorial election,Total,,,888078,100.0,False,False,2026 Arkansas gubernatorial election
 2026,California,CA,attorney general,2026 California Attorney General election,Winning,Rob Bonta,Democratic,8578434,65.52,True,True,2026 California Attorney General election
 2026,California,CA,attorney general,2026 California Attorney General election,Candidate,Michael Gates,Republican,4515290,34.48,False,False,2026 California Attorney General election
 2026,California,CA,attorney general,2026 California Attorney General election,Total,,,13093724,100.0,False,False,2026 California Attorney General election
-2026,California,CA,insurance commissioner,2026 California Insurance Commissioner election,Winning,Jane Kim,Democratic,6197784,54.34,True,False,2026 California Insurance Commissioner election
-2026,California,CA,insurance commissioner,2026 California Insurance Commissioner election,Candidate,Ben Allen,Democratic,5206904,45.66,False,False,2026 California Insurance Commissioner election
-2026,California,CA,insurance commissioner,2026 California Insurance Commissioner election,Total,,,11404688,100.0,False,False,2026 California Insurance Commissioner election
+2026,California,CA,insurance commissioner,2026 California Insurance Commissioner election,Winning,Jane Kim,Democratic,6199076,54.35,True,False,2026 California Insurance Commissioner election
+2026,California,CA,insurance commissioner,2026 California Insurance Commissioner election,Candidate,Ben Allen,Democratic,5207806,45.65,False,False,2026 California Insurance Commissioner election
+2026,California,CA,insurance commissioner,2026 California Insurance Commissioner election,Total,,,11406882,100.0,False,False,2026 California Insurance Commissioner election
 2026,California,CA,secretary of state,2026 California Secretary of State election,Winning,Shirley Weber,Democratic,8729004,66.6,True,True,2026 California Secretary of State election
 2026,California,CA,secretary of state,2026 California Secretary of State election,Candidate,Donald P. Wagner,Republican,4378060,33.4,False,False,2026 California Secretary of State election
 2026,California,CA,secretary of state,2026 California Secretary of State election,Total,,,13107064,100.0,False,False,2026 California Secretary of State election
@@ -5117,8 +5117,8 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Connecticut,CT,governor,2026 Connecticut gubernatorial election,Winning,Ned Lamont,Total,772249,59.56,True,True,2026 Connecticut gubernatorial election
 2026,Connecticut,CT,governor,2026 Connecticut gubernatorial election,Candidate,Ned Lamont,Democratic,742429,57.26,False,False,2026 Connecticut gubernatorial election
 2026,Connecticut,CT,governor,2026 Connecticut gubernatorial election,Candidate,Ryan Fazio,Republican,496466,38.29,False,False,2026 Connecticut gubernatorial election
-2026,Connecticut,CT,governor,2026 Connecticut gubernatorial election,Write-in,,,64,0.01,False,False,2026 Connecticut gubernatorial election
-2026,Connecticut,CT,governor,2026 Connecticut gubernatorial election,Total,,,1296546,100.0,False,False,2026 Connecticut gubernatorial election
+2026,Connecticut,CT,governor,2026 Connecticut gubernatorial election,Write-in,,,65,0.01,False,False,2026 Connecticut gubernatorial election
+2026,Connecticut,CT,governor,2026 Connecticut gubernatorial election,Total,,,1296547,100.0,False,False,2026 Connecticut gubernatorial election
 2026,Delaware,DE,attorney general,2026 Delaware Attorney General general election,Winning,Kathy Jennings,Democratic,240626,63.63,True,True,2026 Delaware Attorney General election
 2026,Delaware,DE,attorney general,2026 Delaware Attorney General general election,Candidate,David C. Graham,Republican,137516,36.37,False,False,2026 Delaware Attorney General election
 2026,Delaware,DE,attorney general,2026 Delaware Attorney General general election,Total,,,378142,100.0,False,False,2026 Delaware Attorney General election
@@ -5334,7 +5334,7 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Maine,ME,governor,2026 Maine gubernatorial election,Winning,Hannah Pingree,Democratic,391364,54.17,True,False,2026 Maine gubernatorial election
 2026,Maine,ME,governor,2026 Maine gubernatorial election,Candidate,Robert B. Charles,Republican,272710,37.75,False,False,2026 Maine gubernatorial election
 2026,Maine,ME,governor,2026 Maine gubernatorial election,Candidate,Rick Bennett,Independent,58241,8.06,False,False,2026 Maine gubernatorial election
-2026,Maine,ME,governor,2026 Maine gubernatorial election,Write-in,,,109,0.04,False,False,2026 Maine gubernatorial election
+2026,Maine,ME,governor,2026 Maine gubernatorial election,Write-in,,,109,0.02,False,False,2026 Maine gubernatorial election
 2026,Maine,ME,governor,2026 Maine gubernatorial election,Total,,,722424,100.0,False,False,2026 Maine gubernatorial election
 2026,Maryland,MD,attorney general,2026 Maryland Attorney General election,Winning,Anthony Brown,Democratic,1567988,69.83,True,True,2026 Maryland Attorney General election
 2026,Maryland,MD,attorney general,2026 Maryland Attorney General election,Candidate,James B. Rutledge III,Republican,675150,30.07,False,False,2026 Maryland Attorney General election
@@ -5344,12 +5344,12 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Maryland,MD,state auditor,2026 Maryland Comptroller election,Candidate,Sonya Dunn,Republican,672736,30.18,False,False,2026 Maryland Comptroller election
 2026,Maryland,MD,state auditor,2026 Maryland Comptroller election,Write-in,,,2198,0.1,False,False,2026 Maryland Comptroller election
 2026,Maryland,MD,state auditor,2026 Maryland Comptroller election,Total,,,2229243,100.0,False,False,2026 Maryland Comptroller election
-2026,Maryland,MD,governor,2026 Maryland gubernatorial election,Winning,Wes Moore,Democratic,1477864,65.38,True,True,2026 Maryland gubernatorial election
-2026,Maryland,MD,governor,2026 Maryland gubernatorial election,Candidate,Dan Cox,Republican,684053,30.26,False,False,2026 Maryland gubernatorial election
+2026,Maryland,MD,governor,2026 Maryland gubernatorial election,Winning,Wes Moore,Democratic,1477881,65.38,True,True,2026 Maryland gubernatorial election
+2026,Maryland,MD,governor,2026 Maryland gubernatorial election,Candidate,Dan Cox,Republican,684056,30.26,False,False,2026 Maryland gubernatorial election
 2026,Maryland,MD,governor,2026 Maryland gubernatorial election,Candidate,Andy Ellis,Green,48826,2.16,False,False,2026 Maryland gubernatorial election
 2026,Maryland,MD,governor,2026 Maryland gubernatorial election,Candidate,Cathy White,Class,43863,1.94,False,False,2026 Maryland gubernatorial election
 2026,Maryland,MD,governor,2026 Maryland gubernatorial election,Write-in,,,5979,0.26,False,False,2026 Maryland gubernatorial election
-2026,Maryland,MD,governor,2026 Maryland gubernatorial election,Total,,,2260585,100.0,False,False,2026 Maryland gubernatorial election
+2026,Maryland,MD,governor,2026 Maryland gubernatorial election,Total,,,2260605,100.0,False,False,2026 Maryland gubernatorial election
 2026,Massachusetts,MA,attorney general,2026 Massachusetts Attorney General election,Winning,Andrea Campbell,Democratic,1758655,65.89,True,True,2026 Massachusetts Attorney General election
 2026,Massachusetts,MA,attorney general,2026 Massachusetts Attorney General election,Candidate,Michael Walsh,Republican,907846,34.02,False,False,2026 Massachusetts Attorney General election
 2026,Massachusetts,MA,attorney general,2026 Massachusetts Attorney General election,Write-in,,,2420,0.09,False,False,2026 Massachusetts Attorney General election

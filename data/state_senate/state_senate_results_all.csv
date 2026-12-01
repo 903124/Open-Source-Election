@@ -16586,9 +16586,9 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Maryland,MD,State Senate,22,general,Jim Wass,Republican,2363.0,7.13,False,False
 2026,Maryland,MD,State Senate,23,general,Ron Watson,Democratic,52441.0,90.59,True,True
 2026,Maryland,MD,State Senate,23,general,James A. T. Amah,Republican,5137.0,8.87,False,False
-2026,Maryland,MD,State Senate,24,general,Tiffany T. Alston,Democratic,42990.0,98.81,True,False
+2026,Maryland,MD,State Senate,24,general,Tiffany T. Alston,Democratic,42993.0,98.81,True,False
 2026,Maryland,MD,State Senate,25,general,Nick Charles,Democratic,46536.0,99.28,True,True
-2026,Maryland,MD,State Senate,26,general,C. Anthony Muse,Democratic,42485.0,98.93,True,True
+2026,Maryland,MD,State Senate,26,general,C. Anthony Muse,Democratic,42496.0,98.93,True,True
 2026,Maryland,MD,State Senate,27,general,Kevin Harris,Democratic,39356.0,66.72,True,True
 2026,Maryland,MD,State Senate,27,general,Al Larsen,Republican,19558.0,33.16,False,False
 2026,Maryland,MD,State Senate,28,general,C. T. Wilson,Democratic,48477.0,97.02,True,False
@@ -17621,8 +17621,8 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Washington,WA,State Senate,48,general,Vandana Slatter,Democratic,36758.0,96.77,True,True
 2026,West Virginia,WV,State Senate,1,general,Laura Chapman,Republican,,,True,True
 2026,West Virginia,WV,State Senate,1,general,Shawn Fluharty,Democratic,,,False,False
-2026,West Virginia,WV,State Senate,2,general,Toby Heaney,Republican,,,True,False
-2026,West Virginia,WV,State Senate,2,general,Chris Claypole,Democratic,,,False,False
+2026,West Virginia,WV,State Senate,2,general,Toby Heaney,Republican,15397.0,57.0,True,False
+2026,West Virginia,WV,State Senate,2,general,Chris Claypole,Democratic,11628.0,43.0,False,False
 2026,West Virginia,WV,State Senate,3,general,Mike Azinger,Republican,,,True,True
 2026,West Virginia,WV,State Senate,3,general,Caci Petrehn,Democratic,,,False,False
 2026,West Virginia,WV,State Senate,4,general,Eric Tarr,Republican,,,True,True
@@ -17634,8 +17634,8 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,West Virginia,WV,State Senate,7,general,Zack Maynard,Republican,,,True,True
 2026,West Virginia,WV,State Senate,7,general,Cynthia Brake,Democratic,,,False,False
 2026,West Virginia,WV,State Senate,7,general,Shawn M. Legg,Independent,,,False,False
-2026,West Virginia,WV,State Senate,8,general,Lance V. Wheeler,Republican,,,True,False
-2026,West Virginia,WV,State Senate,8,general,Kim Hundley,Democratic,,,False,False
+2026,West Virginia,WV,State Senate,8,general,Lance Wheeler,Republican,12587.0,51.3,True,False
+2026,West Virginia,WV,State Senate,8,general,Kim Hundley,Democratic,11929.0,48.7,False,False
 2026,West Virginia,WV,State Senate,9,general,Rollan Roberts,Republican,,,True,True
 2026,West Virginia,WV,State Senate,9,general,Christy Cardwell,Democratic,,,False,False
 2026,West Virginia,WV,State Senate,10,general,Vince Deeds,Republican,,,True,True

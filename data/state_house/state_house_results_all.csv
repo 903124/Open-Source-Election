@@ -43956,8 +43956,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Alaska,AK,State House,36,general,Crystal Jones,Independent,3180.0,41.4,False,False
 2026,Alaska,AK,State House,40,general,Robyn Niayuq Frier,Democratic,1675.0,59.6,True,True
 2026,Alaska,AK,State House,40,general,Saima Chase,Democratic,1099.0,39.1,False,False
-2026,Alaska,AK,State House,24,general,Ken McCarty,Republican,,,True,False
-2026,Alaska,AK,State House,28,general,Stephen Wright,Republican,,,True,False
+2026,Alaska,AK,State House,24,general,',Republican,,,True,False
 2026,Alaska,AK,State House,30,general,Doug Massie,Republican,,,True,False
 2026,Alaska,AK,State House,37,general,†,Democratic,,,True,False
 2026,Arizona,AZ,State House,1,general,Selina Bliss,Republican,,,True,False
@@ -44113,8 +44112,8 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,California,CA,State House,10,general,Vinaya Singh,Republican,41351.0,26.0,False,False
 2026,California,CA,State House,11,general,Lori Wilson,Democratic,111482.0,64.9,True,True
 2026,California,CA,State House,11,general,Jenny Leilani Callison,No party preference,60151.0,35.1,False,False
-2026,California,CA,State House,12,general,Jackie Elward,Democratic,111415.0,56.5,True,False
-2026,California,CA,State House,12,general,Eric Lucan,Democratic,85963.0,43.5,False,False
+2026,California,CA,State House,12,general,Jackie Elward,Democratic,112880.0,56.5,True,False
+2026,California,CA,State House,12,general,Eric Lucan,Democratic,86768.0,43.5,False,False
 2026,California,CA,State House,13,general,Rhodesia Ransom,Democratic,79506.0,67.0,True,True
 2026,California,CA,State House,13,general,Tom Patti,Republican,39076.0,33.0,False,False
 2026,California,CA,State House,14,general,Buffy Wicks,Democratic,137255.0,78.3,True,True
@@ -44983,41 +44982,41 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Hawaii,HI,State House,14,general,Pāʻele Kiakona,Green,2991.0,42.1,True,False
 2026,Hawaii,HI,State House,14,general,Sne Patel,Democratic,2884.0,40.6,False,False
 2026,Hawaii,HI,State House,14,general,Elle Cochran,Republican,1236.0,17.4,False,True
-2026,Idaho,ID,State House,1,general,TBD,Republican,,,True,False
-2026,Idaho,ID,State House,2,general,TBD,Republican,,,True,False
-2026,Idaho,ID,State House,3,general,TBD,Republican,,,True,False
-2026,Idaho,ID,State House,4,general,TBD,Republican,,,True,False
-2026,Idaho,ID,State House,5,general,TBD,Republican,,,True,False
-2026,Idaho,ID,State House,6,general,TBD,Republican,,,True,False
-2026,Idaho,ID,State House,7,general,TBD,Republican,,,True,False
-2026,Idaho,ID,State House,8,general,TBD,Republican,,,True,False
+2026,Idaho,ID,State House,1,general,A,Republican,,,True,False
+2026,Idaho,ID,State House,2,general,A,Republican,,,True,False
+2026,Idaho,ID,State House,3,general,A,Republican,,,True,False
+2026,Idaho,ID,State House,4,general,A,Republican,,,True,False
+2026,Idaho,ID,State House,5,general,A,Republican,,,True,False
+2026,Idaho,ID,State House,6,general,A,Republican,,,True,False
+2026,Idaho,ID,State House,7,general,A,Republican,,,True,False
+2026,Idaho,ID,State House,8,general,A,Republican,,,True,False
 2026,Idaho,ID,State House,9,general,A,Republican,,,True,False
-2026,Idaho,ID,State House,10,general,TBD,Republican,,,True,False
+2026,Idaho,ID,State House,10,general,A,Republican,,,True,False
 2026,Idaho,ID,State House,11,general,A,Republican,,,True,False
-2026,Idaho,ID,State House,12,general,TBD,Republican,,,True,False
-2026,Idaho,ID,State House,13,general,TBD,Republican,,,True,False
-2026,Idaho,ID,State House,14,general,TBD,Republican,,,True,False
-2026,Idaho,ID,State House,15,general,TBD,Democratic,,,True,False
-2026,Idaho,ID,State House,16,general,TBD,Democratic,,,True,False
-2026,Idaho,ID,State House,17,general,TBD,Democratic,,,True,False
+2026,Idaho,ID,State House,12,general,A,Republican,,,True,False
+2026,Idaho,ID,State House,13,general,A,Republican,,,True,False
+2026,Idaho,ID,State House,14,general,A,Republican,,,True,False
+2026,Idaho,ID,State House,15,general,A,Democratic,,,True,False
+2026,Idaho,ID,State House,16,general,A,Democratic,,,True,False
+2026,Idaho,ID,State House,17,general,A,Democratic,,,True,False
 2026,Idaho,ID,State House,18,general,A,Democratic,,,True,False
-2026,Idaho,ID,State House,19,general,TBD,Democratic,,,True,False
-2026,Idaho,ID,State House,20,general,TBD,Republican,,,True,False
-2026,Idaho,ID,State House,21,general,TBD,Republican,,,True,False
-2026,Idaho,ID,State House,22,general,TBD,Republican,,,True,False
-2026,Idaho,ID,State House,23,general,TBD,Republican,,,True,False
-2026,Idaho,ID,State House,24,general,TBD,Republican,,,True,False
-2026,Idaho,ID,State House,25,general,TBD,Republican,,,True,False
-2026,Idaho,ID,State House,26,general,TBD,Republican,,,True,False
+2026,Idaho,ID,State House,19,general,A,Democratic,,,True,False
+2026,Idaho,ID,State House,20,general,A,Republican,,,True,False
+2026,Idaho,ID,State House,21,general,A,Republican,,,True,False
+2026,Idaho,ID,State House,22,general,A,Republican,,,True,False
+2026,Idaho,ID,State House,23,general,A,Republican,,,True,False
+2026,Idaho,ID,State House,24,general,A,Republican,,,True,False
+2026,Idaho,ID,State House,25,general,A,Republican,,,True,False
+2026,Idaho,ID,State House,26,general,Dem Gain,Republican,,,True,False
 2026,Idaho,ID,State House,27,general,A,Republican,,,True,False
-2026,Idaho,ID,State House,28,general,TBD,Republican,,,True,False
-2026,Idaho,ID,State House,29,general,TBD,Republican,,,True,False
+2026,Idaho,ID,State House,28,general,A,Republican,,,True,False
+2026,Idaho,ID,State House,29,general,Dem Gain,Republican,,,True,False
 2026,Idaho,ID,State House,30,general,A,Republican,,,True,False
-2026,Idaho,ID,State House,31,general,TBD,Republican,,,True,False
+2026,Idaho,ID,State House,31,general,A,Republican,,,True,False
 2026,Idaho,ID,State House,32,general,A,Republican,,,True,False
-2026,Idaho,ID,State House,33,general,TBD,Republican,,,True,False
+2026,Idaho,ID,State House,33,general,A,Republican,,,True,False
 2026,Idaho,ID,State House,34,general,A,Republican,,,True,False
-2026,Idaho,ID,State House,35,general,TBD,Republican,,,True,False
+2026,Idaho,ID,State House,35,general,A,Republican,,,True,False
 2026,Indiana,IN,State House,4,general,Ryan Kominakis,Democratic,13638.0,54.1,True,False
 2026,Indiana,IN,State House,4,general,Edmond Soliday,Republican,10416.0,41.3,False,True
 2026,Indiana,IN,State House,4,general,Travis Gearhart,Libertarian,1153.0,4.6,False,False
@@ -46652,7 +46651,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Nevada,NV,State House,2,general,"Drew Teitelbaum (Republican) 47.49% (14,104)",,,,False,False
 2026,Nevada,NV,State House,3,general,Selena Torres-Fossett,,,,True,False
 2026,Nevada,NV,State House,3,general,"Joseph P. Silvestri (Republican) 35.11% (6,999)",,,,False,False
-2026,Nevada,NV,State House,4,general,"Eileen Eady (Democratic) 53.36% (15,688)",,,,True,False
+2026,Nevada,NV,State House,4,general,Eileen Eady,,,,True,False
 2026,Nevada,NV,State House,4,general,Lisa Cole,,,,False,False
 2026,Nevada,NV,State House,5,general,Brittney M. Miller,,,,True,False
 2026,Nevada,NV,State House,5,general,"Kelly Quinn (Republican) 39.00% (9,041)",,,,False,False
@@ -46668,11 +46667,11 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Nevada,NV,State House,11,general,Cinthia Moore,,,,True,False
 2026,Nevada,NV,State House,12,general,Max Carter II,,,,True,False
 2026,Nevada,NV,State House,12,general,"Nancy ""Nan"" Roecker (Republican) 38.64% (9,541)",,,,False,False
-2026,Nevada,NV,State House,13,general,"Daniel Andrews (Democratic) 53.05% (16,611)",,,,True,False
+2026,Nevada,NV,State House,13,general,Daniel Andrews,,,,True,False
 2026,Nevada,NV,State House,13,general,Brian Hibbetts,,,,False,False
 2026,Nevada,NV,State House,13,general,Gage C. Beck (Libertarian) 1.62% (506),,,,False,False
 2026,Nevada,NV,State House,14,general,Erica Mosca,,,,True,False
-2026,Nevada,NV,State House,15,general,"Miguel Dávila (Democratic) 100.00% (9,769)",,,,True,False
+2026,Nevada,NV,State House,15,general,Miguel Dávila,,,,True,False
 2026,Nevada,NV,State House,16,general,Cecelia González,,,,True,False
 2026,Nevada,NV,State House,16,general,"John Carlo (Republican) 36.77% (6,838)",,,,False,False
 2026,Nevada,NV,State House,17,general,Linda F. Hunt,,,,True,False
@@ -46687,7 +46686,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Nevada,NV,State House,21,general,Tighe Galvin (Libertarian) 2.13% (569),,,,False,False
 2026,Nevada,NV,State House,22,general,Shenea Booth,,,,True,False
 2026,Nevada,NV,State House,22,general,Melissa Hardy,,,,False,False
-2026,Nevada,NV,State House,23,general,"Denise Daniels Fanning (Republican) 54.87% (21,658)",,,,True,False
+2026,Nevada,NV,State House,23,general,Denise Daniels Fanning,,,,True,False
 2026,Nevada,NV,State House,23,general,"Jan Allen Aspelund (Democratic) 45.13% (17,816)",,,,False,False
 2026,Nevada,NV,State House,24,general,Erica Roth,,,,True,False
 2026,Nevada,NV,State House,25,general,Selena La Rue Hatch,,,,True,False
@@ -46697,7 +46696,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Nevada,NV,State House,27,general,Heather Goulding,,,,True,False
 2026,Nevada,NV,State House,27,general,"Veronica ""Lunch Lady"" Cortes (Republican) 32.54% (8,038)",,,,False,False
 2026,Nevada,NV,State House,28,general,Reuben D'Silva,,,,True,False
-2026,Nevada,NV,State House,29,general,"Alex J. Pereszlenyi (Democratic) 61.50% (14,919)",,,,True,False
+2026,Nevada,NV,State House,29,general,Alex Pereszlenyi,,,,True,False
 2026,Nevada,NV,State House,29,general,"Joe Ludwig (Republican) 38.50% (9,340)",,,,False,False
 2026,Nevada,NV,State House,30,general,Natha C. Anderson,,,,True,False
 2026,Nevada,NV,State House,30,general,"Trista Gomez (Republican) 33.64% (6,857)",,,,False,False
@@ -46707,7 +46706,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Nevada,NV,State House,33,general,Bert K. Gurr,,,,True,False
 2026,Nevada,NV,State House,34,general,Hanadi Nadeem,,,,True,False
 2026,Nevada,NV,State House,34,general,"Brandon Davis (Republican) 36.90% (8,408)",,,,False,False
-2026,Nevada,NV,State House,35,general,"Joe Spica (Democratic) 58.60% (16,633)",,,,True,False
+2026,Nevada,NV,State House,35,general,Joe Spica,,,,True,False
 2026,Nevada,NV,State House,35,general,Rebecca Edgeworth,,,,False,False
 2026,Nevada,NV,State House,36,general,Gregory T. Hafen II,,,,True,False
 2026,Nevada,NV,State House,36,general,"Jon Penn Junejo (Democratic) 43.31% (16,514)",,,,False,False
@@ -46716,9 +46715,9 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Nevada,NV,State House,38,general,Gregory S. Koenig,,,,True,False
 2026,Nevada,NV,State House,39,general,Blayne Osborn,,,,True,False
 2026,Nevada,NV,State House,39,general,"Erich Obermayr (Democratic) 32.99% (12,977)",,,,False,False
-2026,Nevada,NV,State House,40,general,"Julie A. Butler (Republican) 54.61% (18,438)",,,,True,False
+2026,Nevada,NV,State House,40,general,Julie Butler,,,,True,False
 2026,Nevada,NV,State House,40,general,"Oscar Fuentes (Democratic) 45.39% (15,325)",,,,False,False
-2026,Nevada,NV,State House,41,general,"Vinny Spotleson (Democratic) 60.05% (15,317)",,,,True,False
+2026,Nevada,NV,State House,41,general,Vinny Spotleson,,,,True,False
 2026,Nevada,NV,State House,41,general,"Kelly Chapman (Republican) 39.95% (10,192)",,,,False,False
 2026,Nevada,NV,State House,42,general,Tracy Brown-May,,,,True,False
 2026,Nevada,NV,State House,42,general,"Christopher Brandlin (Republican) 35.25% (7,479)",,,,False,False
