@@ -1179,8 +1179,8 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Georgia,GA,State House,149,general,Randy Peters,Republican,7553,39.5,False,False
 2026,Georgia,GA,State House,150,general,Patty Marie Stinson,Democratic,10578,58.0,True,True
 2026,Georgia,GA,State House,150,general,Cary Moore,Republican,7674,42.0,False,False
-2026,Georgia,GA,State House,151,general,Mike Cheokas,Republican,9403,47.9,True,True
-2026,Georgia,GA,State House,151,general,Ethan Wolfe,Democratic,8022,40.9,True,False
+2026,Georgia,GA,State House,151,general,Mike Cheokas,Republican,14437,47.9,True,True
+2026,Georgia,GA,State House,151,general,Ethan Wolfe,Democratic,11938,40.9,True,False
 2026,Georgia,GA,State House,151,general,Travis Lockhart,Independent,2212,11.3,False,False
 2026,Georgia,GA,State House,152,general,Bill Yearta,Republican,14528,65.5,True,True
 2026,Georgia,GA,State House,152,general,Mitchell Rosa,Democratic,7649,34.5,False,False
@@ -1963,17 +1963,17 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Maryland,MD,State House,23,general,Keenon James,Democratic,45167,29.92,True,False
 2026,Maryland,MD,State House,23,general,Kimberly Simmons Robinson,Republican,5336,3.54,False,False
 2026,Maryland,MD,State House,23,general,Michael Riker,Republican,5329,3.53,False,False
-2026,Maryland,MD,State House,24,general,Derrick Coley,Democratic,37241,33.86,True,True
-2026,Maryland,MD,State House,24,general,LaTasha Ward,Democratic,36187,32.9,True,False
-2026,Maryland,MD,State House,24,general,Andrea Harrison,Democratic,35907,32.64,True,True
+2026,Maryland,MD,State House,24,general,Derrick Coley,Democratic,37243,33.86,True,True
+2026,Maryland,MD,State House,24,general,LaTasha Ward,Democratic,36190,32.9,True,False
+2026,Maryland,MD,State House,24,general,Andrea Harrison,Democratic,35909,32.64,True,True
 2026,Maryland,MD,State House,25,general,Denise Roberts,Democratic,41117,34.66,True,True
 2026,Maryland,MD,State House,25,general,Kent Roberson,Democratic,39406,33.22,True,True
 2026,Maryland,MD,State House,25,general,Karen Toles,Democratic,37467,31.59,True,True
-2026,Maryland,MD,State House,26,general,Veronica L. Turner,Democratic,39127,33.51,True,True
-2026,Maryland,MD,State House,26,general,Jamila Woods,Democratic,37192,31.85,True,True
-2026,Maryland,MD,State House,26,general,Kris Valderrama,Democratic,35295,30.23,True,True
-2026,Maryland,MD,State House,26,general,JoAnn Y. Fisher,Republican,2613,2.24,False,False
-2026,Maryland,MD,State House,26,general,Ike Puzon,Republican,2311,1.98,False,False
+2026,Maryland,MD,State House,26,general,Veronica L. Turner,Democratic,39141,33.51,True,True
+2026,Maryland,MD,State House,26,general,Jamila Woods,Democratic,37202,31.85,True,True
+2026,Maryland,MD,State House,26,general,Kris Valderrama,Democratic,35305,30.23,True,True
+2026,Maryland,MD,State House,26,general,JoAnn Y. Fisher,Republican,2617,2.24,False,False
+2026,Maryland,MD,State House,26,general,Ike Puzon,Republican,2314,1.98,False,False
 2026,Maryland,MD,State House,27A,general,Darrell Odom,Democratic,15480,85.5,True,True
 2026,Maryland,MD,State House,27A,general,Jim Crawford,Republican,2584,14.27,False,False
 2026,Maryland,MD,State House,27B,general,Jeffrie Long Jr.,Democratic,14302,68.93,True,True
@@ -5087,7 +5087,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Texas,TX,State House,150,general,Valoree Swanson,Republican,,,True,True
 2026,Texas,TX,State House,150,general,A'Yonna Kellum,Democratic,,,False,False
 2026,Texas,TX,State House,76,general,Suleman Lalani,Democratic,,,True,False
-2026,Utah,UT,State House,,general,"Results as of November 9, 2026",,,,True,False
+2026,Utah,UT,State House,,general,Source: State of Utah,,,,True,False
 2026,Utah,UT,State House,1,general,Thomas Peterson,Republican,,,True,False
 2026,Utah,UT,State House,1,general,Chris Reid,Democratic,,,False,False
 2026,Utah,UT,State House,1,general,Jason O'Dell,Constitution,,,False,False
@@ -5121,7 +5121,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Utah,UT,State House,15,general,Ariel Defay,Republican,,,True,False
 2026,Utah,UT,State House,15,general,Anne Berbert,Democratic,,,False,False
 2026,Utah,UT,State House,16,general,Bob Stevenson,Republican,,,True,False
-2026,Utah,UT,State House,16,general,Kendra Penry,Democratic,,,False,False
+2026,Utah,UT,State House,16,general,Abigail Treasure,Democratic,,,False,False
 2026,Utah,UT,State House,17,general,Lili Bitner,Republican,,,True,False
 2026,Utah,UT,State House,17,general,Eric Last,Democratic,,,False,False
 2026,Utah,UT,State House,18,general,Paul A. Cutler,Republican,,,True,False

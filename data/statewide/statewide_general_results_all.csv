@@ -4997,10 +4997,9 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Alaska,AK,governor,2026 Alaska gubernatorial election,Candidate,Treg Taylor,Republican,20383,7.15,False,False,2026 Alaska gubernatorial election
 2026,Alaska,AK,governor,2026 Alaska gubernatorial election,Write-in,,,828,0.29,False,False,2026 Alaska gubernatorial election
 2026,Alaska,AK,governor,2026 Alaska gubernatorial election,Total,,,284905,100.0,False,False,2026 Alaska gubernatorial election
-2026,Arizona,AZ,attorney general,2026 Arizona Attorney General election,Winning,Kris Mayes,Democratic,1414242,55.49,True,True,2026 Arizona Attorney General election
-2026,Arizona,AZ,attorney general,2026 Arizona Attorney General election,Candidate,Warren Petersen,Republican,1132437,44.43,False,False,2026 Arizona Attorney General election
-2026,Arizona,AZ,attorney general,2026 Arizona Attorney General election,Write-in,,,1923,0.07,False,False,2026 Arizona Attorney General election
-2026,Arizona,AZ,attorney general,2026 Arizona Attorney General election,Total,,,2548602,100.0,False,False,2026 Arizona Attorney General election
+2026,Arizona,AZ,attorney general,2026 Arizona Attorney General election,Winning,Kris Mayes,Democratic,1414242,55.53,True,True,2026 Arizona Attorney General election
+2026,Arizona,AZ,attorney general,2026 Arizona Attorney General election,Candidate,Warren Petersen,Republican,1132437,44.47,False,False,2026 Arizona Attorney General election
+2026,Arizona,AZ,attorney general,2026 Arizona Attorney General election,Total,,,2546679,100.0,False,False,2026 Arizona Attorney General election
 2026,Arizona,AZ,corporation commission,2026 Arizona Corporation Commission election,Winning,Clara Pratte,Democratic,1276108,27.23,True,False,2026 Arizona Corporation Commission election
 2026,Arizona,AZ,corporation commission,2026 Arizona Corporation Commission election,Winning,Jonathon Hill,Democratic,1224900,26.14,True,False,2026 Arizona Corporation Commission election
 2026,Arizona,AZ,corporation commission,2026 Arizona Corporation Commission election,Candidate,Kevin Thompson,Republican,1091206,23.29,False,True,2026 Arizona Corporation Commission election
@@ -5008,23 +5007,20 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Arizona,AZ,corporation commission,2026 Arizona Corporation Commission election,Candidate,Mike Cease,Green,70804,1.51,False,False,2026 Arizona Corporation Commission election
 2026,Arizona,AZ,corporation commission,2026 Arizona Corporation Commission election,Write-in,,,2339,0.05,False,False,2026 Arizona Corporation Commission election
 2026,Arizona,AZ,corporation commission,2026 Arizona Corporation Commission election,Total,,,4686276,100.0,False,False,2026 Arizona Corporation Commission election
-2026,Arizona,AZ,secretary of state,2026 Arizona Secretary of State election,Winning,Adrian Fontes,Democratic,1402340,54.88,True,True,2026 Arizona Secretary of State election
-2026,Arizona,AZ,secretary of state,2026 Arizona Secretary of State election,Candidate,Alexander Kolodin,Republican,1113173,43.56,False,False,2026 Arizona Secretary of State election
+2026,Arizona,AZ,secretary of state,2026 Arizona Secretary of State election,Winning,Adrian Fontes,Democratic,1402340,54.91,True,True,2026 Arizona Secretary of State election
+2026,Arizona,AZ,secretary of state,2026 Arizona Secretary of State election,Candidate,Alexander Kolodin,Republican,1113173,43.59,False,False,2026 Arizona Secretary of State election
 2026,Arizona,AZ,secretary of state,2026 Arizona Secretary of State election,Candidate,Duwayne Collier,Green,38381,1.5,False,False,2026 Arizona Secretary of State election
-2026,Arizona,AZ,secretary of state,2026 Arizona Secretary of State election,Write-in,,,1309,0.05,False,False,2026 Arizona Secretary of State election
-2026,Arizona,AZ,secretary of state,2026 Arizona Secretary of State election,Total,,,2555203,100.0,False,False,2026 Arizona Secretary of State election
-2026,Arizona,AZ,state mine inspector,2026 Arizona State Mine Inspector election,Winning,Brian Matlock,Democratic,1314969,52.73,True,False,2026 Arizona State Mine Inspector election
-2026,Arizona,AZ,state mine inspector,2026 Arizona State Mine Inspector election,Candidate,Les Presmyk,Republican,1175949,47.16,False,True,2026 Arizona State Mine Inspector election
-2026,Arizona,AZ,state mine inspector,2026 Arizona State Mine Inspector election,Write-in,,,2709,0.11,False,False,2026 Arizona State Mine Inspector election
-2026,Arizona,AZ,state mine inspector,2026 Arizona State Mine Inspector election,Total,,,2493627,100.0,False,False,2026 Arizona State Mine Inspector election
-2026,Arizona,AZ,state treasurer,2026 Arizona State Treasurer election,Winning,Nick Mansour,Democratic,1360017,53.86,True,False,2026 Arizona State Treasurer election
-2026,Arizona,AZ,state treasurer,2026 Arizona State Treasurer election,Candidate,Elijah Norton,Republican,1162900,46.05,False,False,2026 Arizona State Treasurer election
-2026,Arizona,AZ,state treasurer,2026 Arizona State Treasurer election,Write-in,,,2262,0.09,False,False,2026 Arizona State Treasurer election
-2026,Arizona,AZ,state treasurer,2026 Arizona State Treasurer election,Total,,,2525179,100.0,False,False,2026 Arizona State Treasurer election
-2026,Arizona,AZ,superintendent of public instruction,2026 Arizona Superintendent of Public Instruction election,Winning,Teresa Ruiz,Democratic,1346133,53.22,True,False,2026 Arizona Superintendent of Public Instruction election
-2026,Arizona,AZ,superintendent of public instruction,2026 Arizona Superintendent of Public Instruction election,Candidate,Kimberly Yee,Republican,1180320,46.66,False,False,2026 Arizona Superintendent of Public Instruction election
-2026,Arizona,AZ,superintendent of public instruction,2026 Arizona Superintendent of Public Instruction election,Write-in,,,2985,0.12,False,False,2026 Arizona Superintendent of Public Instruction election
-2026,Arizona,AZ,superintendent of public instruction,2026 Arizona Superintendent of Public Instruction election,Total,,,2529438,100.0,False,False,2026 Arizona Superintendent of Public Instruction election
+2026,Arizona,AZ,secretary of state,2026 Arizona Secretary of State election,Total,,,2553894,100.0,False,False,2026 Arizona Secretary of State election
+2026,Arizona,AZ,state mine inspector,2026 Arizona State Mine Inspector election,Winning,Brian Matlock,Democratic,1314969,52.79,True,False,2026 Arizona State Mine Inspector election
+2026,Arizona,AZ,state mine inspector,2026 Arizona State Mine Inspector election,Candidate,Les Presmyk,Republican,1175949,47.21,False,True,2026 Arizona State Mine Inspector election
+2026,Arizona,AZ,state mine inspector,2026 Arizona State Mine Inspector election,Total,,,2490918,100.0,False,False,2026 Arizona State Mine Inspector election
+2026,Arizona,AZ,state treasurer,2026 Arizona State Treasurer election,Winning,Nick Mansour,Democratic,1360017,53.91,True,False,2026 Arizona State Treasurer election
+2026,Arizona,AZ,state treasurer,2026 Arizona State Treasurer election,Candidate,Elijah Norton,Republican,1162900,46.09,False,False,2026 Arizona State Treasurer election
+2026,Arizona,AZ,state treasurer,2026 Arizona State Treasurer election,Total,,,2522917,100.0,False,False,2026 Arizona State Treasurer election
+2026,Arizona,AZ,superintendent of public instruction,2026 Arizona Superintendent of Public Instruction election,Winning,Teresa Ruiz,Democratic,1346133,53.27,True,False,2026 Arizona Superintendent of Public Instruction election
+2026,Arizona,AZ,superintendent of public instruction,2026 Arizona Superintendent of Public Instruction election,Candidate,Kimberly Yee,Republican,1180320,46.7,False,False,2026 Arizona Superintendent of Public Instruction election
+2026,Arizona,AZ,superintendent of public instruction,2026 Arizona Superintendent of Public Instruction election,Write-in,,,771,0.03,False,False,2026 Arizona Superintendent of Public Instruction election
+2026,Arizona,AZ,superintendent of public instruction,2026 Arizona Superintendent of Public Instruction election,Total,,,2527224,100.0,False,False,2026 Arizona Superintendent of Public Instruction election
 2026,Arizona,AZ,governor,2026 Arizona gubernatorial election,Winning,Katie Hobbs,Democratic,1434824,55.67,True,True,2026 Arizona gubernatorial election
 2026,Arizona,AZ,governor,2026 Arizona gubernatorial election,Candidate,Andy Biggs,Republican,1094393,42.46,False,False,2026 Arizona gubernatorial election
 2026,Arizona,AZ,governor,2026 Arizona gubernatorial election,Candidate,Risa Lombardo,Green,24644,0.96,False,False,2026 Arizona gubernatorial election
@@ -5114,11 +5110,11 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Connecticut,CT,state treasurer,2026 Connecticut State Treasurer election,Candidate,Erick Russell,Democratic,731711,57.5,False,False,2026 Connecticut State Treasurer election
 2026,Connecticut,CT,state treasurer,2026 Connecticut State Treasurer election,Candidate,Fred Wilms,Republican,480801,37.77,False,False,2026 Connecticut State Treasurer election
 2026,Connecticut,CT,state treasurer,2026 Connecticut State Treasurer election,Total,,,1272641,100.0,False,False,2026 Connecticut State Treasurer election
-2026,Connecticut,CT,governor,2026 Connecticut gubernatorial election,Winning,Ned Lamont,Total,772249,59.56,True,True,2026 Connecticut gubernatorial election
-2026,Connecticut,CT,governor,2026 Connecticut gubernatorial election,Candidate,Ned Lamont,Democratic,742429,57.26,False,False,2026 Connecticut gubernatorial election
+2026,Connecticut,CT,governor,2026 Connecticut gubernatorial election,Winning,Ned Lamont,Total,772250,59.56,True,True,2026 Connecticut gubernatorial election
+2026,Connecticut,CT,governor,2026 Connecticut gubernatorial election,Candidate,Ned Lamont,Democratic,742430,57.26,False,False,2026 Connecticut gubernatorial election
 2026,Connecticut,CT,governor,2026 Connecticut gubernatorial election,Candidate,Ryan Fazio,Republican,496466,38.29,False,False,2026 Connecticut gubernatorial election
 2026,Connecticut,CT,governor,2026 Connecticut gubernatorial election,Write-in,,,65,0.01,False,False,2026 Connecticut gubernatorial election
-2026,Connecticut,CT,governor,2026 Connecticut gubernatorial election,Total,,,1296547,100.0,False,False,2026 Connecticut gubernatorial election
+2026,Connecticut,CT,governor,2026 Connecticut gubernatorial election,Total,,,1296548,100.0,False,False,2026 Connecticut gubernatorial election
 2026,Delaware,DE,attorney general,2026 Delaware Attorney General general election,Winning,Kathy Jennings,Democratic,240626,63.63,True,True,2026 Delaware Attorney General election
 2026,Delaware,DE,attorney general,2026 Delaware Attorney General general election,Candidate,David C. Graham,Republican,137516,36.37,False,False,2026 Delaware Attorney General election
 2026,Delaware,DE,attorney general,2026 Delaware Attorney General general election,Total,,,378142,100.0,False,False,2026 Delaware Attorney General election
@@ -5140,15 +5136,15 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Florida,FL,agriculture commissioner,2026 Florida Commissioner of Agriculture election,Candidate,Joey Mendoza Atkins,Democratic,3990551,48.93,False,False,2026 Florida Commissioner of Agriculture election
 2026,Florida,FL,agriculture commissioner,2026 Florida Commissioner of Agriculture election,Write-in,,,830,0.01,False,False,2026 Florida Commissioner of Agriculture election
 2026,Florida,FL,agriculture commissioner,2026 Florida Commissioner of Agriculture election,Total,,,8155614,100.0,False,False,2026 Florida Commissioner of Agriculture election
-2026,Florida,FL,governor,2026 Florida gubernatorial election,Winning,Byron Donalds Bryan Avila,Republican,4135955,50.0,True,False,2026 Florida gubernatorial election
-2026,Florida,FL,governor,2026 Florida gubernatorial election,Candidate,David Jolly Gwen Graham,Democratic,4030579,48.73,False,False,2026 Florida gubernatorial election
-2026,Florida,FL,governor,2026 Florida gubernatorial election,Candidate,Scott Eckhard Jewett Nicole Skelly,Libertarian,37951,0.46,False,False,2026 Florida gubernatorial election
-2026,Florida,FL,governor,2026 Florida gubernatorial election,Candidate,Frank J. Russo Rachel Rodriguez,Independent,23244,0.28,False,False,2026 Florida gubernatorial election
-2026,Florida,FL,governor,2026 Florida gubernatorial election,Candidate,Charles Burkett Ruben A. Coto,Independent,15261,0.19,False,False,2026 Florida gubernatorial election
-2026,Florida,FL,governor,2026 Florida gubernatorial election,Candidate,Dean Ocean Abrams Joe Van Vactor,Independent,12568,0.15,False,False,2026 Florida gubernatorial election
-2026,Florida,FL,governor,2026 Florida gubernatorial election,Candidate,"Jeffrey Peter ""Dr. Jeff"" Datto Juan Santana",Independent,8331,0.1,False,False,2026 Florida gubernatorial election
-2026,Florida,FL,governor,2026 Florida gubernatorial election,Candidate,Moliere Dimanche Benjiman Rojas,Independent,7609,0.09,False,False,2026 Florida gubernatorial election
-2026,Florida,FL,governor,2026 Florida gubernatorial election,Write-in,Various write-in candidates,Write-in,129,0.0,False,False,2026 Florida gubernatorial election
+2026,Florida,FL,governor,2026 Florida gubernatorial election,Winning,Byron Donalds,Republican,4135955,50.0,True,False,2026 Florida gubernatorial election
+2026,Florida,FL,governor,2026 Florida gubernatorial election,Candidate,David Jolly,Democratic,4030579,48.73,False,False,2026 Florida gubernatorial election
+2026,Florida,FL,governor,2026 Florida gubernatorial election,Candidate,Scott Eckhard Jewett,Libertarian,37951,0.46,False,False,2026 Florida gubernatorial election
+2026,Florida,FL,governor,2026 Florida gubernatorial election,Candidate,Frank J. Russo,Independent,23244,0.28,False,False,2026 Florida gubernatorial election
+2026,Florida,FL,governor,2026 Florida gubernatorial election,Candidate,Charles Burkett,Independent,15261,0.19,False,False,2026 Florida gubernatorial election
+2026,Florida,FL,governor,2026 Florida gubernatorial election,Candidate,Dean Ocean Abrams,Independent,12568,0.15,False,False,2026 Florida gubernatorial election
+2026,Florida,FL,governor,2026 Florida gubernatorial election,Candidate,"Jeffrey Peter ""Dr. Jeff"" Datto",Independent,8331,0.1,False,False,2026 Florida gubernatorial election
+2026,Florida,FL,governor,2026 Florida gubernatorial election,Candidate,Moliere Dimanche,Independent,7609,0.09,False,False,2026 Florida gubernatorial election
+2026,Florida,FL,governor,2026 Florida gubernatorial election,Write-in,,Write-in,129,0.0,False,False,2026 Florida gubernatorial election
 2026,Florida,FL,governor,2026 Florida gubernatorial election,Total,,,8271627,100.0,False,False,2026 Florida gubernatorial election
 2026,Georgia,GA,agriculture commissioner,2026 Georgia Agriculture Commissioner election,Winning,Katherine Juhan-Arnold,Democratic,2244295,53.85,True,False,2026 Georgia Agriculture Commissioner election
 2026,Georgia,GA,agriculture commissioner,2026 Georgia Agriculture Commissioner election,Candidate,Tyler Harper,Republican,1923456,46.15,False,True,2026 Georgia Agriculture Commissioner election
@@ -5205,7 +5201,7 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Guam,GU,governor,2026 Guam gubernatorial election,Winning,Vicente Ada,Republican,16098,51.48,True,False,2026 Guam gubernatorial election
 2026,Guam,GU,governor,2026 Guam gubernatorial election,Candidate,Therese Terlaje,Democratic,15048,48.12,False,False,2026 Guam gubernatorial election
 2026,Guam,GU,governor,2026 Guam gubernatorial election,Write-in,,,125,0.4,False,False,2026 Guam gubernatorial election
-2026,Guam,GU,governor,2026 Guam gubernatorial election,Total,,,31271,98.66,False,False,2026 Guam gubernatorial election
+2026,Guam,GU,governor,2026 Guam gubernatorial election,Total,,,31271,100.0,False,False,2026 Guam gubernatorial election
 2026,Hawaii,HI,governor,2026 Hawaii gubernatorial election,Winning,Josh Green,Democratic,279445,72.64,True,True,2026 Hawaii gubernatorial election
 2026,Hawaii,HI,governor,2026 Hawaii gubernatorial election,Candidate,Gary Cordery,Republican,105258,27.36,False,False,2026 Hawaii gubernatorial election
 2026,Hawaii,HI,governor,2026 Hawaii gubernatorial election,Total,,,384703,100.0,False,False,2026 Hawaii gubernatorial election
@@ -5225,7 +5221,7 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Idaho,ID,superintendent of public instruction,2026 Idaho Superintendent of Public Instruction election,Candidate,Becky Sundin Mitchell,Democratic,244391,34.91,False,False,2026 Idaho Superintendent of Public Instruction election
 2026,Idaho,ID,superintendent of public instruction,2026 Idaho Superintendent of Public Instruction election,Candidate,Teresa Roundy,Constitution,24827,3.55,False,False,2026 Idaho Superintendent of Public Instruction election
 2026,Idaho,ID,superintendent of public instruction,2026 Idaho Superintendent of Public Instruction election,Total,,,699539,100.0,False,False,2026 Idaho Superintendent of Public Instruction election
-2026,Idaho,ID,governor,2026 Idaho gubernatorial election,Winning,Brad Little,Republican,408547,56.92,True,False,2026 Idaho gubernatorial election
+2026,Idaho,ID,governor,2026 Idaho gubernatorial election,Winning,Brad Little,Republican,408547,56.92,True,True,2026 Idaho gubernatorial election
 2026,Idaho,ID,governor,2026 Idaho gubernatorial election,Candidate,Terri Pickens,Democratic,231485,32.25,False,False,2026 Idaho gubernatorial election
 2026,Idaho,ID,governor,2026 Idaho gubernatorial election,Candidate,John Stegner,Independent,54860,7.64,False,False,2026 Idaho gubernatorial election
 2026,Idaho,ID,governor,2026 Idaho gubernatorial election,Candidate,Paul Sand,Libertarian,11568,1.61,False,False,2026 Idaho gubernatorial election
@@ -5336,10 +5332,10 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Maine,ME,governor,2026 Maine gubernatorial election,Candidate,Rick Bennett,Independent,58241,8.06,False,False,2026 Maine gubernatorial election
 2026,Maine,ME,governor,2026 Maine gubernatorial election,Write-in,,,109,0.02,False,False,2026 Maine gubernatorial election
 2026,Maine,ME,governor,2026 Maine gubernatorial election,Total,,,722424,100.0,False,False,2026 Maine gubernatorial election
-2026,Maryland,MD,attorney general,2026 Maryland Attorney General election,Winning,Anthony Brown,Democratic,1567988,69.83,True,True,2026 Maryland Attorney General election
-2026,Maryland,MD,attorney general,2026 Maryland Attorney General election,Candidate,James B. Rutledge III,Republican,675150,30.07,False,False,2026 Maryland Attorney General election
+2026,Maryland,MD,attorney general,2026 Maryland Attorney General election,Winning,Anthony Brown,Democratic,1568006,69.83,True,True,2026 Maryland Attorney General election
+2026,Maryland,MD,attorney general,2026 Maryland Attorney General election,Candidate,James B. Rutledge III,Republican,675152,30.07,False,False,2026 Maryland Attorney General election
 2026,Maryland,MD,attorney general,2026 Maryland Attorney General election,Write-in,,,2358,0.11,False,False,2026 Maryland Attorney General election
-2026,Maryland,MD,attorney general,2026 Maryland Attorney General election,Total,,,2245496,100.0,False,False,2026 Maryland Attorney General election
+2026,Maryland,MD,attorney general,2026 Maryland Attorney General election,Total,,,2245516,100.0,False,False,2026 Maryland Attorney General election
 2026,Maryland,MD,state auditor,2026 Maryland Comptroller election,Winning,Brooke Lierman,Democratic,1554309,69.72,True,True,2026 Maryland Comptroller election
 2026,Maryland,MD,state auditor,2026 Maryland Comptroller election,Candidate,Sonya Dunn,Republican,672736,30.18,False,False,2026 Maryland Comptroller election
 2026,Maryland,MD,state auditor,2026 Maryland Comptroller election,Write-in,,,2198,0.1,False,False,2026 Maryland Comptroller election
@@ -5603,11 +5599,11 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,New York,NY,state auditor,2026 New York State Comptroller election,Candidate,Joseph Hernandez,New York Republican State Committee,,,False,False,2026 New York State Comptroller election
 2026,New York,NY,state auditor,2026 New York State Comptroller election,Write-in,,,5408.0,0.09,False,False,2026 New York State Comptroller election
 2026,New York,NY,state auditor,2026 New York State Comptroller election,Total,,,6033446.0,100.0,False,False,2026 New York State Comptroller election
-2026,New York,NY,governor,2026 New York gubernatorial election,Winning,Kathy Hochul,Total,3659917.0,59.75,True,True,2026 New York gubernatorial election
+2026,New York,NY,governor,2026 New York gubernatorial election,Winning,Kathy Hochul,Total,3673133.0,59.77,True,True,2026 New York gubernatorial election
 2026,New York,NY,governor,2026 New York gubernatorial election,Candidate,Kathy Hochul,New York State Democratic Committee,,,False,False,2026 New York gubernatorial election
 2026,New York,NY,governor,2026 New York gubernatorial election,Candidate,Bruce Blakeman,New York Republican State Committee,,,False,False,2026 New York gubernatorial election
-2026,New York,NY,governor,2026 New York gubernatorial election,Write-in,,,12903.0,0.21,False,False,2026 New York gubernatorial election
-2026,New York,NY,governor,2026 New York gubernatorial election,Total,,,6125203.0,100.0,False,False,2026 New York gubernatorial election
+2026,New York,NY,governor,2026 New York gubernatorial election,Write-in,,,12974.0,0.22,False,False,2026 New York gubernatorial election
+2026,New York,NY,governor,2026 New York gubernatorial election,Total,,,6145042.0,100.0,False,False,2026 New York gubernatorial election
 2026,North Carolina,NC,judicial,2026 North Carolina Supreme Court Associate Justice Seat 1 election,Winning,Anita Earls,Democratic,2469448,58.9,True,True,2026 North Carolina judicial elections
 2026,North Carolina,NC,judicial,2026 North Carolina Supreme Court Associate Justice Seat 1 election,Candidate,Sarah Stevens,Republican,1723270,41.1,False,False,2026 North Carolina judicial elections
 2026,North Carolina,NC,judicial,2026 North Carolina Supreme Court Associate Justice Seat 1 election,Total,,,2469448,100.0,False,False,2026 North Carolina judicial elections
@@ -5663,10 +5659,10 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Ohio,OH,judicial,"2026 Ohio Supreme Court election, Dan Hawkins' seat",Winning,Marilyn Zayas,Democratic,2307346,51.01,True,False,2026 Ohio Supreme Court election
 2026,Ohio,OH,judicial,"2026 Ohio Supreme Court election, Dan Hawkins' seat",Candidate,Dan Hawkins,Republican,2215728,48.99,False,True,2026 Ohio Supreme Court election
 2026,Ohio,OH,judicial,"2026 Ohio Supreme Court election, Dan Hawkins' seat",Total,,,4523074,100.0,False,False,2026 Ohio Supreme Court election
-2026,Ohio,OH,governor,2026 Ohio gubernatorial election (est. 98% reporting),Winning,Amy Acton,Democratic,2439487,52.48,True,False,2026 Ohio gubernatorial election
-2026,Ohio,OH,governor,2026 Ohio gubernatorial election (est. 98% reporting),Candidate,Vivek Ramaswamy,Republican,2055514,44.22,False,False,2026 Ohio gubernatorial election
-2026,Ohio,OH,governor,2026 Ohio gubernatorial election (est. 98% reporting),Candidate,Don Kissick,Libertarian,153546,3.3,False,False,2026 Ohio gubernatorial election
-2026,Ohio,OH,governor,2026 Ohio gubernatorial election (est. 98% reporting),Total,,,4648547,,False,False,2026 Ohio gubernatorial election
+2026,Ohio,OH,governor,2026 Ohio gubernatorial election (est. 98% reporting),Winning,Amy Acton,Democratic,2441612,52.48,True,False,2026 Ohio gubernatorial election
+2026,Ohio,OH,governor,2026 Ohio gubernatorial election (est. 98% reporting),Candidate,Vivek Ramaswamy,Republican,2055928,44.22,False,False,2026 Ohio gubernatorial election
+2026,Ohio,OH,governor,2026 Ohio gubernatorial election (est. 98% reporting),Candidate,Don Kissick,Libertarian,153583,3.3,False,False,2026 Ohio gubernatorial election
+2026,Ohio,OH,governor,2026 Ohio gubernatorial election (est. 98% reporting),Total,,,4651123,,False,False,2026 Ohio gubernatorial election
 2026,Oklahoma,OK,attorney general,2026 Oklahoma Attorney General election,Winning,Jon Echols,Republican,617671,55.33,True,False,2026 Oklahoma Attorney General election
 2026,Oklahoma,OK,attorney general,2026 Oklahoma Attorney General election,Candidate,Nick Coffey,Democratic,498671,44.67,False,False,2026 Oklahoma Attorney General election
 2026,Oklahoma,OK,attorney general,2026 Oklahoma Attorney General election,Total,,,1116342,100.0,False,False,2026 Oklahoma Attorney General election
@@ -5696,11 +5692,11 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Oregon,OR,labor commissioner,2026 Oregon Commissioner of Labor election,Candidate,Chris Lynch,,341903,36.29,False,False,2026 Oregon Commissioner of Labor election
 2026,Oregon,OR,labor commissioner,2026 Oregon Commissioner of Labor election,Candidate,Write-in,,4535,0.49,False,False,2026 Oregon Commissioner of Labor election
 2026,Oregon,OR,labor commissioner,2026 Oregon Commissioner of Labor election,Total,,,942021,100.0,False,False,2026 Oregon Commissioner of Labor election
-2026,Oregon,OR,governor,2026 Oregon gubernatorial election,Winning,Tina Kotek,Democratic,1061773,53.33,True,True,2026 Oregon gubernatorial election
-2026,Oregon,OR,governor,2026 Oregon gubernatorial election,Candidate,Christine Drazan,Republican,868479,43.62,False,False,2026 Oregon gubernatorial election
-2026,Oregon,OR,governor,2026 Oregon gubernatorial election,Candidate,Brett Smith,Green,58165,2.92,False,False,2026 Oregon gubernatorial election
-2026,Oregon,OR,governor,2026 Oregon gubernatorial election,Write-in,,,2406,0.12,False,False,2026 Oregon gubernatorial election
-2026,Oregon,OR,governor,2026 Oregon gubernatorial election,Total,,,1990823,100.0,False,False,2026 Oregon gubernatorial election
+2026,Oregon,OR,governor,2026 Oregon gubernatorial election,Winning,Tina Kotek,Democratic,1062797,53.32,True,True,2026 Oregon gubernatorial election
+2026,Oregon,OR,governor,2026 Oregon gubernatorial election,Candidate,Christine Drazan,Republican,869593,43.63,False,False,2026 Oregon gubernatorial election
+2026,Oregon,OR,governor,2026 Oregon gubernatorial election,Candidate,Brett Smith,Green,58308,2.93,False,False,2026 Oregon gubernatorial election
+2026,Oregon,OR,governor,2026 Oregon gubernatorial election,Write-in,,,2402,0.12,False,False,2026 Oregon gubernatorial election
+2026,Oregon,OR,governor,2026 Oregon gubernatorial election,Total,,,1993100,100.0,False,False,2026 Oregon gubernatorial election
 2026,Pennsylvania,PA,governor,2026 Pennsylvania gubernatorial election,Winning,Josh Shapiro,Democratic,3040772,60.57,True,True,2026 Pennsylvania gubernatorial election
 2026,Pennsylvania,PA,governor,2026 Pennsylvania gubernatorial election,Candidate,Stacy Garrity,Republican,1914618,38.14,False,False,2026 Pennsylvania gubernatorial election
 2026,Pennsylvania,PA,governor,2026 Pennsylvania gubernatorial election,Candidate,Ken Krawchuk,Libertarian,65021,1.29,False,False,2026 Pennsylvania gubernatorial election
@@ -5946,23 +5942,27 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,West Virginia,WV,judicial,"2026 West Virginia Supreme Court of Appeals election, division 2",Winning,Bill Flanigan,,114826,58.2,True,False,2026 West Virginia Supreme Court of Appeals election
 2026,West Virginia,WV,judicial,"2026 West Virginia Supreme Court of Appeals election, division 2",Candidate,Tom Ewing,,82477,41.8,False,True,2026 West Virginia Supreme Court of Appeals election
 2026,West Virginia,WV,judicial,"2026 West Virginia Supreme Court of Appeals election, division 2",Total,,,197303,100.0,False,False,2026 West Virginia Supreme Court of Appeals election
-2026,Wisconsin,WI,attorney general,2026 Wisconsin Attorney General election,Winning,Josh Kaul,Democratic,1450695,54.64,True,True,2026 Wisconsin Attorney General election
-2026,Wisconsin,WI,attorney general,2026 Wisconsin Attorney General election,Candidate,Eric Toney,Republican,1204178,45.36,False,False,2026 Wisconsin Attorney General election
-2026,Wisconsin,WI,attorney general,2026 Wisconsin Attorney General election,Total,,,2654873,100.0,False,False,2026 Wisconsin Attorney General election
-2026,Wisconsin,WI,secretary of state,2026 Wisconsin Secretary of State election,Winning,JoCasta Zamarripa,Democratic,1337691,50.61,True,False,2026 Wisconsin Secretary of State election
-2026,Wisconsin,WI,secretary of state,2026 Wisconsin Secretary of State election,Candidate,Jay Schroeder,Republican,1205464,45.61,False,False,2026 Wisconsin Secretary of State election
-2026,Wisconsin,WI,secretary of state,2026 Wisconsin Secretary of State election,Candidate,Pete Karas,Green,99777,3.78,False,False,2026 Wisconsin Secretary of State election
-2026,Wisconsin,WI,secretary of state,2026 Wisconsin Secretary of State election,Total,,,2642932,100.0,False,False,2026 Wisconsin Secretary of State election
-2026,Wisconsin,WI,state treasurer,2026 Wisconsin State Treasurer election,Winning,Yee Leng Xiong,Democratic,1362292,51.79,True,False,2026 Wisconsin State Treasurer election
-2026,Wisconsin,WI,state treasurer,2026 Wisconsin State Treasurer election,Candidate,John Leiber,Republican,1268099,48.21,False,True,2026 Wisconsin State Treasurer election
-2026,Wisconsin,WI,state treasurer,2026 Wisconsin State Treasurer election,Total,,,2630391,100.0,False,False,2026 Wisconsin State Treasurer election
+2026,Wisconsin,WI,attorney general,2026 Wisconsin Attorney General election,Winning,Josh Kaul,Democratic,1451302,54.61,True,True,2026 Wisconsin Attorney General election
+2026,Wisconsin,WI,attorney general,2026 Wisconsin Attorney General election,Candidate,Eric Toney,Republican,1204388,45.32,False,False,2026 Wisconsin Attorney General election
+2026,Wisconsin,WI,attorney general,2026 Wisconsin Attorney General election,Write-in,,,1646,0.06,False,False,2026 Wisconsin Attorney General election
+2026,Wisconsin,WI,attorney general,2026 Wisconsin Attorney General election,Total,,,2657336,100.0,False,False,2026 Wisconsin Attorney General election
+2026,Wisconsin,WI,secretary of state,2026 Wisconsin Secretary of State election,Winning,JoCasta Zamarripa,Democratic,1337309,50.58,True,False,2026 Wisconsin Secretary of State election
+2026,Wisconsin,WI,secretary of state,2026 Wisconsin Secretary of State election,Candidate,Jay Schroeder,Republican,1205331,45.59,False,False,2026 Wisconsin Secretary of State election
+2026,Wisconsin,WI,secretary of state,2026 Wisconsin Secretary of State election,Candidate,Pete Karas,Green,99852,3.78,False,False,2026 Wisconsin Secretary of State election
+2026,Wisconsin,WI,secretary of state,2026 Wisconsin Secretary of State election,Write-in,,,1528,0.06,False,False,2026 Wisconsin Secretary of State election
+2026,Wisconsin,WI,secretary of state,2026 Wisconsin Secretary of State election,Total,,,2644020,100.0,False,False,2026 Wisconsin Secretary of State election
+2026,Wisconsin,WI,state treasurer,2026 Wisconsin State Treasurer election,Winning,Yee Leng Xiong,Democratic,1362438,51.75,True,False,2026 Wisconsin State Treasurer election
+2026,Wisconsin,WI,state treasurer,2026 Wisconsin State Treasurer election,Candidate,John Leiber,Republican,1268414,48.17,False,True,2026 Wisconsin State Treasurer election
+2026,Wisconsin,WI,state treasurer,2026 Wisconsin State Treasurer election,Write-in,,,2127,0.08,False,False,2026 Wisconsin State Treasurer election
+2026,Wisconsin,WI,state treasurer,2026 Wisconsin State Treasurer election,Total,,,2632979,100.0,False,False,2026 Wisconsin State Treasurer election
 2026,Wisconsin,WI,judicial,2026 Wisconsin Supreme Court election,Winning,Chris Taylor,,905490,60.09,True,False,2026 Wisconsin Supreme Court election
 2026,Wisconsin,WI,judicial,2026 Wisconsin Supreme Court election,Candidate,Maria Lazar,,600256,39.84,False,False,2026 Wisconsin Supreme Court election
 2026,Wisconsin,WI,judicial,2026 Wisconsin Supreme Court election,Write-in,,,1096,0.07,False,False,2026 Wisconsin Supreme Court election
 2026,Wisconsin,WI,judicial,2026 Wisconsin Supreme Court election,Total,,,1506842,100.0,False,False,2026 Wisconsin Supreme Court election
-2026,Wisconsin,WI,governor,2026 Wisconsin gubernatorial election,Winning,David Crowley,Democratic,1440993,54.0,True,False,2026 Wisconsin gubernatorial election
-2026,Wisconsin,WI,governor,2026 Wisconsin gubernatorial election,Candidate,Tom Tiffany,Republican,1227676,46.0,False,False,2026 Wisconsin gubernatorial election
-2026,Wisconsin,WI,governor,2026 Wisconsin gubernatorial election,Total,,,2668669,100.0,False,False,2026 Wisconsin gubernatorial election
+2026,Wisconsin,WI,governor,2026 Wisconsin gubernatorial election,Winning,David Crowley,Democratic,1441175,53.9,True,False,2026 Wisconsin gubernatorial election
+2026,Wisconsin,WI,governor,2026 Wisconsin gubernatorial election,Candidate,Tom Tiffany,Republican,1227984,45.93,False,False,2026 Wisconsin gubernatorial election
+2026,Wisconsin,WI,governor,2026 Wisconsin gubernatorial election,Write-in,,,4650,0.17,False,False,2026 Wisconsin gubernatorial election
+2026,Wisconsin,WI,governor,2026 Wisconsin gubernatorial election,Total,,,2673809,100.0,False,False,2026 Wisconsin gubernatorial election
 2026,Wyoming,WY,secretary of state,2026 Wyoming Secretary of State election,Winning,Robert Short,Republican,124940,67.62,True,False,2026 Wyoming Secretary of State election
 2026,Wyoming,WY,secretary of state,2026 Wyoming Secretary of State election,Candidate,Bryan McCarty,Democratic,43877,23.75,False,False,2026 Wyoming Secretary of State election
 2026,Wyoming,WY,secretary of state,2026 Wyoming Secretary of State election,Candidate,Tamara Trujillo,Constitution,15507,8.39,False,False,2026 Wyoming Secretary of State election
