@@ -16945,26 +16945,26 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Nebraska,NE,State Senate,48,general,Jessica Landers,Republican,880.0,18.8,True,False
 2026,Nebraska,NE,State Senate,48,general,Kurt Zadina,Republican,516.0,11.03,False,False
 2026,Nebraska,NE,State Senate,48,general,Sam Landers,Nonpartisan,417.0,8.91,False,False
-2026,Nevada,NV,State Senate,2,general,Edgar Flores,,,,True,False
-2026,Nevada,NV,State Senate,8,general,Marilyn Dondero Loop,,,,True,False
-2026,Nevada,NV,State Senate,8,general,"George E. Harris (Republican) 42.64% (22,679)",,,,False,False
-2026,Nevada,NV,State Senate,9,general,Melanie Scheible,,,,True,False
-2026,Nevada,NV,State Senate,9,general,"Maria Thompson (Republican) 37.48% (17,605)",,,,False,False
-2026,Nevada,NV,State Senate,10,general,Fabian Doñate,,,,True,False
-2026,Nevada,NV,State Senate,12,general,Julie Pazina,,,,True,False
-2026,Nevada,NV,State Senate,12,general,"Rafael Arroyo (Republican) 39.87% (20,871)",,,,False,False
-2026,Nevada,NV,State Senate,13,general,Skip Daly,,,,True,False
-2026,Nevada,NV,State Senate,13,general,"Matthew R. Buehler (Republican) 27.40% (11,377)",,,,False,False
-2026,Nevada,NV,State Senate,13,general,"Charlene Young (Independent American) 3.83% (1,592)",,,,False,False
-2026,Nevada,NV,State Senate,14,general,Ira Hansen,,,,True,False
-2026,Nevada,NV,State Senate,16,general,Lisa Krasner,,,,True,False
-2026,Nevada,NV,State Senate,16,general,"Chrystal L. Roll (Democratic) 46.14% (34,564)",,,,False,False
-2026,Nevada,NV,State Senate,17,general,Robin Titus,,,,True,False
-2026,Nevada,NV,State Senate,17,general,"Lynne Ballatore (Democratic) 31.14% (20,482)",,,,False,False
-2026,Nevada,NV,State Senate,20,general,Danielle Gallant,,,,True,False
-2026,Nevada,NV,State Senate,20,general,"Calvin Sandoval (Democratic) 43.60% (32,308)",,,,False,False
-2026,Nevada,NV,State Senate,21,general,James Ohrenschall,,,,True,False
-2026,Nevada,NV,State Senate,21,general,"Al Rojas (Republican) 33.69% (13,259)",,,,False,False
+2026,Nevada,NV,State Senate,2,general,Edgar Flores,Democratic,,,True,False
+2026,Nevada,NV,State Senate,8,general,Marilyn Dondero Loop,Democratic,,,True,False
+2026,Nevada,NV,State Senate,8,general,"George E. Harris (Republican) 42.64% (22,679)",Republican,,,False,False
+2026,Nevada,NV,State Senate,9,general,Melanie Scheible,Democratic,,,True,False
+2026,Nevada,NV,State Senate,9,general,"Maria Thompson (Republican) 37.48% (17,605)",Republican,,,False,False
+2026,Nevada,NV,State Senate,10,general,Fabian Doñate,Democratic,,,True,False
+2026,Nevada,NV,State Senate,12,general,Julie Pazina,Democratic,,,True,False
+2026,Nevada,NV,State Senate,12,general,"Rafael Arroyo (Republican) 39.87% (20,871)",Republican,,,False,False
+2026,Nevada,NV,State Senate,13,general,Skip Daly,Democratic,,,True,False
+2026,Nevada,NV,State Senate,13,general,"Matthew R. Buehler (Republican) 27.40% (11,377)",Republican,,,False,False
+2026,Nevada,NV,State Senate,13,general,"Charlene Young (Independent American) 3.83% (1,592)",Independent American,,,False,False
+2026,Nevada,NV,State Senate,14,general,Ira Hansen,Republican,,,True,False
+2026,Nevada,NV,State Senate,16,general,Lisa Krasner,Republican,,,True,False
+2026,Nevada,NV,State Senate,16,general,"Chrystal L. Roll (Democratic) 46.14% (34,564)",Democratic,,,False,False
+2026,Nevada,NV,State Senate,17,general,Robin Titus,Republican,,,True,False
+2026,Nevada,NV,State Senate,17,general,"Lynne Ballatore (Democratic) 31.14% (20,482)",Democratic,,,False,False
+2026,Nevada,NV,State Senate,20,general,Danielle Gallant,Republican,,,True,False
+2026,Nevada,NV,State Senate,20,general,"Calvin Sandoval (Democratic) 43.60% (32,308)",Democratic,,,False,False
+2026,Nevada,NV,State Senate,21,general,James Ohrenschall,Democratic,,,True,False
+2026,Nevada,NV,State Senate,21,general,"Al Rojas (Republican) 33.69% (13,259)",Republican,,,False,False
 2026,New Hampshire,NH,State Senate,1,general,David Rochefort,Republican,12987.0,53.32,True,True
 2026,New Hampshire,NH,State Senate,1,general,Cathleen Fountain,Democratic,11361.0,46.65,False,False
 2026,New Hampshire,NH,State Senate,2,general,Kurt Webber,Democratic,14563.0,52.12,True,False
@@ -17407,6 +17407,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Pennsylvania,PA,State Senate,46,general,Camera C. Bartolotta,Republican,50400.0,56.0,True,False
 2026,Pennsylvania,PA,State Senate,46,general,Jodie Borello,Independent,39621.0,44.0,False,False
 2026,Pennsylvania,PA,State Senate,48,general,Chris Gebhard,Republican,61192.0,62.0,True,False
+2026,Pennsylvania,PA,State Senate,48,general,Wayne Moyer,Democratic,37583.0,38.0,False,False
 2026,Pennsylvania,PA,State Senate,50,general,Michele Brooks,Republican,59708.0,64.2,True,False
 2026,Rhode Island,RI,State Senate,4,general,Stefano Famiglietti,Democratic,1706.0,83.02,True,True
 2026,Rhode Island,RI,State Senate,4,general,Alex Asermely,Republican,333.0,16.2,False,False

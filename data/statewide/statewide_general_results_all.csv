@@ -5062,9 +5062,9 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,California,CA,superintendent of public instruction,2026 California Superintendent of Public Instruction runoff election,Winning,Richard Barrera,,6632963,59.04,True,False,2026 California Superintendent of Public Instruction election
 2026,California,CA,superintendent of public instruction,2026 California Superintendent of Public Instruction runoff election,Candidate,Sonja Shaw,,4602504,40.96,False,False,2026 California Superintendent of Public Instruction election
 2026,California,CA,superintendent of public instruction,2026 California Superintendent of Public Instruction runoff election,Total,,,11235467,100.0,False,False,2026 California Superintendent of Public Instruction election
-2026,California,CA,governor,2026 California gubernatorial election,Winning,Xavier Becerra,Democratic,8740865,65.66,True,False,2026 California gubernatorial election
-2026,California,CA,governor,2026 California gubernatorial election,Candidate,Steve Hilton,Republican,4571086,34.34,False,False,2026 California gubernatorial election
-2026,California,CA,governor,2026 California gubernatorial election,Total,,,13311951,100.0,False,False,2026 California gubernatorial election
+2026,California,CA,governor,2026 California gubernatorial election,Winning,Xavier Becerra,Democratic,8746845,65.66,True,False,2026 California gubernatorial election
+2026,California,CA,governor,2026 California gubernatorial election,Candidate,Steve Hilton,Republican,4574410,34.34,False,False,2026 California gubernatorial election
+2026,California,CA,governor,2026 California gubernatorial election,Total,,,13321255,100.0,False,False,2026 California gubernatorial election
 2026,Colorado,CO,attorney general,2026 Colorado Attorney General election,Winning,Jena Griswold,Democratic,1561708,59.03,True,False,2026 Colorado Attorney General election
 2026,Colorado,CO,attorney general,2026 Colorado Attorney General election,Candidate,Michael J. Allen,Republican,1083814,40.97,False,False,2026 Colorado Attorney General election
 2026,Colorado,CO,attorney general,2026 Colorado Attorney General election,Total,,,2645522,100.0,False,False,2026 Colorado Attorney General election
@@ -5281,39 +5281,39 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Iowa,IA,governor,2026 Iowa gubernatorial election,Candidate,Zach Lahn,Republican,608025,44.4,False,False,2026 Iowa gubernatorial election
 2026,Iowa,IA,governor,2026 Iowa gubernatorial election,Write-in,,,1756,0.13,False,False,2026 Iowa gubernatorial election
 2026,Iowa,IA,governor,2026 Iowa gubernatorial election,Total,,,1369351,100.0,False,False,2026 Iowa gubernatorial election
-2026,Kansas,KS,attorney general,2026 Kansas Attorney General election,Winning,Chris Mann,Democratic,552753,50.62,True,False,2026 Kansas Attorney General election
-2026,Kansas,KS,attorney general,2026 Kansas Attorney General election,Candidate,Kris Kobach,Republican,539297,49.38,False,True,2026 Kansas Attorney General election
-2026,Kansas,KS,attorney general,2026 Kansas Attorney General election,Total,,,1092050,100.0,False,False,2026 Kansas Attorney General election
-2026,Kansas,KS,insurance commissioner,2026 Kansas Insurance Commissioner election results,Winning,Daniel Hawkins,Republican,530494,49.0,True,False,2026 Kansas Insurance Commissioner election
-2026,Kansas,KS,insurance commissioner,2026 Kansas Insurance Commissioner election results,Candidate,Dinah Sykes,Democratic,513291,47.41,False,False,2026 Kansas Insurance Commissioner election
-2026,Kansas,KS,insurance commissioner,2026 Kansas Insurance Commissioner election results,Candidate,Ric Koehn,Libertarian,38773,3.58,False,False,2026 Kansas Insurance Commissioner election
-2026,Kansas,KS,insurance commissioner,2026 Kansas Insurance Commissioner election results,Total,,,1082558,100.0,False,False,2026 Kansas Insurance Commissioner election
-2026,Kansas,KS,secretary of state,2026 Kansas Secretary of State election results,Winning,Pat Proctor,Republican,524555,48.29,True,False,2026 Kansas Secretary of State election
-2026,Kansas,KS,secretary of state,2026 Kansas Secretary of State election results,Candidate,Jennifer Day,Democratic,515738,47.48,False,False,2026 Kansas Secretary of State election
-2026,Kansas,KS,secretary of state,2026 Kansas Secretary of State election results,Candidate,Scott Morgan,United Kansas,46036,4.24,False,False,2026 Kansas Secretary of State election
-2026,Kansas,KS,secretary of state,2026 Kansas Secretary of State election results,Total,,,1086329,100.0,False,False,2026 Kansas Secretary of State election
-2026,Kansas,KS,state board of education,"District 1 – 2026 Kansas State Board of Education election, district 1",Winning,Amy Cawvey,Republican,55908,54.56,True,False,2026 Kansas State Board of Education election
-2026,Kansas,KS,state board of education,"District 1 – 2026 Kansas State Board of Education election, district 1",Candidate,Jennifer Lloyd,Democratic,46555,45.44,False,False,2026 Kansas State Board of Education election
-2026,Kansas,KS,state board of education,"District 1 – 2026 Kansas State Board of Education election, district 1",Total,,,102463,100.0,False,False,2026 Kansas State Board of Education election
-2026,Kansas,KS,state board of education,"District 3 – 2026 Kansas State Board of Education election, district 3",Winning,Amy Diediker,Democratic,74694,55.17,True,False,2026 Kansas State Board of Education election
-2026,Kansas,KS,state board of education,"District 3 – 2026 Kansas State Board of Education election, district 3",Candidate,Jim McMullen,Republican,60691,44.83,False,False,2026 Kansas State Board of Education election
-2026,Kansas,KS,state board of education,"District 3 – 2026 Kansas State Board of Education election, district 3",Total,,,135385,100.0,False,False,2026 Kansas State Board of Education election
-2026,Kansas,KS,state board of education,"District 5 – 2026 Kansas State Board of Education election, district 5",Winning,Jean Clifford,Republican,65273,73.09,True,False,2026 Kansas State Board of Education election
-2026,Kansas,KS,state board of education,"District 5 – 2026 Kansas State Board of Education election, district 5",Candidate,Lorie Wood,Democratic,24034,26.91,False,False,2026 Kansas State Board of Education election
-2026,Kansas,KS,state board of education,"District 5 – 2026 Kansas State Board of Education election, district 5",Total,,,89307,100.0,False,False,2026 Kansas State Board of Education election
-2026,Kansas,KS,state board of education,"District 7 – 2026 Kansas State Board of Education election, district 7",Winning,Alana McWilliams,Republican,67578,62.75,True,False,2026 Kansas State Board of Education election
-2026,Kansas,KS,state board of education,"District 7 – 2026 Kansas State Board of Education election, district 7",Candidate,Ann Zimmerman,Democratic,40117,37.25,False,False,2026 Kansas State Board of Education election
-2026,Kansas,KS,state board of education,"District 7 – 2026 Kansas State Board of Education election, district 7",Total,,,107695,100.0,False,False,2026 Kansas State Board of Education election
-2026,Kansas,KS,state board of education,"District 9 – 2026 Kansas State Board of Education election, district 9",Winning,Destry Brown,Republican,68050,68.5,True,False,2026 Kansas State Board of Education election
-2026,Kansas,KS,state board of education,"District 9 – 2026 Kansas State Board of Education election, district 9",Candidate,Heather Guernsey,Democratic,31291,31.5,False,False,2026 Kansas State Board of Education election
-2026,Kansas,KS,state board of education,"District 9 – 2026 Kansas State Board of Education election, district 9",Total,,,99341,100.0,False,False,2026 Kansas State Board of Education election
-2026,Kansas,KS,state treasurer,2026 Kansas State Treasurer election results,Winning,Steven Johnson,Republican,554383,51.18,True,True,2026 Kansas State Treasurer election
-2026,Kansas,KS,state treasurer,2026 Kansas State Treasurer election results,Candidate,Juan Luengo,Democratic,479827,44.29,False,False,2026 Kansas State Treasurer election
-2026,Kansas,KS,state treasurer,2026 Kansas State Treasurer election results,Candidate,Eric Lund,Libertarian,49091,4.53,False,False,2026 Kansas State Treasurer election
-2026,Kansas,KS,state treasurer,2026 Kansas State Treasurer election results,Total,,,1083301,100.0,False,False,2026 Kansas State Treasurer election
-2026,Kansas,KS,governor,2026 Kansas gubernatorial election,Winning,Cindy Holscher,Democratic,562012,50.51,True,False,2026 Kansas gubernatorial election
-2026,Kansas,KS,governor,2026 Kansas gubernatorial election,Candidate,Ty Masterson,Republican,550643,49.49,False,False,2026 Kansas gubernatorial election
-2026,Kansas,KS,governor,2026 Kansas gubernatorial election,Total,,,1112655,100.0,False,False,2026 Kansas gubernatorial election
+2026,Kansas,KS,attorney general,2026 Kansas Attorney General election,Winning,Chris Mann,Democratic,563794,50.76,True,False,2026 Kansas Attorney General election
+2026,Kansas,KS,attorney general,2026 Kansas Attorney General election,Candidate,Kris Kobach,Republican,546854,49.24,False,True,2026 Kansas Attorney General election
+2026,Kansas,KS,attorney general,2026 Kansas Attorney General election,Total,,,1110648,100.0,False,False,2026 Kansas Attorney General election
+2026,Kansas,KS,insurance commissioner,2026 Kansas Insurance Commissioner election results,Winning,Daniel Hawkins,Republican,538046,48.86,True,False,2026 Kansas Insurance Commissioner election
+2026,Kansas,KS,insurance commissioner,2026 Kansas Insurance Commissioner election results,Candidate,Dinah Sykes,Democratic,523535,47.55,False,False,2026 Kansas Insurance Commissioner election
+2026,Kansas,KS,insurance commissioner,2026 Kansas Insurance Commissioner election results,Candidate,Ric Koehn,Libertarian,39530,3.58,False,False,2026 Kansas Insurance Commissioner election
+2026,Kansas,KS,insurance commissioner,2026 Kansas Insurance Commissioner election results,Total,,,1101111,100.0,False,False,2026 Kansas Insurance Commissioner election
+2026,Kansas,KS,secretary of state,2026 Kansas Secretary of State election results,Winning,Pat Proctor,Republican,531709,48.13,True,False,2026 Kansas Secretary of State election
+2026,Kansas,KS,secretary of state,2026 Kansas Secretary of State election results,Candidate,Jennifer Day,Democratic,526060,47.61,False,False,2026 Kansas Secretary of State election
+2026,Kansas,KS,secretary of state,2026 Kansas Secretary of State election results,Candidate,Scott Morgan,United Kansas,47043,4.26,False,False,2026 Kansas Secretary of State election
+2026,Kansas,KS,secretary of state,2026 Kansas Secretary of State election results,Total,,,1104812,100.0,False,False,2026 Kansas Secretary of State election
+2026,Kansas,KS,state board of education,"District 1 – 2026 Kansas State Board of Education election, district 1",Winning,Amy Cawvey,Republican,56502,54.49,True,False,2026 Kansas State Board of Education election
+2026,Kansas,KS,state board of education,"District 1 – 2026 Kansas State Board of Education election, district 1",Candidate,Jennifer Lloyd,Democratic,47183,45.51,False,False,2026 Kansas State Board of Education election
+2026,Kansas,KS,state board of education,"District 1 – 2026 Kansas State Board of Education election, district 1",Total,,,103685,100.0,False,False,2026 Kansas State Board of Education election
+2026,Kansas,KS,state board of education,"District 3 – 2026 Kansas State Board of Education election, district 3",Winning,Amy Diediker,Democratic,75997,55.26,True,False,2026 Kansas State Board of Education election
+2026,Kansas,KS,state board of education,"District 3 – 2026 Kansas State Board of Education election, district 3",Candidate,Jim McMullen,Republican,61533,44.74,False,False,2026 Kansas State Board of Education election
+2026,Kansas,KS,state board of education,"District 3 – 2026 Kansas State Board of Education election, district 3",Total,,,137530,100.0,False,False,2026 Kansas State Board of Education election
+2026,Kansas,KS,state board of education,"District 5 – 2026 Kansas State Board of Education election, district 5",Winning,Jean Clifford,Republican,66158,72.85,True,False,2026 Kansas State Board of Education election
+2026,Kansas,KS,state board of education,"District 5 – 2026 Kansas State Board of Education election, district 5",Candidate,Lorie Wood,Democratic,24659,27.15,False,False,2026 Kansas State Board of Education election
+2026,Kansas,KS,state board of education,"District 5 – 2026 Kansas State Board of Education election, district 5",Total,,,90817,100.0,False,False,2026 Kansas State Board of Education election
+2026,Kansas,KS,state board of education,"District 7 – 2026 Kansas State Board of Education election, district 7",Winning,Alana McWilliams,Republican,68337,62.67,True,False,2026 Kansas State Board of Education election
+2026,Kansas,KS,state board of education,"District 7 – 2026 Kansas State Board of Education election, district 7",Candidate,Ann Zimmerman,Democratic,40711,37.33,False,False,2026 Kansas State Board of Education election
+2026,Kansas,KS,state board of education,"District 7 – 2026 Kansas State Board of Education election, district 7",Total,,,109048,100.0,False,False,2026 Kansas State Board of Education election
+2026,Kansas,KS,state board of education,"District 9 – 2026 Kansas State Board of Education election, district 9",Winning,Destry Brown,Republican,67799,68.33,True,False,2026 Kansas State Board of Education election
+2026,Kansas,KS,state board of education,"District 9 – 2026 Kansas State Board of Education election, district 9",Candidate,Heather Guernsey,Democratic,31430,31.67,False,False,2026 Kansas State Board of Education election
+2026,Kansas,KS,state board of education,"District 9 – 2026 Kansas State Board of Education election, district 9",Total,,,99229,100.0,False,False,2026 Kansas State Board of Education election
+2026,Kansas,KS,state treasurer,2026 Kansas State Treasurer election results,Winning,Steven Johnson,Republican,561840,51.0,True,True,2026 Kansas State Treasurer election
+2026,Kansas,KS,state treasurer,2026 Kansas State Treasurer election results,Candidate,Juan Luengo,Democratic,489753,44.45,False,False,2026 Kansas State Treasurer election
+2026,Kansas,KS,state treasurer,2026 Kansas State Treasurer election results,Candidate,Eric Lund,Libertarian,50108,4.55,False,False,2026 Kansas State Treasurer election
+2026,Kansas,KS,state treasurer,2026 Kansas State Treasurer election results,Total,,,1101701,100.0,False,False,2026 Kansas State Treasurer election
+2026,Kansas,KS,governor,2026 Kansas gubernatorial election,Winning,Cindy Holscher,Democratic,562367,50.5,True,False,2026 Kansas gubernatorial election
+2026,Kansas,KS,governor,2026 Kansas gubernatorial election,Candidate,Ty Masterson,Republican,551225,49.5,False,False,2026 Kansas gubernatorial election
+2026,Kansas,KS,governor,2026 Kansas gubernatorial election,Total,,,1113592,100.0,False,False,2026 Kansas gubernatorial election
 2026,Louisiana,LA,state board of education,2026 Louisiana Board of Elementary and Secondary Education District 1 special election,Winning,Joseph Cao,Republican,127178,63.34,True,True,2026 Louisiana Board of Elementary and Secondary Education special election
 2026,Louisiana,LA,state board of education,2026 Louisiana Board of Elementary and Secondary Education District 1 special election,Candidate,Angela Hershey,Democratic,73614,36.66,False,False,2026 Louisiana Board of Elementary and Secondary Education special election
 2026,Louisiana,LA,state board of education,2026 Louisiana Board of Elementary and Secondary Education District 1 special election,Total,,,200792,100.0,False,False,2026 Louisiana Board of Elementary and Secondary Education special election
@@ -5505,10 +5505,10 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Nebraska,NE,state treasurer,2026 Nebraska State Treasurer election,Winning,Joey Spellerberg,Republican,433312,58.11,True,True,2026 Nebraska State Treasurer election
 2026,Nebraska,NE,state treasurer,2026 Nebraska State Treasurer election,Candidate,Daniel Ebers,Democratic,312366,41.89,False,False,2026 Nebraska State Treasurer election
 2026,Nebraska,NE,state treasurer,2026 Nebraska State Treasurer election,Total,,,745678,100.0,False,False,2026 Nebraska State Treasurer election
-2026,Nebraska,NE,governor,2026 Nebraska gubernatorial election,Winning,Jim Pillen (incumbent) Joe Kelly,Republican,385502,50.18,True,True,2026 Nebraska gubernatorial election
-2026,Nebraska,NE,governor,2026 Nebraska gubernatorial election,Candidate,Lynne Walz Ben Steffen,Democratic,328306,42.73,False,False,2026 Nebraska gubernatorial election
-2026,Nebraska,NE,governor,2026 Nebraska gubernatorial election,Candidate,Brett Lindstrom Mike Picard,America First Party (nebraska),33765,4.39,False,False,2026 Nebraska gubernatorial election
-2026,Nebraska,NE,governor,2026 Nebraska gubernatorial election,Candidate,Rick Beard Keenya Barnes,Now,20694,2.69,False,False,2026 Nebraska gubernatorial election
+2026,Nebraska,NE,governor,2026 Nebraska gubernatorial election,Winning,Jim Pillen,Republican,385502,50.18,True,True,2026 Nebraska gubernatorial election
+2026,Nebraska,NE,governor,2026 Nebraska gubernatorial election,Candidate,Lynne Walz,Democratic,328306,42.73,False,False,2026 Nebraska gubernatorial election
+2026,Nebraska,NE,governor,2026 Nebraska gubernatorial election,Candidate,Brett Lindstrom,America First Party (nebraska),33765,4.39,False,False,2026 Nebraska gubernatorial election
+2026,Nebraska,NE,governor,2026 Nebraska gubernatorial election,Candidate,Rick Beard,Now,20694,2.69,False,False,2026 Nebraska gubernatorial election
 2026,Nebraska,NE,governor,2026 Nebraska gubernatorial election,Total,,,768267,100.0,False,False,2026 Nebraska gubernatorial election
 2026,Nevada,NV,attorney general,2026 Nevada Attorney General election,Winning,Nicole Cannizzaro,Democratic,613597,56.49,True,False,2026 Nevada Attorney General election
 2026,Nevada,NV,attorney general,2026 Nevada Attorney General election,Candidate,Adriana Guzmán Fralick,Republican,448319,41.28,False,False,2026 Nevada Attorney General election
@@ -5662,7 +5662,7 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Ohio,OH,governor,2026 Ohio gubernatorial election (est. 98% reporting),Winning,Amy Acton,Democratic,2441612,52.48,True,False,2026 Ohio gubernatorial election
 2026,Ohio,OH,governor,2026 Ohio gubernatorial election (est. 98% reporting),Candidate,Vivek Ramaswamy,Republican,2055928,44.22,False,False,2026 Ohio gubernatorial election
 2026,Ohio,OH,governor,2026 Ohio gubernatorial election (est. 98% reporting),Candidate,Don Kissick,Libertarian,153583,3.3,False,False,2026 Ohio gubernatorial election
-2026,Ohio,OH,governor,2026 Ohio gubernatorial election (est. 98% reporting),Total,,,4651123,,False,False,2026 Ohio gubernatorial election
+2026,Ohio,OH,governor,2026 Ohio gubernatorial election (est. 98% reporting),Total,,,4651123,100.0,False,False,2026 Ohio gubernatorial election
 2026,Oklahoma,OK,attorney general,2026 Oklahoma Attorney General election,Winning,Jon Echols,Republican,617671,55.33,True,False,2026 Oklahoma Attorney General election
 2026,Oklahoma,OK,attorney general,2026 Oklahoma Attorney General election,Candidate,Nick Coffey,Democratic,498671,44.67,False,False,2026 Oklahoma Attorney General election
 2026,Oklahoma,OK,attorney general,2026 Oklahoma Attorney General election,Total,,,1116342,100.0,False,False,2026 Oklahoma Attorney General election

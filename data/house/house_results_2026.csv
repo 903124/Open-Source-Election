@@ -270,23 +270,42 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2026,house,Idaho,ID,2,330667,Tripp Hutchinson,Independent,11641,3.5,False,False,False
 2026,house,Idaho,ID,2,330667,Emre Houser,Independent,7857,2.4,False,False,False
 2026,house,Idaho,ID,2,330667,Will Johanson,Libertarian,7145,2.2,False,False,False
-2026,house,Illinois,IL,1,243777,Jonathan Jackson,Democratic,176829,100.0,True,False,False
-2026,house,Illinois,IL,2,225058,Donna Miller,Democratic,164626,100.0,True,False,True
-2026,house,Illinois,IL,3,204917,Delia Ramirez,Democratic,158936,100.0,True,False,False
-2026,house,Illinois,IL,4,164261,Patty García,Democratic,,100.0,True,False,True
-2026,house,Illinois,IL,5,280535,Mike Quigley,Democratic,216862,100.0,True,False,False
-2026,house,Illinois,IL,6,268992,Sean Casten,Democratic,169468,100.0,True,False,False
-2026,house,Illinois,IL,7,210224,La Shawn Ford,Democratic,187845,100.0,True,False,True
-2026,house,Illinois,IL,8,217406,Melissa Bean,Democratic,140071,100.0,True,False,True
-2026,house,Illinois,IL,9,265706,Daniel Biss,Democratic,204450,100.0,True,False,True
-2026,house,Illinois,IL,10,243213,Brad Schneider,Democratic,171351,100.0,True,False,False
-2026,house,Illinois,IL,11,270404,Bill Foster,Democratic,174344,100.0,True,False,False
-2026,house,Illinois,IL,12,282181,Mike Bost,Republican,196089,100.0,True,False,False
-2026,house,Illinois,IL,13,252404,Nikki Budzinski,Democratic,158289,100.0,True,False,False
-2026,house,Illinois,IL,14,249656,Lauren Underwood,Democratic,156983,100.0,True,False,False
-2026,house,Illinois,IL,15,288536,Mary Miller,Republican,192933,100.0,True,False,False
-2026,house,Illinois,IL,16,296307,Darin LaHood,Republican,173911,100.0,True,False,False
-2026,house,Illinois,IL,17,236342,Eric Sorensen,Democratic,142220,100.0,True,False,False
+2026,house,Illinois,IL,1,243777,Jonathan Jackson,Democratic,176829,72.5,True,False,False
+2026,house,Illinois,IL,1,243777,Christian Maxwell,Republican,66948,27.5,False,False,False
+2026,house,Illinois,IL,2,225058,Donna Miller,Democratic,164626,73.1,True,False,True
+2026,house,Illinois,IL,2,225058,Michael Noack,Republican,60432,26.9,False,False,True
+2026,house,Illinois,IL,3,204917,Delia Ramirez,Democratic,158936,77.6,True,False,False
+2026,house,Illinois,IL,3,204917,Angel Oakley,Republican,45981,22.4,False,False,False
+2026,house,Illinois,IL,4,164261,Patty García,Democratic,,71.4,True,False,True
+2026,house,Illinois,IL,4,164261,Lupe Castillo,Republican,25936,15.8,False,False,True
+2026,house,Illinois,IL,4,164261,Chris Getty,Independent,15020,9.1,False,False,True
+2026,house,Illinois,IL,4,164261,Ed Hershey,Working Class,6032,3.7,False,False,True
+2026,house,Illinois,IL,5,280535,Mike Quigley,Democratic,216862,77.3,True,False,False
+2026,house,Illinois,IL,5,280535,Tommy Hanson,Republican,63673,22.7,False,False,False
+2026,house,Illinois,IL,6,268992,Sean Casten,Democratic,169468,63.0,True,False,False
+2026,house,Illinois,IL,6,268992,Niki Conforti,Republican,99524,37.0,False,False,False
+2026,house,Illinois,IL,7,210224,La Shawn Ford,Democratic,187845,89.4,True,False,True
+2026,house,Illinois,IL,7,210224,Chad Koppie,Republican,22379,10.6,False,False,True
+2026,house,Illinois,IL,8,217406,Melissa Bean,Democratic,140071,64.4,True,False,True
+2026,house,Illinois,IL,8,217406,Jennifer Davis,Republican,77335,35.6,False,False,True
+2026,house,Illinois,IL,9,265706,Daniel Biss,Democratic,204450,76.9,True,False,True
+2026,house,Illinois,IL,9,265706,John Elleson,Republican,61256,23.1,False,False,True
+2026,house,Illinois,IL,10,243213,Brad Schneider,Democratic,171351,70.5,True,False,False
+2026,house,Illinois,IL,10,243213,Carl Lambrecht,Republican,71862,29.5,False,False,False
+2026,house,Illinois,IL,11,270404,Bill Foster,Democratic,174344,64.5,True,False,False
+2026,house,Illinois,IL,11,270404,Jeff Walter,Republican,96060,35.5,False,False,False
+2026,house,Illinois,IL,12,282181,Mike Bost,Republican,196089,69.5,True,False,False
+2026,house,Illinois,IL,12,282181,Julie Fortier,Democratic,86092,30.5,False,False,False
+2026,house,Illinois,IL,13,252404,Nikki Budzinski,Democratic,158289,62.7,True,False,False
+2026,house,Illinois,IL,13,252404,Jeff Wilson,Republican,94115,37.3,False,False,False
+2026,house,Illinois,IL,14,249656,Lauren Underwood,Democratic,156983,62.9,True,False,False
+2026,house,Illinois,IL,14,249656,James Marter,Republican,92673,37.1,False,False,False
+2026,house,Illinois,IL,15,288536,Mary Miller,Republican,192933,66.9,True,False,False
+2026,house,Illinois,IL,15,288536,Jennifer Todd,Democratic,95603,33.1,False,False,False
+2026,house,Illinois,IL,16,296307,Darin LaHood,Republican,173911,58.7,True,False,False
+2026,house,Illinois,IL,16,296307,Paul Nolley,Democratic,122396,41.3,False,False,False
+2026,house,Illinois,IL,17,236342,Eric Sorensen,Democratic,142220,60.2,True,False,False
+2026,house,Illinois,IL,17,236342,Dillan Vancil,Republican,94122,39.8,False,False,False
 2026,house,Indiana,IN,1,225805,Frank J. Mrvan,Democratic,,63.0,True,False,False
 2026,house,Indiana,IN,1,225805,Barb Regnitz,Republican,83468,37.0,False,False,False
 2026,house,Indiana,IN,2,193204,Rudy Yakym,Republican,98918,51.2,True,False,False
@@ -319,18 +338,18 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2026,house,Iowa,IA,3,353991,Zach Nunn,Republican,163687,46.2,False,False,False
 2026,house,Iowa,IA,4,303490,Chris McGowan,Republican,178960,59.0,True,False,True
 2026,house,Iowa,IA,4,303490,David Dawson,Democratic,,40.9,False,False,True
-2026,house,Kansas,KS,1,256411,Tracey Mann,Republican,151805,59.2,True,False,False
-2026,house,Kansas,KS,1,256411,Lauren Reinhold,Democratic,97628,38.1,False,False,False
-2026,house,Kansas,KS,1,256411,Steven Jacob,Libertarian,6978,2.7,False,False,False
-2026,house,Kansas,KS,2,248684,Derek Schmidt,Republican,126915,51.0,True,False,False
-2026,house,Kansas,KS,2,248684,Don Coover,Democratic,112365,45.2,False,False,False
-2026,house,Kansas,KS,2,248684,John Hauer,Libertarian,9404,3.8,False,False,False
-2026,house,Kansas,KS,3,343130,Sharice Davids,Democratic,204626,59.6,True,False,False
-2026,house,Kansas,KS,3,343130,Eric Jenkins,Republican,131418,38.3,False,False,False
-2026,house,Kansas,KS,3,343130,Steven Hohe,Libertarian,,2.1,False,False,False
-2026,house,Kansas,KS,4,264906,Ron Estes,Republican,141285,53.3,True,False,False
-2026,house,Kansas,KS,4,264906,Katy Tyndell,Democratic,117274,44.3,False,False,False
-2026,house,Kansas,KS,4,264906,Drew Cranmer,Libertarian,6347,2.4,False,False,False
+2026,house,Kansas,KS,1,257704,Tracey Mann,Republican,152521,59.2,True,False,False
+2026,house,Kansas,KS,1,257704,Lauren Reinhold,Democratic,98159,38.1,False,False,False
+2026,house,Kansas,KS,1,257704,Steven Jacob,Libertarian,7024,2.7,False,False,False
+2026,house,Kansas,KS,2,249084,Derek Schmidt,Republican,127189,51.0,True,False,False
+2026,house,Kansas,KS,2,249084,Don Coover,Democratic,112472,45.2,False,False,False
+2026,house,Kansas,KS,2,249084,John Hauer,Libertarian,9423,3.8,False,False,False
+2026,house,Kansas,KS,3,343269,Sharice Davids,Democratic,204691,59.6,True,False,False
+2026,house,Kansas,KS,3,343269,Eric Jenkins,Republican,131489,38.3,False,False,False
+2026,house,Kansas,KS,3,343269,Steven Hohe,Libertarian,,2.1,False,False,False
+2026,house,Kansas,KS,4,264990,Ron Estes,Republican,141349,53.3,True,False,False
+2026,house,Kansas,KS,4,264990,Katy Tyndell,Democratic,117291,44.3,False,False,False
+2026,house,Kansas,KS,4,264990,Drew Cranmer,Libertarian,6350,2.4,False,False,False
 2026,house,Kentucky,KY,1,229170,James Comer,Republican,,67.6,True,False,False
 2026,house,Kentucky,KY,1,229170,Drew Williams,Democratic,,32.4,False,False,False
 2026,house,Kentucky,KY,2,231058,Brett Guthrie,Republican,,62.8,True,False,False
@@ -490,6 +509,8 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2026,house,Michigan,MI,13,274923,Simone Coleman,Working Class,5760,2.1,False,False,False
 2026,house,Michigan,MI,13,274923,Chris Dardzinski,Constitution,2670,1.0,False,False,False
 2026,house,Michigan,MI,13,274923,Raelyn Light,Green,1554,0.6,False,False,False
+2026,house,Minnesota,MN,1,326197,Jake Johnson,DFL,163154,50.0,True,False,False
+2026,house,Minnesota,MN,1,326197,Brad Finstad,Republican,162837,49.9,False,False,False
 2026,house,Minnesota,MN,2,375243,Matt Little,DFL,214282,57.1,True,False,True
 2026,house,Minnesota,MN,2,375243,Eric Pratt,Republican,160646,42.8,False,False,True
 2026,house,Minnesota,MN,3,378010,Kelly Morrison,DFL,242087,64.0,True,False,False
@@ -517,14 +538,30 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2026,house,Mississippi,MS,4,219707,Mike Ezell,Republican,133614,60.8,True,False,False
 2026,house,Mississippi,MS,4,219707,Jeffrey Hulum III,Democratic,79367,36.1,False,False,False
 2026,house,Mississippi,MS,4,219707,Carl Boyanton,Independent,6726,3.1,False,False,False
-2026,house,Missouri,MO,1,232096,Wesley Bell,Democratic,189175,100.0,True,False,False
-2026,house,Missouri,MO,2,331391,Fred Wellman,Democratic,169477,100.0,True,False,False
-2026,house,Missouri,MO,3,282239,Bob Onder,Republican,149239,100.0,True,False,False
-2026,house,Missouri,MO,4,250948,Mark Alford,Republican,154236,100.0,True,False,False
-2026,house,Missouri,MO,5,257956,Emanuel Cleaver,Democratic,179256,100.0,True,False,False
-2026,house,Missouri,MO,6,257824,Chris Stigall,Republican,151219,100.0,True,False,True
-2026,house,Missouri,MO,7,253572,Eric Burlison,Republican,157599,100.0,True,False,False
-2026,house,Missouri,MO,8,225424,Jason Smith,Republican,152677,100.0,True,False,False
+2026,house,Missouri,MO,1,232096,Wesley Bell,Democratic,189175,81.5,True,False,False
+2026,house,Missouri,MO,1,232096,Paul Berry,Republican,,13.9,False,False,False
+2026,house,Missouri,MO,1,232096,Tom Schmitz,Libertarian,10613,4.6,False,False,False
+2026,house,Missouri,MO,2,331391,Fred Wellman,Democratic,169477,51.1,True,False,False
+2026,house,Missouri,MO,2,331391,Ann Wagner,Republican,153132,46.2,False,False,False
+2026,house,Missouri,MO,2,331391,Brandon Daugherty,Libertarian,8782,2.7,False,False,False
+2026,house,Missouri,MO,3,282239,Bob Onder,Republican,149239,52.9,True,False,False
+2026,house,Missouri,MO,3,282239,Bethany Mann,Democratic,,44.4,False,False,False
+2026,house,Missouri,MO,3,282239,Jim Higgins,Libertarian,7700,2.7,False,False,False
+2026,house,Missouri,MO,4,250948,Mark Alford,Republican,154236,61.5,True,False,False
+2026,house,Missouri,MO,4,250948,Jordan Herrera,Democratic,89182,35.5,False,False,False
+2026,house,Missouri,MO,4,250948,Thomas Holbrook,Libertarian,7289,2.9,False,False,False
+2026,house,Missouri,MO,5,257956,Emanuel Cleaver,Democratic,179256,69.5,True,False,False
+2026,house,Missouri,MO,5,257956,Rick Brattin,Republican,32308,28.1,False,False,False
+2026,house,Missouri,MO,5,257956,Randy Langkraehr,Libertarian,,2.4,False,False,False
+2026,house,Missouri,MO,6,257824,Chris Stigall,Republican,151219,58.7,True,False,True
+2026,house,Missouri,MO,6,257824,Josh Smead,Democratic,100416,39.0,False,False,True
+2026,house,Missouri,MO,6,257824,Andy Maidment,Libertarian,6028,2.3,False,False,True
+2026,house,Missouri,MO,7,253572,Eric Burlison,Republican,157599,62.2,True,False,False
+2026,house,Missouri,MO,7,253572,Missi Hesketh,Democratic,89710,35.4,False,False,False
+2026,house,Missouri,MO,7,253572,Kevin Craig,Libertarian,6100,2.4,False,False,False
+2026,house,Missouri,MO,8,225424,Jason Smith,Republican,152677,67.7,True,False,False
+2026,house,Missouri,MO,8,225424,Chris Reichard,Democratic,65751,29.2,False,False,False
+2026,house,Missouri,MO,8,225424,Rebecca Sharpe Lombard,Libertarian,6996,3.1,False,False,False
 2026,house,Montana,MT,1,267707,Sam Forstag,Democratic,135132,50.5,True,False,True
 2026,house,Montana,MT,1,267707,Aaron Flint,Republican,124854,46.6,False,False,True
 2026,house,Montana,MT,1,267707,Nick Sheedy,Libertarian,7721,2.9,False,False,True
@@ -563,18 +600,41 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2026,house,New Hampshire,NH,2,316257,Maggie Goodlander,Democratic,185900,58.8,True,False,False
 2026,house,New Hampshire,NH,2,316257,Lily Tang Williams,Republican,122645,38.8,False,False,False
 2026,house,New Hampshire,NH,2,316257,Robbie Mahrou,Independent,7478,2.4,False,False,False
-2026,house,New Jersey,NJ,1,262612,Donald Norcross,Democratic,185431,100.0,True,False,False
-2026,house,New Jersey,NJ,2,276087,Zack Mullock,Democratic,141141,100.0,True,False,False
-2026,house,New Jersey,NJ,3,280606,Herb Conaway,Democratic,176468,100.0,True,False,False
-2026,house,New Jersey,NJ,4,268708,Chris Smith,Republican,158256,100.0,True,False,False
-2026,house,New Jersey,NJ,5,276120,Josh Gottheimer,Democratic,172794,100.0,True,False,False
-2026,house,New Jersey,NJ,6,218371,Frank Pallone,Democratic,152107,100.0,True,False,False
-2026,house,New Jersey,NJ,7,337464,Rebecca Bennett,Democratic,194292,100.0,True,False,False
-2026,house,New Jersey,NJ,8,126922,Rob Menendez,Democratic,112422,100.0,True,False,False
-2026,house,New Jersey,NJ,9,190055,Nellie Pou,Democratic,127426,100.0,True,False,False
-2026,house,New Jersey,NJ,10,184976,LaMonica McIver,Democratic,156778,100.0,True,False,False
-2026,house,New Jersey,NJ,11,288608,Analilia Mejia,Democratic,176545,100.0,True,False,False
-2026,house,New Jersey,NJ,12,242522,Adam Hamawy,Democratic,171346,100.0,True,False,True
+2026,house,New Jersey,NJ,1,262612,Donald Norcross,Democratic,185431,70.6,True,False,False
+2026,house,New Jersey,NJ,1,262612,Damon Galdo,Republican,77181,29.4,False,False,False
+2026,house,New Jersey,NJ,2,276087,Zack Mullock,Democratic,141141,51.1,True,False,False
+2026,house,New Jersey,NJ,2,276087,Jeff Van Drew,Republican,132030,47.8,False,False,False
+2026,house,New Jersey,NJ,2,276087,Ramon Mora Jr.,Independent,2916,1.1,False,False,False
+2026,house,New Jersey,NJ,3,280648,Herb Conaway,Democratic,176491,62.9,True,False,False
+2026,house,New Jersey,NJ,3,280648,Michael McGuire,Republican,98613,35.1,False,False,False
+2026,house,New Jersey,NJ,3,280648,Ryan Kelly,Independent,,1.3,False,False,False
+2026,house,New Jersey,NJ,3,280648,Steven Welzer,Green,1772,0.6,False,False,False
+2026,house,New Jersey,NJ,4,268765,Chris Smith,Republican,158283,58.9,True,False,False
+2026,house,New Jersey,NJ,4,268765,Rachel Peace,Democratic,110482,41.1,False,False,False
+2026,house,New Jersey,NJ,5,276120,Josh Gottheimer,Democratic,172794,62.6,True,False,False
+2026,house,New Jersey,NJ,5,276120,Sean Kirrane,Republican,95039,34.4,False,False,False
+2026,house,New Jersey,NJ,5,276120,Adam Rueda,Independent,8287,3.0,False,False,False
+2026,house,New Jersey,NJ,6,218415,Frank Pallone,Democratic,152137,69.7,True,False,False
+2026,house,New Jersey,NJ,6,218415,Hillary Herzig,Republican,66278,30.3,False,False,False
+2026,house,New Jersey,NJ,7,337464,Rebecca Bennett,Democratic,194292,57.6,True,False,False
+2026,house,New Jersey,NJ,7,337464,Thomas Kean Jr.,Republican,137903,40.9,False,False,False
+2026,house,New Jersey,NJ,7,337464,Seamus O'Toole,Independent,,1.5,False,False,False
+2026,house,New Jersey,NJ,8,126922,Rob Menendez,Democratic,112422,88.6,True,False,False
+2026,house,New Jersey,NJ,8,126922,Craig Honts,Socialist Workers,5417,4.3,False,False,False
+2026,house,New Jersey,NJ,8,126922,Aristotle Eliopoulos,Independent,5359,4.2,False,False,False
+2026,house,New Jersey,NJ,8,126922,Da'Shone Hughey,Independent,3724,2.9,False,False,False
+2026,house,New Jersey,NJ,9,190055,Nellie Pou,Democratic,127426,67.0,True,False,False
+2026,house,New Jersey,NJ,9,190055,Rosie Pino,Republican,59820,31.5,False,False,False
+2026,house,New Jersey,NJ,9,190055,Terrisa Bukovinac,Independent,2809,1.5,False,False,False
+2026,house,New Jersey,NJ,10,184976,LaMonica McIver,Democratic,156778,84.8,True,False,False
+2026,house,New Jersey,NJ,10,184976,Carmen Bucco,Republican,28198,15.2,False,False,False
+2026,house,New Jersey,NJ,11,288608,Analilia Mejia,Democratic,176545,61.2,True,False,False
+2026,house,New Jersey,NJ,11,288608,Joe Hathaway,Republican,109459,37.9,False,False,False
+2026,house,New Jersey,NJ,11,288608,Alan Bond,Independent,,0.9,False,False,False
+2026,house,New Jersey,NJ,12,242522,Adam Hamawy,Democratic,171346,70.7,True,False,True
+2026,house,New Jersey,NJ,12,242522,Gregg Mele,Republican,67470,27.8,False,False,True
+2026,house,New Jersey,NJ,12,242522,Winston Jordan,Independent,1918,0.8,False,False,True
+2026,house,New Jersey,NJ,12,242522,Andres Jinete,Green,1788,0.7,False,False,True
 2026,house,New Mexico,NM,1,282668,Melanie Stansbury,Democratic,179880,63.6,True,False,False
 2026,house,New Mexico,NM,1,282668,Didi Okpareke,Republican,,36.4,False,False,False
 2026,house,New Mexico,NM,2,210632,Gabe Vasquez,Democratic,123757,58.8,True,False,False
@@ -678,29 +738,54 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2026,house,Oklahoma,OK,5,264784,Jena Nelson,Democratic,127687,48.2,False,False,False
 2026,house,Oklahoma,OK,5,264784,Robert Henri,Independent,4027,1.5,False,False,False
 2026,house,Oklahoma,OK,5,264784,Austin Nieves,Independent,2047,0.8,False,False,False
-2026,house,Oregon,OR,1,327966,Suzanne Bonamici,Democratic,233966,100.0,True,False,False
-2026,house,Oregon,OR,2,310610,Cliff Bentz,Republican,190625,100.0,True,False,False
-2026,house,Oregon,OR,3,308690,Maxine Dexter,Democratic,239098,100.0,True,False,False
-2026,house,Oregon,OR,4,343643,Val Hoyle,Democratic,184368,100.0,True,False,False
-2026,house,Oregon,OR,5,364871,Janelle Bynum,Democratic,196711,100.0,True,False,False
-2026,house,Oregon,OR,6,307698,Andrea Salinas,Democratic,179835,100.0,True,False,False
-2026,house,Pennsylvania,PA,1,359181,Bob Harvie,Democratic,189926,100.0,True,False,False
-2026,house,Pennsylvania,PA,2,186447,Brendan Boyle,Democratic,150784,100.0,True,False,False
-2026,house,Pennsylvania,PA,3,276065,Chris Rabb,Democratic,258437,100.0,True,False,True
-2026,house,Pennsylvania,PA,4,348283,Madeleine Dean,Democratic,234271,100.0,True,False,False
-2026,house,Pennsylvania,PA,5,299060,Mary Gay Scanlon,Democratic,215985,100.0,True,False,False
-2026,house,Pennsylvania,PA,6,312087,Chrissy Houlahan,Democratic,201244,100.0,True,False,False
-2026,house,Pennsylvania,PA,7,297394,Bob Brooks,Democratic,167629,100.0,True,False,False
-2026,house,Pennsylvania,PA,8,282799,Paige Cognetti,Democratic,154060,100.0,True,False,False
-2026,house,Pennsylvania,PA,9,269779,Dan Meuser,Republican,165751,100.0,True,False,False
-2026,house,Pennsylvania,PA,10,317428,Janelle Stelson,Democratic,175175,100.0,True,False,False
-2026,house,Pennsylvania,PA,11,303119,Lloyd Smucker,Republican,167894,100.0,True,False,False
-2026,house,Pennsylvania,PA,12,300095,Summer Lee,Democratic,197115,100.0,True,False,False
-2026,house,Pennsylvania,PA,13,281646,John Joyce,Republican,189920,100.0,True,False,False
-2026,house,Pennsylvania,PA,14,277670,Guy Reschenthaler,Republican,159503,100.0,True,False,False
-2026,house,Pennsylvania,PA,15,268550,Glenn Thompson,Republican,171287,100.0,True,False,False
-2026,house,Pennsylvania,PA,16,287383,Mike Kelly,Republican,154693,100.0,True,False,False
-2026,house,Pennsylvania,PA,17,333258,Chris Deluzio,Democratic,209838,100.0,True,False,False
+2026,house,Oregon,OR,1,327966,Suzanne Bonamici,Democratic,233966,71.3,True,False,False
+2026,house,Oregon,OR,1,327966,Barbara Kahl,Republican,93471,28.5,False,False,False
+2026,house,Oregon,OR,2,310610,Cliff Bentz,Republican,190625,61.4,True,False,False
+2026,house,Oregon,OR,2,310610,Chris Beck,Democratic,119578,38.5,False,False,False
+2026,house,Oregon,OR,3,308690,Maxine Dexter,Democratic,239098,77.5,True,False,False
+2026,house,Oregon,OR,3,308690,Loran Ayles,Republican,68951,22.3,False,False,False
+2026,house,Oregon,OR,4,343643,Val Hoyle,Democratic,184368,53.7,True,False,False
+2026,house,Oregon,OR,4,343643,Monique DeSpain,Republican,146869,42.7,False,False,False
+2026,house,Oregon,OR,4,343643,Justin Filip,Pacific Green,12068,3.5,False,False,False
+2026,house,Oregon,OR,5,364871,Janelle Bynum,Democratic,196711,53.9,True,False,False
+2026,house,Oregon,OR,5,364871,Patti Adair,Republican,159718,43.8,False,False,False
+2026,house,Oregon,OR,5,364871,Andrea Townsend,Pacific Green,8152,2.2,False,False,False
+2026,house,Oregon,OR,6,307698,Andrea Salinas,Democratic,179835,58.5,True,False,False
+2026,house,Oregon,OR,6,307698,David Russ,Republican,127502,41.4,False,False,False
+2026,house,Pennsylvania,PA,1,359181,Bob Harvie,Democratic,189926,52.9,True,False,False
+2026,house,Pennsylvania,PA,1,359181,Brian Fitzpatrick,Republican,169255,47.1,False,False,False
+2026,house,Pennsylvania,PA,2,186447,Brendan Boyle,Democratic,150784,80.9,True,False,False
+2026,house,Pennsylvania,PA,2,186447,Jessica Arriaga,Republican,35663,19.1,False,False,False
+2026,house,Pennsylvania,PA,3,276065,Chris Rabb,Democratic,258437,93.6,True,False,True
+2026,house,Pennsylvania,PA,3,276065,Dennis Mahoney,Independent,17628,6.4,False,False,True
+2026,house,Pennsylvania,PA,4,348283,Madeleine Dean,Democratic,234271,67.3,True,False,False
+2026,house,Pennsylvania,PA,4,348283,Aurora Stuski,Republican,114012,32.7,False,False,False
+2026,house,Pennsylvania,PA,5,299060,Mary Gay Scanlon,Democratic,215985,72.2,True,False,False
+2026,house,Pennsylvania,PA,5,299060,Nicholas Manganaro,Republican,83075,27.8,False,False,False
+2026,house,Pennsylvania,PA,6,312087,Chrissy Houlahan,Democratic,201244,64.5,True,False,False
+2026,house,Pennsylvania,PA,6,312087,Marty Young,Republican,110843,35.5,False,False,False
+2026,house,Pennsylvania,PA,7,297394,Bob Brooks,Democratic,167629,56.3,True,False,False
+2026,house,Pennsylvania,PA,7,297394,Ryan Mackenzie,Republican,129765,43.7,False,False,False
+2026,house,Pennsylvania,PA,8,282799,Paige Cognetti,Democratic,154060,54.5,True,False,False
+2026,house,Pennsylvania,PA,8,282799,Rob Bresnahan,Republican,128739,45.5,False,False,False
+2026,house,Pennsylvania,PA,9,269779,Dan Meuser,Republican,165751,61.4,True,False,False
+2026,house,Pennsylvania,PA,9,269779,Rachel Wallace,Democratic,104028,38.6,False,False,False
+2026,house,Pennsylvania,PA,10,317428,Janelle Stelson,Democratic,175175,55.2,True,False,False
+2026,house,Pennsylvania,PA,10,317428,Scott Perry,Republican,142253,44.8,False,False,False
+2026,house,Pennsylvania,PA,11,303119,Lloyd Smucker,Republican,167894,55.4,True,False,False
+2026,house,Pennsylvania,PA,11,303119,Nancy Mannion,Democratic,135225,44.6,False,False,False
+2026,house,Pennsylvania,PA,12,300095,Summer Lee,Democratic,197115,65.7,True,False,False
+2026,house,Pennsylvania,PA,12,300095,James Hayes,Republican,102980,34.3,False,False,False
+2026,house,Pennsylvania,PA,13,281646,John Joyce,Republican,189920,67.4,True,False,False
+2026,house,Pennsylvania,PA,13,281646,Beth Farnham,Democratic,91726,32.6,False,False,False
+2026,house,Pennsylvania,PA,14,277670,Guy Reschenthaler,Republican,159503,57.4,True,False,False
+2026,house,Pennsylvania,PA,14,277670,Alan Bradstock,Democratic,118167,42.6,False,False,False
+2026,house,Pennsylvania,PA,15,268550,Glenn Thompson,Republican,171287,63.8,True,False,False
+2026,house,Pennsylvania,PA,15,268550,Ray Bilger,Democratic,97263,36.2,False,False,False
+2026,house,Pennsylvania,PA,16,287383,Mike Kelly,Republican,154693,53.8,True,False,False
+2026,house,Pennsylvania,PA,16,287383,Justin Wagner,Democratic,132690,46.2,False,False,False
+2026,house,Pennsylvania,PA,17,333258,Chris Deluzio,Democratic,209838,63.0,True,False,False
+2026,house,Pennsylvania,PA,17,333258,Tony Guy,Republican,123420,37.0,False,False,False
 2026,house,Rhode Island,RI,1,163455,Gabe Amo,Democratic,112112,68.6,True,False,False
 2026,house,Rhode Island,RI,1,163455,Kellie Keenan,Republican,44902,27.5,False,False,False
 2026,house,Rhode Island,RI,1,163455,Pedro DeSouza,Independent,6212,3.8,False,False,False
@@ -726,90 +811,136 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2026,house,South Carolina,SC,7,304088,John Vincent,Democratic,131445,43.2,False,False,False
 2026,house,South Dakota,SD,AL,305586,Marty Jackley,Republican,195589,64.0,True,False,True
 2026,house,South Dakota,SD,AL,305586,Nikki Gronli,Democratic,109997,36.0,False,False,True
-2026,house,Tennessee,TN,1,209555,Diana Harshbarger,Republican,141117,67.4,True,False,False
-2026,house,Tennessee,TN,1,209555,Kristi Burke,Democratic,61682,29.5,False,False,False
-2026,house,Tennessee,TN,1,209555,Joshua Ashburn,Independent,,1.0,False,False,False
-2026,house,Tennessee,TN,1,209555,Billy Cody,Independent,1398,0.7,False,False,False
-2026,house,Tennessee,TN,1,209555,Chris Campbell,Independent,1296,0.6,False,False,False
-2026,house,Tennessee,TN,1,209555,Richard Baker,Independent,,0.6,False,False,False
-2026,house,Tennessee,TN,1,209555,Tyler McClain,Independent,,0.3,False,False,False
-2026,house,Tennessee,TN,2,209555,Tim Burchett,Republican,144892,57.7,True,False,False
-2026,house,Tennessee,TN,2,209555,Michaela Barnett,Democratic,103311,41.2,False,False,False
-2026,house,Tennessee,TN,2,209555,Bruce Fine,Independent,2102,0.7,False,False,False
-2026,house,Tennessee,TN,2,209555,Adam Heimerman,Independent,1398,0.4,False,False,False
-2026,house,Tennessee,TN,3,236358,Chuck Fleischmann,Republican,136110,57.6,True,False,False
-2026,house,Tennessee,TN,3,236358,Anna Golladay,Democratic,95051,40.2,False,False,False
-2026,house,Tennessee,TN,3,236358,Dean Arnold,Independent,2136,0.9,False,False,False
-2026,house,Tennessee,TN,3,236358,Rodney Joe King,Independent,1207,0.5,False,False,False
-2026,house,Tennessee,TN,3,236358,Jean Howard-Hill,Independent,923,0.4,False,False,False
-2026,house,Tennessee,TN,3,236358,Donnie Ownby,Independent,,0.2,False,False,False
-2026,house,Tennessee,TN,3,236358,Edward Roland,Independent,,0.2,False,False,False
-2026,house,Tennessee,TN,4,195626,Victoria Broderick,Democratic,95585,48.9,True,False,False
-2026,house,Tennessee,TN,4,195626,Scott DesJarlais,Republican,95305,48.7,False,False,False
-2026,house,Tennessee,TN,4,195626,Jacob Anders,Independent,,1.4,False,False,False
-2026,house,Tennessee,TN,4,195626,Clay Faircloth,Independent,,0.9,False,False,False
-2026,house,Tennessee,TN,5,213705,Charlie Hatcher,Republican,110408,51.7,True,False,False
-2026,house,Tennessee,TN,5,213705,Chaz Molder,Democratic,99841,46.7,False,False,False
-2026,house,Tennessee,TN,5,213705,James Johnson,Independent,,1.2,False,False,False
-2026,house,Tennessee,TN,5,213705,Micheál O'Leary,Independent,,0.4,False,False,False
-2026,house,Tennessee,TN,6,213705,Johnny Garrett,Republican,120950,50.8,True,False,True
-2026,house,Tennessee,TN,6,213705,Mike Croley,Democratic,113177,47.5,False,False,True
-2026,house,Tennessee,TN,6,213705,Christopher Monday,Independent,,1.1,False,False,True
-2026,house,Tennessee,TN,6,213705,Angus Purdy,Independent,1390,0.6,False,False,True
-2026,house,Tennessee,TN,7,240886,Matt Van Epps,Republican,121100,50.3,True,False,False
-2026,house,Tennessee,TN,7,240886,Darden Copeland,Democratic,115867,48.1,False,False,False
-2026,house,Tennessee,TN,7,240886,Andrew Koontz,Independent,,1.1,False,False,False
-2026,house,Tennessee,TN,7,240886,Lowell Reynolds,Independent,1316,0.5,False,False,False
-2026,house,Tennessee,TN,8,220906,David Kustoff,Republican,114045,51.6,True,False,False
-2026,house,Tennessee,TN,8,220906,Heidi Kuhn,Democratic,102406,46.4,False,False,False
-2026,house,Tennessee,TN,8,220906,Pamela Moses,Independent,,0.5,False,False,False
-2026,house,Tennessee,TN,8,220906,Horace Taylor,Independent,861,0.4,False,False,False
-2026,house,Tennessee,TN,8,220906,Adam Austill,Independent,,0.4,False,False,False
-2026,house,Tennessee,TN,8,220906,Wendell Blankenship,Independent,,0.3,False,False,False
-2026,house,Tennessee,TN,8,220906,Antonio Futch,Independent,506,0.2,False,False,False
-2026,house,Tennessee,TN,8,220906,Henry Ward III,Independent,,0.2,False,False,False
-2026,house,Tennessee,TN,9,225614,Brent Taylor,Republican,111968,49.6,True,False,True
-2026,house,Tennessee,TN,9,225614,Justin Pearson,Democratic,109429,48.5,False,False,True
-2026,house,Tennessee,TN,9,225614,Dennis Clark,Independent,2413,1.1,False,False,True
-2026,house,Tennessee,TN,9,225614,Michelle Head,Independent,,0.8,False,False,True
-2026,house,Texas,TX,1,263585,Nathaniel Moran,Republican,181987,100.0,True,False,False
-2026,house,Texas,TX,2,283915,Steve Toth,Republican,144748,100.0,True,False,False
-2026,house,Texas,TX,3,320910,Keith Self,Republican,169243,100.0,True,False,False
-2026,house,Texas,TX,4,306394,Pat Fallon,Republican,171711,100.0,True,False,False
-2026,house,Texas,TX,5,253133,Lance Gooden,Republican,130278,100.0,True,False,False
-2026,house,Texas,TX,6,268408,Jake Ellzey,Republican,140014,100.0,True,False,False
-2026,house,Texas,TX,7,226493,Lizzie Fletcher,Democratic,160454,100.0,True,False,False
-2026,house,Texas,TX,8,266466,Jessica Steinmann,Republican,141786,100.0,True,False,True
-2026,house,Texas,TX,9,170419,Leticia Gutierrez,Democratic,98079,100.0,True,False,True
-2026,house,Texas,TX,10,300257,Chris Gober,Republican,161425,100.0,True,False,True
-2026,house,Texas,TX,11,232980,August Pfluger,Republican,138627,100.0,True,False,False
-2026,house,Texas,TX,12,271894,Craig Goldman,Republican,144438,100.0,True,False,False
-2026,house,Texas,TX,13,242521,Ronny Jackson,Republican,158187,100.0,True,False,False
-2026,house,Texas,TX,14,282553,Randy Weber,Republican,152619,100.0,True,False,False
-2026,house,Texas,TX,15,202509,Bobby Pulido,Democratic,126204,100.0,True,False,False
-2026,house,Texas,TX,16,197117,Veronica Escobar,Democratic,139555,100.0,True,False,False
-2026,house,Texas,TX,17,268003,Pete Sessions,Republican,143523,100.0,True,False,False
-2026,house,Texas,TX,18,224483,Christian Menefee,Democratic,193149,100.0,True,False,False
-2026,house,Texas,TX,19,221753,Tom Sell,Republican,154079,100.0,True,False,True
-2026,house,Texas,TX,20,192494,Joaquin Castro,Democratic,149397,100.0,True,False,False
-2026,house,Texas,TX,21,356513,Mark Teixeira,Republican,194394,100.0,True,False,True
-2026,house,Texas,TX,22,289777,Trever Nehls,Republican,150166,100.0,True,False,True
-2026,house,Texas,TX,23,272553,Katy Padilla Stout,Democratic,142116,100.0,True,False,True
-2026,house,Texas,TX,24,321448,Beth Van Duyne,Republican,171751,100.0,True,False,False
-2026,house,Texas,TX,25,265575,Roger Williams,Republican,142721,100.0,True,False,True
-2026,house,Texas,TX,26,335798,Brandon Gill,Republican,183084,100.0,True,False,False
-2026,house,Texas,TX,27,282421,Michael Cloud,Republican,144471,100.0,True,False,False
-2026,house,Texas,TX,28,172312,Henry Cuellar,Democratic,113315,100.0,True,False,False
-2026,house,Texas,TX,29,167608,Sylvia Garcia,Democratic,133989,100.0,True,False,False
-2026,house,Texas,TX,30,226118,Frederick Haynes III,Democratic,186871,100.0,True,False,True
-2026,house,Texas,TX,31,304973,John Carter,Republican,164012,100.0,True,False,False
-2026,house,Texas,TX,32,277669,Jace Yarbrough,Republican,142877,100.0,True,False,True
-2026,house,Texas,TX,33,192100,Colin Allred,Democratic,150891,100.0,True,False,True
-2026,house,Texas,TX,34,202645,Vicente Gonzalez,Democratic,112667,100.0,True,False,False
-2026,house,Texas,TX,35,252558,Johnny Garcia,Democratic,139984,100.0,True,False,True
-2026,house,Texas,TX,36,257689,Brian Babin,Republican,138008,100.0,True,False,False
-2026,house,Texas,TX,37,304426,Greg Casar,Democratic,254957,100.0,True,False,True
-2026,house,Texas,TX,38,305101,Jon Bonck,Republican,157261,100.0,True,False,True
+2026,house,Tennessee,TN,1,209438,Diana Harshbarger,Republican,141163,67.4,True,False,False
+2026,house,Tennessee,TN,1,209438,Kristi Burke,Democratic,61716,29.5,False,False,False
+2026,house,Tennessee,TN,1,209438,Joshua Ashburn,Independent,,1.0,False,False,False
+2026,house,Tennessee,TN,1,209438,Billy Cody,Independent,1399,0.7,False,False,False
+2026,house,Tennessee,TN,1,209438,Chris Campbell,Independent,1297,0.6,False,False,False
+2026,house,Tennessee,TN,1,209438,Richard Baker,Independent,,0.6,False,False,False
+2026,house,Tennessee,TN,1,209438,Tyler McClain,Independent,,0.3,False,False,False
+2026,house,Tennessee,TN,2,251076,Tim Burchett,Republican,144945,57.7,True,False,False
+2026,house,Tennessee,TN,2,251076,Michaela Barnett,Democratic,103354,41.2,False,False,False
+2026,house,Tennessee,TN,2,251076,Bruce Fine,Independent,1827,0.7,False,False,False
+2026,house,Tennessee,TN,2,251076,Adam Heimerman,Independent,950,0.4,False,False,False
+2026,house,Tennessee,TN,3,236468,Chuck Fleischmann,Republican,136164,57.6,True,False,False
+2026,house,Tennessee,TN,3,236468,Anna Golladay,Democratic,95103,40.2,False,False,False
+2026,house,Tennessee,TN,3,236468,Dean Arnold,Independent,2137,0.9,False,False,False
+2026,house,Tennessee,TN,3,236468,Rodney Joe King,Independent,1209,0.5,False,False,False
+2026,house,Tennessee,TN,3,236468,Jean Howard-Hill,Independent,924,0.4,False,False,False
+2026,house,Tennessee,TN,3,236468,Donnie Ownby,Independent,,0.2,False,False,False
+2026,house,Tennessee,TN,3,236468,Edward Roland,Independent,,0.2,False,False,False
+2026,house,Tennessee,TN,4,195790,Victoria Broderick,Democratic,95722,48.9,True,False,False
+2026,house,Tennessee,TN,4,195790,Scott DesJarlais,Republican,95363,48.7,False,False,False
+2026,house,Tennessee,TN,4,195790,Jacob Anders,Independent,,1.4,False,False,False
+2026,house,Tennessee,TN,4,195790,Clay Faircloth,Independent,1855,0.9,False,False,False
+2026,house,Tennessee,TN,5,213778,Charlie Hatcher,Republican,110440,51.7,True,False,False
+2026,house,Tennessee,TN,5,213778,Chaz Molder,Democratic,99880,46.7,False,False,False
+2026,house,Tennessee,TN,5,213778,James Johnson,Independent,,1.2,False,False,False
+2026,house,Tennessee,TN,5,213778,Micheál O'Leary,Independent,,0.4,False,False,False
+2026,house,Tennessee,TN,6,238510,Johnny Garrett,Republican,121056,50.8,True,False,True
+2026,house,Tennessee,TN,6,238510,Mike Croley,Democratic,113345,47.5,False,False,True
+2026,house,Tennessee,TN,6,238510,Christopher Monday,Independent,,1.1,False,False,True
+2026,house,Tennessee,TN,6,238510,Angus Purdy,Independent,1394,0.6,False,False,True
+2026,house,Tennessee,TN,7,241057,Matt Van Epps,Republican,121170,50.3,True,False,False
+2026,house,Tennessee,TN,7,241057,Darden Copeland,Democratic,115962,48.1,False,False,False
+2026,house,Tennessee,TN,7,241057,Andrew Koontz,Independent,,1.1,False,False,False
+2026,house,Tennessee,TN,7,241057,Lowell Reynolds,Independent,1318,0.5,False,False,False
+2026,house,Tennessee,TN,8,220958,David Kustoff,Republican,114063,51.6,True,False,False
+2026,house,Tennessee,TN,8,220958,Heidi Kuhn,Democratic,102436,46.4,False,False,False
+2026,house,Tennessee,TN,8,220958,Pamela Moses,Independent,,0.5,False,False,False
+2026,house,Tennessee,TN,8,220958,Horace Taylor,Independent,861,0.4,False,False,False
+2026,house,Tennessee,TN,8,220958,Adam Austill,Independent,,0.4,False,False,False
+2026,house,Tennessee,TN,8,220958,Wendell Blankenship,Independent,,0.3,False,False,False
+2026,house,Tennessee,TN,8,220958,Antonio Futch,Independent,508,0.2,False,False,False
+2026,house,Tennessee,TN,8,220958,Henry Ward III,Independent,,0.2,False,False,False
+2026,house,Tennessee,TN,9,225673,Brent Taylor,Republican,111982,49.6,True,False,True
+2026,house,Tennessee,TN,9,225673,Justin Pearson,Democratic,109472,48.5,False,False,True
+2026,house,Tennessee,TN,9,225673,Dennis Clark,Independent,2415,1.1,False,False,True
+2026,house,Tennessee,TN,9,225673,Michelle Head,Independent,,0.8,False,False,True
+2026,house,Texas,TX,1,263585,Nathaniel Moran,Republican,181987,69.0,True,False,False
+2026,house,Texas,TX,1,263585,Yolanda Prince,Democratic,81598,41.0,False,False,False
+2026,house,Texas,TX,2,283915,Steve Toth,Republican,144748,51.0,True,False,False
+2026,house,Texas,TX,2,283915,Shaun Finnie,Democratic,139167,49.0,False,False,False
+2026,house,Texas,TX,3,320910,Keith Self,Republican,169243,52.7,True,False,False
+2026,house,Texas,TX,3,320910,Evan Hunt,Democratic,151667,47.3,False,False,False
+2026,house,Texas,TX,4,306394,Pat Fallon,Republican,171711,56.0,True,False,False
+2026,house,Texas,TX,4,306394,Jason Pearce,Democratic,134683,44.0,False,False,False
+2026,house,Texas,TX,5,253133,Lance Gooden,Republican,130278,51.5,True,False,False
+2026,house,Texas,TX,5,253133,Chelsey Hockett,Democratic,122855,48.5,False,False,False
+2026,house,Texas,TX,6,268408,Jake Ellzey,Republican,140014,52.2,True,False,False
+2026,house,Texas,TX,6,268408,Danny Minton,Democratic,128394,47.8,False,False,False
+2026,house,Texas,TX,7,226493,Lizzie Fletcher,Democratic,160454,70.8,True,False,False
+2026,house,Texas,TX,7,226493,Alexander Hale,Republican,62387,27.5,False,False,False
+2026,house,Texas,TX,7,226493,Espoir Ngabo,Green,3652,1.7,False,False,False
+2026,house,Texas,TX,8,266466,Jessica Steinmann,Republican,141786,53.2,True,False,True
+2026,house,Texas,TX,8,266466,Laura Jones,Democratic,124680,46.8,False,False,True
+2026,house,Texas,TX,9,170419,Leticia Gutierrez,Democratic,98079,57.6,True,False,True
+2026,house,Texas,TX,9,170419,Alex Mealer,Republican,72340,42.4,False,False,True
+2026,house,Texas,TX,10,300257,Chris Gober,Republican,161425,53.8,True,False,True
+2026,house,Texas,TX,10,300257,Caitlin Rourk,Democratic,138832,46.2,False,False,True
+2026,house,Texas,TX,11,232980,August Pfluger,Republican,138627,59.5,True,False,False
+2026,house,Texas,TX,11,232980,Claire Reynolds,Democratic,94353,40.5,False,False,False
+2026,house,Texas,TX,12,271894,Craig Goldman,Republican,144438,53.1,True,False,False
+2026,house,Texas,TX,12,271894,Angela Rodriguez Prilliman,Democratic,127456,46.9,False,False,False
+2026,house,Texas,TX,13,242521,Ronny Jackson,Republican,158187,65.2,True,False,False
+2026,house,Texas,TX,13,242521,Mark Nair,Democratic,84334,34.8,False,False,False
+2026,house,Texas,TX,14,282553,Randy Weber,Republican,152619,54.0,True,False,False
+2026,house,Texas,TX,14,282553,Thurman Bartie,Democratic,129934,46.0,False,False,False
+2026,house,Texas,TX,15,202509,Bobby Pulido,Democratic,126204,62.3,True,False,False
+2026,house,Texas,TX,15,202509,Monica De La Cruz,Republican,76305,37.7,False,False,False
+2026,house,Texas,TX,16,197117,Veronica Escobar,Democratic,139555,70.8,True,False,False
+2026,house,Texas,TX,16,197117,Adam Bauman,Republican,57562,29.2,False,False,False
+2026,house,Texas,TX,17,268003,Pete Sessions,Republican,143523,53.6,True,False,False
+2026,house,Texas,TX,17,268003,Casey Shepard,Democratic,124480,46.4,False,False,False
+2026,house,Texas,TX,18,224483,Christian Menefee,Democratic,193149,86.0,True,False,False
+2026,house,Texas,TX,18,224483,Ronald Whitfield,Republican,31334,14.0,False,False,False
+2026,house,Texas,TX,19,221753,Tom Sell,Republican,154079,69.5,True,False,True
+2026,house,Texas,TX,19,221753,Kyle Rable,Democratic,67674,30.5,False,False,True
+2026,house,Texas,TX,20,192494,Joaquin Castro,Democratic,149397,77.6,True,False,False
+2026,house,Texas,TX,20,192494,Edgardo Rafael Baez,Republican,,22.4,False,False,False
+2026,house,Texas,TX,21,356513,Mark Teixeira,Republican,194394,54.5,True,False,True
+2026,house,Texas,TX,21,356513,Kristin Hook,Democratic,162119,45.5,False,False,True
+2026,house,Texas,TX,22,289777,Trever Nehls,Republican,150166,51.8,True,False,True
+2026,house,Texas,TX,22,289777,Marquette Greene-Scott,Democratic,139611,48.2,False,False,True
+2026,house,Texas,TX,23,272553,Katy Padilla Stout,Democratic,142116,52.1,True,False,True
+2026,house,Texas,TX,23,272553,Brandon Herrera,Republican,119822,44.0,False,False,True
+2026,house,Texas,TX,23,272553,Ben Mendoza,Independent,10615,3.9,False,False,True
+2026,house,Texas,TX,24,321448,Beth Van Duyne,Republican,171751,53.4,True,False,False
+2026,house,Texas,TX,24,321448,Kevin Burge,Democratic,149697,46.6,False,False,False
+2026,house,Texas,TX,25,265575,Roger Williams,Republican,142721,53.7,True,False,True
+2026,house,Texas,TX,25,265575,Dione Sims,Democratic,122854,46.3,False,False,True
+2026,house,Texas,TX,26,335798,Brandon Gill,Republican,183084,54.5,True,False,False
+2026,house,Texas,TX,26,335798,Steven Shook,Democratic,148400,44.2,False,False,False
+2026,house,Texas,TX,26,335798,Phil Gray,Libertarian,4314,1.3,False,False,False
+2026,house,Texas,TX,27,282421,Michael Cloud,Republican,144471,51.2,True,False,False
+2026,house,Texas,TX,27,282421,Tanya Lloyd,Democratic,137928,48.8,False,False,False
+2026,house,Texas,TX,28,172312,Henry Cuellar,Democratic,113315,65.8,True,False,False
+2026,house,Texas,TX,28,172312,Tano Tijerina,Republican,51065,29.6,False,False,False
+2026,house,Texas,TX,28,172312,Marlón Durán,Green,7932,4.6,False,False,False
+2026,house,Texas,TX,29,167608,Sylvia Garcia,Democratic,133989,79.9,True,False,False
+2026,house,Texas,TX,29,167608,Martha Fierro,Republican,33619,20.1,False,False,False
+2026,house,Texas,TX,30,226118,Frederick Haynes III,Democratic,186871,82.6,True,False,True
+2026,house,Texas,TX,30,226118,Everett Jackson,Republican,39247,17.4,False,False,True
+2026,house,Texas,TX,31,304973,John Carter,Republican,164012,53.8,True,False,False
+2026,house,Texas,TX,31,304973,Justin Early,Democratic,136734,44.8,False,False,False
+2026,house,Texas,TX,31,304973,Greg Stoker,Green,4227,1.4,False,False,False
+2026,house,Texas,TX,32,277669,Jace Yarbrough,Republican,142877,51.5,True,False,True
+2026,house,Texas,TX,32,277669,Dan Barrios,Democratic,134792,48.5,False,False,True
+2026,house,Texas,TX,33,192100,Colin Allred,Democratic,150891,78.6,True,False,True
+2026,house,Texas,TX,33,192100,Patrick Gillespie,Republican,41157,21.4,False,False,True
+2026,house,Texas,TX,34,202645,Vicente Gonzalez,Democratic,112667,55.6,True,False,False
+2026,house,Texas,TX,34,202645,Eric Flores,Republican,80572,39.8,False,False,False
+2026,house,Texas,TX,34,202645,Eddie Espinoza,Green,4740,2.3,False,False,False
+2026,house,Texas,TX,34,202645,Chris Royal,Libertarian,4666,2.3,False,False,False
+2026,house,Texas,TX,35,252558,Johnny Garcia,Democratic,139984,55.4,True,False,True
+2026,house,Texas,TX,35,252558,Carlos De La Cruz,Republican,112574,44.6,False,False,True
+2026,house,Texas,TX,36,257689,Brian Babin,Republican,138008,53.6,True,False,False
+2026,house,Texas,TX,36,257689,Rhonda Hart,Democratic,119681,46.4,False,False,False
+2026,house,Texas,TX,37,304426,Greg Casar,Democratic,254957,83.8,True,False,True
+2026,house,Texas,TX,37,304426,Lauren Peña,Republican,49469,16.2,False,False,True
+2026,house,Texas,TX,38,305101,Jon Bonck,Republican,157261,51.5,True,False,True
+2026,house,Texas,TX,38,305101,Melissa McDonough,Democratic,144397,47.3,False,False,True
+2026,house,Texas,TX,38,305101,Alex McMenemy,Green,3443,1.1,False,False,True
 2026,house,Utah,UT,1,257286,Ben McAdams,Democratic,181258,70.5,True,False,True
 2026,house,Utah,UT,1,257286,Riley Owen,Republican,66222,25.7,False,False,True
 2026,house,Utah,UT,1,257286,Jesse West,Libertarian,5996,2.3,False,False,True
@@ -854,8 +985,8 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2026,house,Washington,WA,3,355198,John Braun,Republican,161207,45.4,False,False,False
 2026,house,Washington,WA,4,245424,Amanda McKinney,Republican,131334,53.5,True,False,True
 2026,house,Washington,WA,4,245424,John Duresky,Democratic,569,46.3,False,False,True
-2026,house,Washington,WA,5,331957,Michael Baumgartner,Republican,173026,52.1,True,False,False
-2026,house,Washington,WA,5,331957,Carmela Conroy,Democratic,157718,47.5,False,False,False
+2026,house,Washington,WA,5,331994,Michael Baumgartner,Republican,173037,52.1,True,False,False
+2026,house,Washington,WA,5,331994,Carmela Conroy,Democratic,157742,47.5,False,False,False
 2026,house,Washington,WA,6,360498,Emily Randall,Democratic,225213,62.5,True,False,False
 2026,house,Washington,WA,6,360498,Teresa Fox,Republican,134575,37.3,False,False,False
 2026,house,Washington,WA,7,374731,Pramila Jayapal,Democratic,328359,87.6,True,False,False
@@ -866,8 +997,11 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2026,house,Washington,WA,9,253644,Doug Basler,Republican,59705,23.5,False,False,False
 2026,house,Washington,WA,10,278965,Marilyn Strickland,Democratic,178607,64.0,True,False,False
 2026,house,Washington,WA,10,278965,Chris Chung,Republican,,35.4,False,False,False
-2026,house,West Virginia,WV,1,208713,Carol Miller,Republican,119087,100.0,True,False,False
-2026,house,West Virginia,WV,2,242724,Riley Moore,Republican,144109,100.0,True,False,False
+2026,house,West Virginia,WV,1,208713,Carol Miller,Republican,119087,57.1,True,False,False
+2026,house,West Virginia,WV,1,208713,Vince George,Democratic,82705,39.6,False,False,False
+2026,house,West Virginia,WV,1,208713,Belinda Fox-Spencer,Constitution,6921,3.3,False,False,False
+2026,house,West Virginia,WV,2,242724,Riley Moore,Republican,144109,59.4,True,False,False
+2026,house,West Virginia,WV,2,242724,Ace Parsi,Democratic,98615,40.6,False,False,False
 2026,house,Wisconsin,WI,1,306126,Mitchell Berman,Democratic,158860,51.9,True,False,False
 2026,house,Wisconsin,WI,1,306126,Bryan Steil,Republican,146897,48.0,False,False,False
 2026,house,Wisconsin,WI,2,324854,Mark Pocan,Democratic,317156,97.6,True,False,False
