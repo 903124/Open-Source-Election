@@ -3282,7 +3282,7 @@ year,state,state_code,office,candidate,party,percentage,winner,incumbent
 2026,District of Columbia,DC,governor,Robert Gross,Green,3.6,False,False
 2026,Guam,GU,governor,Vicente Ada,Republican,51.5,True,False
 2026,Guam,GU,governor,Therese Terlaje,Democratic,48.2,False,False
-2026,Northern Mariana Islands,MP,governor,Ralph Torres,Republican,49.5,False,False
+2026,Northern Mariana Islands,MP,governor,Ralph Torres,Republican,49.5,True,False
 2026,Northern Mariana Islands,MP,governor,Blas T. Attao,Independent,38.7,False,False
 2026,Northern Mariana Islands,MP,governor,Lawrence F. Camacho,Independent,11.8,False,False
 2026,U.S. Virgin Islands,VI,governor,Stacey Plaskett,Democratic,62.8,True,False
@@ -3352,12 +3352,12 @@ year,state,state_code,office,candidate,party,percentage,winner,incumbent
 2026,Wisconsin,WI,attorney general,Eric Toney,Republican,45.4,False,False
 2026,District of Columbia,DC,attorney general,Brian Schwalb,Democratic,92.4,True,True
 2026,District of Columbia,DC,attorney general,Manuel Rivera,Republican,6.9,False,False
-2026,Guam,GU,attorney general,Phillip Tydingco,Nonpartisan,38.3,True,False
+2026,Guam,GU,attorney general,Phil Tydingco,Nonpartisan,38.3,True,False
 2026,Guam,GU,attorney general,Douglas Moylan,Nonpartisan,33.1,False,True
 2026,Guam,GU,attorney general,Tom Fisher,Nonpartisan,12.7,False,False
 2026,Guam,GU,attorney general,Peter Santos,Nonpartisan,11.1,False,False
 2026,Guam,GU,attorney general,Jordan Pauluhn,Nonpartisan,4.8,False,False
-2026,Northern Mariana Islands,MP,attorney general,Joaquin Torres,Nonpartisan,39.7,False,False
+2026,Northern Mariana Islands,MP,attorney general,Joaquin Torres,Nonpartisan,39.7,True,False
 2026,Northern Mariana Islands,MP,attorney general,Michael Evangelista,Nonpartisan,30.2,False,False
 2026,Northern Mariana Islands,MP,attorney general,Jonathan Glass,Nonpartisan,30.1,False,False
 2026,Alabama,AL,secretary of state,Caroleene Dobson,Republican,54.6,True,False

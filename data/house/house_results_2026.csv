@@ -138,9 +138,9 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2026,house,Colorado,CO,8,289932,Manny Rutinel,Democratic,160955,55.5,True,False,False
 2026,house,Colorado,CO,8,289932,Gabe Evans,Republican,117709,40.6,False,False,False
 2026,house,Colorado,CO,8,289932,Dave Wood,Libertarian,11268,3.9,False,False,False
-2026,house,Connecticut,CT,1,253390,Luke Bronin,Democratic,170477,67.3,True,False,False
-2026,house,Connecticut,CT,1,253390,Amy Chai,Republican,78461,31.0,False,False,False
-2026,house,Connecticut,CT,1,253390,Mary Sanders,Green,,1.8,False,False,False
+2026,house,Connecticut,CT,1,253389,Luke Bronin,Democratic,170477,67.3,True,False,False
+2026,house,Connecticut,CT,1,253389,Amy Chai,Republican,78461,31.0,False,False,False
+2026,house,Connecticut,CT,1,253389,Mary Sanders,Green,,1.8,False,False,False
 2026,house,Connecticut,CT,2,290067,Joe Courtney,Democratic,180834,62.3,True,False,False
 2026,house,Connecticut,CT,2,290067,Independent Party of Connecticut,Republican,,37.6,False,False,False
 2026,house,Connecticut,CT,3,247131,Rosa DeLauro,Democratic,151261,61.2,True,False,False
@@ -149,8 +149,8 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2026,house,Connecticut,CT,4,240057,Jim Himes,Democratic,157412,65.6,True,False,False
 2026,house,Connecticut,CT,4,240057,Michael Goldstein,Republican,78052,32.5,False,False,False
 2026,house,Connecticut,CT,4,240057,Benjamin Wesley,Independent Party of Connecticut,4593,1.9,False,False,False
-2026,house,Connecticut,CT,5,253100,Jahana Hayes,Democratic,146368,57.8,True,False,False
-2026,house,Connecticut,CT,5,253100,Chris Shea,Republican,106670,42.1,False,False,False
+2026,house,Connecticut,CT,5,253102,Jahana Hayes,Democratic,146370,57.8,True,False,False
+2026,house,Connecticut,CT,5,253102,Chris Shea,Republican,106670,42.1,False,False,False
 2026,house,Delaware,DE,AL,378703,Sarah McBride,Democratic,243687,64.3,True,False,False
 2026,house,Delaware,DE,AL,378703,Joseph Arminio,Republican,135016,35.6,False,False,False
 2026,house,Florida,FL,1,291123,Jimmy Patronis,Republican,181972,62.5,True,False,False
@@ -270,42 +270,42 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2026,house,Idaho,ID,2,330667,Tripp Hutchinson,Independent,11641,3.5,False,False,False
 2026,house,Idaho,ID,2,330667,Emre Houser,Independent,7857,2.4,False,False,False
 2026,house,Idaho,ID,2,330667,Will Johanson,Libertarian,7145,2.2,False,False,False
-2026,house,Illinois,IL,1,243777,Jonathan Jackson,Democratic,176829,72.5,True,False,False
-2026,house,Illinois,IL,1,243777,Christian Maxwell,Republican,66948,27.5,False,False,False
-2026,house,Illinois,IL,2,225058,Donna Miller,Democratic,164626,73.1,True,False,True
-2026,house,Illinois,IL,2,225058,Michael Noack,Republican,60432,26.9,False,False,True
+2026,house,Illinois,IL,1,243816,Jonathan Jackson,Democratic,176852,72.5,True,False,False
+2026,house,Illinois,IL,1,243816,Christian Maxwell,Republican,66964,27.5,False,False,False
+2026,house,Illinois,IL,2,225235,Donna Miller,Democratic,164725,73.1,True,False,True
+2026,house,Illinois,IL,2,225235,Michael Noack,Republican,60503,26.9,False,False,True
 2026,house,Illinois,IL,3,204917,Delia Ramirez,Democratic,158936,77.6,True,False,False
 2026,house,Illinois,IL,3,204917,Angel Oakley,Republican,45981,22.4,False,False,False
-2026,house,Illinois,IL,4,164261,Patty García,Democratic,,71.4,True,False,True
-2026,house,Illinois,IL,4,164261,Lupe Castillo,Republican,25936,15.8,False,False,True
-2026,house,Illinois,IL,4,164261,Chris Getty,Independent,15020,9.1,False,False,True
-2026,house,Illinois,IL,4,164261,Ed Hershey,Working Class,6032,3.7,False,False,True
-2026,house,Illinois,IL,5,280535,Mike Quigley,Democratic,216862,77.3,True,False,False
-2026,house,Illinois,IL,5,280535,Tommy Hanson,Republican,63673,22.7,False,False,False
+2026,house,Illinois,IL,4,164289,Patty García,Democratic,,71.4,True,False,True
+2026,house,Illinois,IL,4,164289,Lupe Castillo,Republican,25940,15.8,False,False,True
+2026,house,Illinois,IL,4,164289,Chris Getty,Independent,15023,9.1,False,False,True
+2026,house,Illinois,IL,4,164289,Ed Hershey,Working Class,6033,3.7,False,False,True
+2026,house,Illinois,IL,5,280580,Mike Quigley,Democratic,216875,77.3,True,False,False
+2026,house,Illinois,IL,5,280580,Tommy Hanson,Republican,63675,22.7,False,False,False
 2026,house,Illinois,IL,6,268992,Sean Casten,Democratic,169468,63.0,True,False,False
 2026,house,Illinois,IL,6,268992,Niki Conforti,Republican,99524,37.0,False,False,False
-2026,house,Illinois,IL,7,210224,La Shawn Ford,Democratic,187845,89.4,True,False,True
-2026,house,Illinois,IL,7,210224,Chad Koppie,Republican,22379,10.6,False,False,True
-2026,house,Illinois,IL,8,217406,Melissa Bean,Democratic,140071,64.4,True,False,True
-2026,house,Illinois,IL,8,217406,Jennifer Davis,Republican,77335,35.6,False,False,True
+2026,house,Illinois,IL,7,210344,La Shawn Ford,Democratic,187845,89.4,True,False,True
+2026,house,Illinois,IL,7,210344,Chad Koppie,Republican,22379,10.6,False,False,True
+2026,house,Illinois,IL,8,217483,Melissa Bean,Democratic,140071,64.4,True,False,True
+2026,house,Illinois,IL,8,217483,Jennifer Davis,Republican,77335,35.6,False,False,True
 2026,house,Illinois,IL,9,265706,Daniel Biss,Democratic,204450,76.9,True,False,True
 2026,house,Illinois,IL,9,265706,John Elleson,Republican,61256,23.1,False,False,True
-2026,house,Illinois,IL,10,243213,Brad Schneider,Democratic,171351,70.5,True,False,False
-2026,house,Illinois,IL,10,243213,Carl Lambrecht,Republican,71862,29.5,False,False,False
+2026,house,Illinois,IL,10,243492,Brad Schneider,Democratic,171351,70.5,True,False,False
+2026,house,Illinois,IL,10,243492,Carl Lambrecht,Republican,71862,29.5,False,False,False
 2026,house,Illinois,IL,11,270404,Bill Foster,Democratic,174344,64.5,True,False,False
 2026,house,Illinois,IL,11,270404,Jeff Walter,Republican,96060,35.5,False,False,False
-2026,house,Illinois,IL,12,282181,Mike Bost,Republican,196089,69.5,True,False,False
-2026,house,Illinois,IL,12,282181,Julie Fortier,Democratic,86092,30.5,False,False,False
-2026,house,Illinois,IL,13,252404,Nikki Budzinski,Democratic,158289,62.7,True,False,False
-2026,house,Illinois,IL,13,252404,Jeff Wilson,Republican,94115,37.3,False,False,False
-2026,house,Illinois,IL,14,249656,Lauren Underwood,Democratic,156983,62.9,True,False,False
-2026,house,Illinois,IL,14,249656,James Marter,Republican,92673,37.1,False,False,False
-2026,house,Illinois,IL,15,288536,Mary Miller,Republican,192933,66.9,True,False,False
-2026,house,Illinois,IL,15,288536,Jennifer Todd,Democratic,95603,33.1,False,False,False
-2026,house,Illinois,IL,16,296307,Darin LaHood,Republican,173911,58.7,True,False,False
-2026,house,Illinois,IL,16,296307,Paul Nolley,Democratic,122396,41.3,False,False,False
-2026,house,Illinois,IL,17,236342,Eric Sorensen,Democratic,142220,60.2,True,False,False
-2026,house,Illinois,IL,17,236342,Dillan Vancil,Republican,94122,39.8,False,False,False
+2026,house,Illinois,IL,12,283836,Mike Bost,Republican,196853,69.5,True,False,False
+2026,house,Illinois,IL,12,283836,Julie Fortier,Democratic,86983,30.5,False,False,False
+2026,house,Illinois,IL,13,255105,Nikki Budzinski,Democratic,160590,62.7,True,False,False
+2026,house,Illinois,IL,13,255105,Jeff Wilson,Republican,94515,37.3,False,False,False
+2026,house,Illinois,IL,14,250350,Lauren Underwood,Democratic,157420,62.9,True,False,False
+2026,house,Illinois,IL,14,250350,James Marter,Republican,92930,37.1,False,False,False
+2026,house,Illinois,IL,15,291990,Mary Miller,Republican,194761,66.9,True,False,False
+2026,house,Illinois,IL,15,291990,Jennifer Todd,Democratic,97229,33.1,False,False,False
+2026,house,Illinois,IL,16,297017,Darin LaHood,Republican,174175,58.7,True,False,False
+2026,house,Illinois,IL,16,297017,Paul Nolley,Democratic,122842,41.3,False,False,False
+2026,house,Illinois,IL,17,237766,Eric Sorensen,Democratic,143279,60.2,True,False,False
+2026,house,Illinois,IL,17,237766,Dillan Vancil,Republican,94485,39.8,False,False,False
 2026,house,Indiana,IN,1,225805,Frank J. Mrvan,Democratic,,63.0,True,False,False
 2026,house,Indiana,IN,1,225805,Barb Regnitz,Republican,83468,37.0,False,False,False
 2026,house,Indiana,IN,2,193204,Rudy Yakym,Republican,98918,51.2,True,False,False
@@ -509,8 +509,8 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2026,house,Michigan,MI,13,274923,Simone Coleman,Working Class,5760,2.1,False,False,False
 2026,house,Michigan,MI,13,274923,Chris Dardzinski,Constitution,2670,1.0,False,False,False
 2026,house,Michigan,MI,13,274923,Raelyn Light,Green,1554,0.6,False,False,False
-2026,house,Minnesota,MN,1,326197,Jake Johnson,DFL,163154,50.0,True,False,False
-2026,house,Minnesota,MN,1,326197,Brad Finstad,Republican,162837,49.9,False,False,False
+2026,house,Minnesota,MN,1,326382,Jake Johnson,DFL,163154,50.0,True,False,False
+2026,house,Minnesota,MN,1,326382,Brad Finstad,Republican,162837,49.9,False,False,False
 2026,house,Minnesota,MN,2,375243,Matt Little,DFL,214282,57.1,True,False,True
 2026,house,Minnesota,MN,2,375243,Eric Pratt,Republican,160646,42.8,False,False,True
 2026,house,Minnesota,MN,3,378010,Kelly Morrison,DFL,242087,64.0,True,False,False

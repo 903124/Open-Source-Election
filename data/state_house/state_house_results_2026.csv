@@ -153,8 +153,8 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Alaska,AK,State House,4,general,Sara Hannan,Democratic,6359,96.2,True,True
 2026,Alaska,AK,State House,5,general,Kathy Simpler,Independent,3511,58.4,True,False
 2026,Alaska,AK,State House,5,general,Sheldon Prout,Republican,2493,41.4,False,False
-2026,Alaska,AK,State House,6,general,Brent Johnson,Independent,5088,50.2,True,False
-2026,Alaska,AK,State House,6,general,Sarah Vance,Republican,5029,49.6,False,True
+2026,Alaska,AK,State House,6,general,Brent Johnson,Independent,5087,50.2,True,False
+2026,Alaska,AK,State House,6,general,Sarah Vance,Republican,5034,49.7,False,True
 2026,Alaska,AK,State House,7,general,Justin Ruffridge,Republican,5538,74.7,True,True
 2026,Alaska,AK,State House,7,general,Kate Veh,Democratic,1841,24.8,False,False
 2026,Alaska,AK,State House,8,general,Bill Elam,Republican,6374,74.2,True,True
@@ -3006,7 +3006,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,New Hampshire,NH,State House,CARROLL 1,general,Benjamin Colbath,Democratic,2680,22.06,True,False
 2026,New Hampshire,NH,State House,CARROLL 1,general,David Paige,Democratic,2579,21.23,True,True
 2026,New Hampshire,NH,State House,CARROLL 1,general,Ellin Leonard,Democratic,2339,19.26,True,False
-2026,New Hampshire,NH,State House,CARROLL 1,general,Karen C. Umberger,Republican,1732,14.26,False,False
+2026,New Hampshire,NH,State House,CARROLL 1,general,Karen Umberger,Republican,1732,14.26,False,False
 2026,New Hampshire,NH,State House,CARROLL 1,general,Robert W. Nelson,Republican,1532,12.61,False,False
 2026,New Hampshire,NH,State House,CARROLL 1,general,Gregory T. Corrigan,Republican,1280,10.54,False,False
 2026,New Hampshire,NH,State House,CARROLL 2,general,Anita Burroughs,Democratic,2744,34.15,True,True
@@ -3590,6 +3590,95 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,New Hampshire,NH,State House,ROCKINGHAM 30,general,Sue Polidura,Republican,1789,25.56,False,False
 2026,New Hampshire,NH,State House,ROCKINGHAM 30,general,Justin Packard,Democratic,6171,50.77,True,False
 2026,New Hampshire,NH,State House,ROCKINGHAM 30,general,Linda McGrath,Republican,5981,49.21,False,True
+2026,New Hampshire,NH,State House,SULLIVAN 1,general,Brian Sullivan,Democratic,1476,71.41,True,True
+2026,New Hampshire,NH,State House,SULLIVAN 1,general,Joel T. Hutchins,Republican,590,28.54,False,False
+2026,New Hampshire,NH,State House,SULLIVAN 2,general,Jenny Ramsey,Democratic,1543,66.68,True,False
+2026,New Hampshire,NH,State House,SULLIVAN 2,general,Michael Belanger,Republican,769,33.23,False,False
+2026,New Hampshire,NH,State House,SULLIVAN 3,general,Skip Rollins,Republican,2507,19.45,True,True
+2026,New Hampshire,NH,State House,SULLIVAN 3,general,Steven D. Smith,Republican,2185,16.95,True,True
+2026,New Hampshire,NH,State House,SULLIVAN 3,general,Walter Spilsbury,Republican,2166,16.81,True,True
+2026,New Hampshire,NH,State House,SULLIVAN 3,general,Jeffrey F. Kessler,Democratic,2062,16.0,False,False
+2026,New Hampshire,NH,State House,SULLIVAN 3,general,Lisa DeBartolomao,Democratic,2035,15.79,False,False
+2026,New Hampshire,NH,State House,SULLIVAN 3,general,Timothy Fitzpatrick,Democratic,1930,14.97,False,False
+2026,New Hampshire,NH,State House,SULLIVAN 4,general,Ron Rule,Republican,1340,55.03,True,False
+2026,New Hampshire,NH,State House,SULLIVAN 4,general,Christopher J. Salmon,Democratic,1090,44.76,False,False
+2026,New Hampshire,NH,State House,SULLIVAN 5,general,Judith Thackaberry,Democratic,1524,54.86,True,False
+2026,New Hampshire,NH,State House,SULLIVAN 5,general,George Grant,Republican,1253,45.1,False,True
+2026,New Hampshire,NH,State House,SULLIVAN 6,general,Lisa Gosselin,Democratic,2435,19.05,True,False
+2026,New Hampshire,NH,State House,SULLIVAN 6,general,John Cloutier,Democratic,2400,18.78,True,True
+2026,New Hampshire,NH,State House,SULLIVAN 6,general,Chris Cogswell,Democratic,2258,17.67,True,False
+2026,New Hampshire,NH,State House,SULLIVAN 6,general,Dale Girard,Republican,2009,15.72,False,True
+2026,New Hampshire,NH,State House,SULLIVAN 6,general,Wayne Hemingway,Republican,1925,15.06,False,True
+2026,New Hampshire,NH,State House,SULLIVAN 6,general,Emily Sandblade,Republican,1745,13.65,False,False
+2026,New Hampshire,NH,State House,SULLIVAN 6,general,Lawrence Schissel,Democratic,3766,53.41,True,False
+2026,New Hampshire,NH,State House,SULLIVAN 6,general,Margaret Drye,Republican,3284,46.58,False,True
+2026,New Hampshire,NH,State House,SULLIVAN 6,general,Hope Damon,Democratic,5297,28.92,True,True
+2026,New Hampshire,NH,State House,SULLIVAN 6,general,Samuel Deering,Democratic,4949,27.02,True,False
+2026,New Hampshire,NH,State House,SULLIVAN 6,general,Jonathan F. Stone,Republican,4192,22.89,False,False
+2026,New Hampshire,NH,State House,SULLIVAN 6,general,Catherine Peschke,Republican,3868,21.12,False,False
+2026,New Hampshire,NH,State House,STRAFFORD 1,general,Andy Dow,Republican,1211,25.88,True,False
+2026,New Hampshire,NH,State House,STRAFFORD 1,general,Packy Campbell,Republican,1173,25.07,True,True
+2026,New Hampshire,NH,State House,STRAFFORD 1,general,Brian Beaverstock,Democratic,1171,25.03,False,False
+2026,New Hampshire,NH,State House,STRAFFORD 1,general,Jimmy Bourque,Democratic,1120,23.94,False,False
+2026,New Hampshire,NH,State House,STRAFFORD 2,general,Larry Brown,Democratic,2028,25.8,True,False
+2026,New Hampshire,NH,State House,STRAFFORD 2,general,Glenn Bailey,Republican,2006,25.52,True,True
+2026,New Hampshire,NH,State House,STRAFFORD 2,general,Michael Granger,Republican,1949,24.79,True,True
+2026,New Hampshire,NH,State House,STRAFFORD 2,general,Mark F. Racic,Republican,1847,23.49,False,False
+2026,New Hampshire,NH,State House,STRAFFORD 3,general,Susan DeRoy,Republican,1404,61.1,True,True
+2026,New Hampshire,NH,State House,STRAFFORD 3,general,Linda R. Adamo,Democratic,894,38.9,False,False
+2026,New Hampshire,NH,State House,STRAFFORD 4,general,Scott Shepard,Democratic,3840,19.31,True,False
+2026,New Hampshire,NH,State House,STRAFFORD 4,general,Kimberly McGlinchey,Democratic,3713,18.67,True,False
+2026,New Hampshire,NH,State House,STRAFFORD 4,general,Ginna Schonwald,Democratic,3624,18.22,True,False
+2026,New Hampshire,NH,State House,STRAFFORD 4,general,Kurt Wuelper,Republican,3070,15.44,False,False
+2026,New Hampshire,NH,State House,STRAFFORD 4,general,JoAnne Hack,Republican,2880,14.48,False,False
+2026,New Hampshire,NH,State House,STRAFFORD 4,general,Tanya Rich,Republican,2755,13.85,False,False
+2026,New Hampshire,NH,State House,STRAFFORD 5,general,William Fessenden,Independent/democratic,1323,57.08,True,False
+2026,New Hampshire,NH,State House,STRAFFORD 5,general,Jenny Wilson,Republican,993,42.84,False,False
+2026,New Hampshire,NH,State House,STRAFFORD 6,general,Daniel Fitzpatrick,Democratic,1203,54.88,True,False
+2026,New Hampshire,NH,State House,STRAFFORD 6,general,Denise DeDe-Poulin,Republican,988,45.07,False,True
+2026,New Hampshire,NH,State House,STRAFFORD 7,general,John Larochelle,Democratic,1069,53.24,True,False
+2026,New Hampshire,NH,State House,STRAFFORD 7,general,Eric Bourgeois,Republican,939,46.76,False,False
+2026,New Hampshire,NH,State House,STRAFFORD 8,general,Ty Wyman,Democratic,1182,57.05,True,False
+2026,New Hampshire,NH,State House,STRAFFORD 8,general,David Walker,Republican,888,42.86,False,False
+2026,New Hampshire,NH,State House,STRAFFORD 9,general,Nevin Dexter,Democratic,1043,60.32,True,False
+2026,New Hampshire,NH,State House,STRAFFORD 9,general,Robert Qua,Republican,683,39.5,False,False
+2026,New Hampshire,NH,State House,STRAFFORD 10,general,Siena Schaier,Democratic,4347,25.4,True,False
+2026,New Hampshire,NH,State House,STRAFFORD 10,general,Loren Selig,Democratic,4342,25.37,True,True
+2026,New Hampshire,NH,State House,STRAFFORD 10,general,Timothy Horrigan,Democratic,4196,24.52,True,True
+2026,New Hampshire,NH,State House,STRAFFORD 10,general,Wayne Burton,Democratic,4174,24.39,True,True
+2026,New Hampshire,NH,State House,STRAFFORD 11,general,Janet Wall,Democratic,4228,29.87,True,True
+2026,New Hampshire,NH,State House,STRAFFORD 11,general,Erik Johnson,Democratic,3986,28.16,True,True
+2026,New Hampshire,NH,State House,STRAFFORD 11,general,Thomas Southworth,Democratic,3863,27.29,True,True
+2026,New Hampshire,NH,State House,STRAFFORD 11,general,Monique Meadows,Republican,2064,14.58,False,False
+2026,New Hampshire,NH,State House,STRAFFORD 12,general,Will Hurley,Democratic,3698,16.45,True,False
+2026,New Hampshire,NH,State House,STRAFFORD 12,general,Myles England,Democratic,3643,16.2,True,True
+2026,New Hampshire,NH,State House,STRAFFORD 12,general,Wayne Pearson,Democratic,3564,15.85,True,True
+2026,New Hampshire,NH,State House,STRAFFORD 12,general,Billie Butler,Democratic,3549,15.79,True,True
+2026,New Hampshire,NH,State House,STRAFFORD 12,general,Philip Houde,Republican,2216,9.86,False,False
+2026,New Hampshire,NH,State House,STRAFFORD 12,general,David Hilton,Republican,2056,9.15,False,False
+2026,New Hampshire,NH,State House,STRAFFORD 12,general,Paul T. Edgar,Republican,1931,8.59,False,False
+2026,New Hampshire,NH,State House,STRAFFORD 12,general,Omero Ambriz,Republican,1821,8.1,False,False
+2026,New Hampshire,NH,State House,STRAFFORD 13,general,Peter Bixby,Democratic,1490,62.58,True,True
+2026,New Hampshire,NH,State House,STRAFFORD 13,general,Daniel A. Furman,Republican,890,37.38,False,False
+2026,New Hampshire,NH,State House,STRAFFORD 14,general,Peter B. Schmidt,Democratic,2113,99.16,True,True
+2026,New Hampshire,NH,State House,STRAFFORD 15,general,Samuel Chouinard,Democratic,1979,98.85,True,True
+2026,New Hampshire,NH,State House,STRAFFORD 16,general,Gary Gilmore,Democratic,2207,98.57,True,True
+2026,New Hampshire,NH,State House,STRAFFORD 17,general,Jessica LaMontagne,Democratic,1566,70.32,True,True
+2026,New Hampshire,NH,State House,STRAFFORD 17,general,Matthew D. Albion,Republican,659,29.59,False,False
+2026,New Hampshire,NH,State House,STRAFFORD 17,general,Michael Harrington,Republican,4674,50.12,True,True
+2026,New Hampshire,NH,State House,STRAFFORD 17,general,Thom Flynn,Democratic,4649,49.86,False,False
+2026,New Hampshire,NH,State House,STRAFFORD 17,general,Nick Paul,Democratic,5452,18.96,True,False
+2026,New Hampshire,NH,State House,STRAFFORD 17,general,Justin McIsaac,Democratic,5334,18.55,True,False
+2026,New Hampshire,NH,State House,STRAFFORD 17,general,Jonathan King,Democratic,5315,18.49,True,False
+2026,New Hampshire,NH,State House,STRAFFORD 17,general,Sam Farrington,Republican,4513,15.7,False,False
+2026,New Hampshire,NH,State House,STRAFFORD 17,general,Jonathan Verbicky,Republican,4118,14.32,False,False
+2026,New Hampshire,NH,State House,STRAFFORD 17,general,James Higginbottom,Republican,4012,13.95,False,False
+2026,New Hampshire,NH,State House,STRAFFORD 17,general,Allan Howland,Democratic,8713,76.0,True,True
+2026,New Hampshire,NH,State House,STRAFFORD 17,general,John Colford,Republican,2744,23.93,False,False
+2026,New Hampshire,NH,State House,STRAFFORD 17,general,Alice Wade,Democratic,8807,30.04,True,False
+2026,New Hampshire,NH,State House,STRAFFORD 17,general,Seth Miller,Democratic,8468,28.89,True,True
+2026,New Hampshire,NH,State House,STRAFFORD 17,general,Geoff Smith,Democratic,8148,27.79,True,True
+2026,New Hampshire,NH,State House,STRAFFORD 17,general,Joseph D. Morganella,Republican,3852,13.14,False,False
 2026,New Hampshire,NH,State House,2,general,Matthew Coker,Republican,,,True,False
 2026,New Hampshire,NH,State House,3,general,William Lawrence Jr.,Democratic,,,True,False
 2026,New Hampshire,NH,State House,4,general,Kevin Nugent Jr.,Republican,,,True,False
@@ -5963,7 +6052,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Vermont,VT,State House,CHITTENDEN-25,general,Henry Bonges III,Democratic,,,False,False
 2026,Vermont,VT,State House,CHITTENDEN-25,general,John Kascenska II,Republican,,,False,False
 2026,Vermont,VT,State House,CHITTENDEN-25,general,David Jacobs,Republican,,,False,False
-2026,Vermont,VT,State House,CHITTENDEN-25,general,John Lally,Independent,,,False,False
+2026,Vermont,VT,State House,CHITTENDEN-25,general,John Lally,Women's Liberation Vegi-aryan,,,False,False
 2026,Vermont,VT,State House,FRANKLIN-1,general,Bob Stebbins,Republican,,,True,False
 2026,Vermont,VT,State House,FRANKLIN-1,general,Keith Billado,Republican,,,False,False
 2026,Vermont,VT,State House,FRANKLIN-1,general,Julie Filiberti,Democratic,,,False,False
