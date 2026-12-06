@@ -3032,19 +3032,19 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2018,Alaska,AK,governor,2018 Alaska gubernatorial election,Candidate,William Toien,Libertarian,5402,1.91,False,False,2018 Alaska gubernatorial election
 2018,Alaska,AK,governor,2018 Alaska gubernatorial election,Write-in,,,605,0.21,False,False,2018 Alaska gubernatorial election
 2018,Alaska,AK,governor,2018 Alaska gubernatorial election,Total,,,283134,100.0,False,False,2018 Alaska gubernatorial election
-2018,Arizona,AZ,attorney general,General election results,Winning,Mark Brnovich,Republican,1201398,51.73,True,True,2018 Arizona Attorney General election
-2018,Arizona,AZ,attorney general,General election results,Candidate,January Contreras,Democratic,1120726,48.26,False,False,2018 Arizona Attorney General election
-2018,Arizona,AZ,attorney general,General election results,Write-in,,,346,0.01,False,False,2018 Arizona Attorney General election
-2018,Arizona,AZ,attorney general,General election results,Total,,,2322470,100.0,False,False,2018 Arizona Attorney General election
-2018,Arizona,AZ,superintendent of public instruction,"Arizona Superintendent of Public Instruction, 2018",Winning,Kathy Hoffman,Democratic,1185457,51.56,True,False,2018 Arizona Superintendent of Public Instruction election
-2018,Arizona,AZ,superintendent of public instruction,"Arizona Superintendent of Public Instruction, 2018",Candidate,Frank Riggs,Republican,1113781,48.44,False,False,2018 Arizona Superintendent of Public Instruction election
-2018,Arizona,AZ,superintendent of public instruction,"Arizona Superintendent of Public Instruction, 2018",Write-in,,,89,0.0,False,False,2018 Arizona Superintendent of Public Instruction election
-2018,Arizona,AZ,superintendent of public instruction,"Arizona Superintendent of Public Instruction, 2018",Total,,,2299327,100.0,False,False,2018 Arizona Superintendent of Public Instruction election
-2018,Arizona,AZ,governor,"Arizona gubernatorial election, 2018",Winning,Doug Ducey,Republican,1330863,56.0,True,True,2018 Arizona gubernatorial election
-2018,Arizona,AZ,governor,"Arizona gubernatorial election, 2018",Candidate,David Garcia,Democratic,994341,41.84,False,False,2018 Arizona gubernatorial election
-2018,Arizona,AZ,governor,"Arizona gubernatorial election, 2018",Candidate,Angel Torres,Green,50962,2.14,False,False,2018 Arizona gubernatorial election
-2018,Arizona,AZ,governor,"Arizona gubernatorial election, 2018",Write-in,,,275,0.01,False,False,2018 Arizona gubernatorial election
-2018,Arizona,AZ,governor,"Arizona gubernatorial election, 2018",Total,,,2376441,100.0,False,False,2018 Arizona gubernatorial election
+2018,Arizona,AZ,attorney general,2018 Arizona Attorney General election,Winning,Mark Brnovich,Republican,1201398,51.73,True,True,2018 Arizona Attorney General election
+2018,Arizona,AZ,attorney general,2018 Arizona Attorney General election,Candidate,January Contreras,Democratic,1120726,48.26,False,False,2018 Arizona Attorney General election
+2018,Arizona,AZ,attorney general,2018 Arizona Attorney General election,Write-in,,,346,0.01,False,False,2018 Arizona Attorney General election
+2018,Arizona,AZ,attorney general,2018 Arizona Attorney General election,Total,,,2322470,100.0,False,False,2018 Arizona Attorney General election
+2018,Arizona,AZ,superintendent of public instruction,2018 Arizona Superintendent of Public Instruction,Winning,Kathy Hoffman,Democratic,1185457,51.56,True,False,2018 Arizona Superintendent of Public Instruction election
+2018,Arizona,AZ,superintendent of public instruction,2018 Arizona Superintendent of Public Instruction,Candidate,Frank Riggs,Republican,1113781,48.44,False,False,2018 Arizona Superintendent of Public Instruction election
+2018,Arizona,AZ,superintendent of public instruction,2018 Arizona Superintendent of Public Instruction,Write-in,,,89,0.0,False,False,2018 Arizona Superintendent of Public Instruction election
+2018,Arizona,AZ,superintendent of public instruction,2018 Arizona Superintendent of Public Instruction,Total,,,2299327,100.0,False,False,2018 Arizona Superintendent of Public Instruction election
+2018,Arizona,AZ,governor,2018 Arizona gubernatorial election,Winning,Doug Ducey,Republican,1330863,56.0,True,True,2018 Arizona gubernatorial election
+2018,Arizona,AZ,governor,2018 Arizona gubernatorial election,Candidate,David Garcia,Democratic,994341,41.84,False,False,2018 Arizona gubernatorial election
+2018,Arizona,AZ,governor,2018 Arizona gubernatorial election,Candidate,Angel Torres,Green,50962,2.14,False,False,2018 Arizona gubernatorial election
+2018,Arizona,AZ,governor,2018 Arizona gubernatorial election,Write-in,,,275,0.01,False,False,2018 Arizona gubernatorial election
+2018,Arizona,AZ,governor,2018 Arizona gubernatorial election,Total,,,2376441,100.0,False,False,2018 Arizona gubernatorial election
 2018,Arkansas,AR,attorney general,2018 Arkansas Attorney General election,Winning,Leslie Rutledge,Republican,549668,61.8,True,True,2018 Arkansas Attorney General election
 2018,Arkansas,AR,attorney general,2018 Arkansas Attorney General election,Candidate,Mike Lee,Democratic,315099,35.43,False,False,2018 Arkansas Attorney General election
 2018,Arkansas,AR,attorney general,2018 Arkansas Attorney General election,Candidate,Kerry Hicks,Libertarian,24652,2.77,False,False,2018 Arkansas Attorney General election
@@ -5129,9 +5129,6 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,District of Columbia,DC,attorney general,2026 District of Columbia Attorney General election,Candidate,Manuel Rivera,District,15823,6.91,False,False,2026 District of Columbia Attorney General election
 2026,District of Columbia,DC,attorney general,2026 District of Columbia Attorney General election,Write-in,,,1587,0.69,False,False,2026 District of Columbia Attorney General election
 2026,District of Columbia,DC,attorney general,2026 District of Columbia Attorney General election,Total,,,228827,100.0,False,False,2026 District of Columbia Attorney General election
-2026,Florida,FL,attorney general,2026 Florida Attorney General election,Winning,James Uthmeier,Republican,4181567,50.92,True,True,2026 Florida Attorney General election
-2026,Florida,FL,attorney general,2026 Florida Attorney General election,Candidate,Jose Javier Rodriguez,Democratic,4030552,49.08,False,False,2026 Florida Attorney General election
-2026,Florida,FL,attorney general,2026 Florida Attorney General election,Total,,,8212119,100.0,False,False,2026 Florida Attorney General election
 2026,Florida,FL,agriculture commissioner,2026 Florida Commissioner of Agriculture election,Winning,Wilton Simpson,Republican,4164233,51.06,True,True,2026 Florida Commissioner of Agriculture election
 2026,Florida,FL,agriculture commissioner,2026 Florida Commissioner of Agriculture election,Candidate,Joey Mendoza Atkins,Democratic,3990551,48.93,False,False,2026 Florida Commissioner of Agriculture election
 2026,Florida,FL,agriculture commissioner,2026 Florida Commissioner of Agriculture election,Write-in,,,830,0.01,False,False,2026 Florida Commissioner of Agriculture election
@@ -5459,10 +5456,10 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Minnesota,MN,governor,2026 Minnesota gubernatorial election,Candidate,Steven Young,Green,51432,1.82,False,False,2026 Minnesota gubernatorial election
 2026,Minnesota,MN,governor,2026 Minnesota gubernatorial election,Write-in,,,2458,0.09,False,False,2026 Minnesota gubernatorial election
 2026,Minnesota,MN,governor,2026 Minnesota gubernatorial election,Total,,,2831267,100.0,False,False,2026 Minnesota gubernatorial election
-2026,Missouri,MO,state auditor,2026 Missouri State Auditor election,Winning,Scott Fitzpatrick (incubment),Republican,1062203,50.98,True,False,2026 Missouri State Auditor election
-2026,Missouri,MO,state auditor,2026 Missouri State Auditor election,Candidate,Quentin Wilson,Democratic,967727,46.44,False,False,2026 Missouri State Auditor election
-2026,Missouri,MO,state auditor,2026 Missouri State Auditor election,Candidate,Dustin Coffell,Libertarian,53671,2.58,False,False,2026 Missouri State Auditor election
-2026,Missouri,MO,state auditor,2026 Missouri State Auditor election,Total,,,2083601,100.0,False,False,2026 Missouri State Auditor election
+2026,Missouri,MO,state auditor,2026 Missouri State Auditor election,Winning,Scott Fitzpatrick (incubment),Republican,1063466,50.89,True,False,2026 Missouri State Auditor election
+2026,Missouri,MO,state auditor,2026 Missouri State Auditor election,Candidate,Quentin Wilson,Democratic,972268,46.53,False,False,2026 Missouri State Auditor election
+2026,Missouri,MO,state auditor,2026 Missouri State Auditor election,Candidate,Dustin Coffell,Libertarian,53847,2.58,False,False,2026 Missouri State Auditor election
+2026,Missouri,MO,state auditor,2026 Missouri State Auditor election,Total,,,2089581,100.0,False,False,2026 Missouri State Auditor election
 2026,Montana,MT,public service commission,"District 1 – 2026 Montana Public Service Commission election, district 1",Winning,Jeff Pattison,Republican,50407,65.34,True,False,2026 Montana Public Service Commission election
 2026,Montana,MT,public service commission,"District 1 – 2026 Montana Public Service Commission election, district 1",Candidate,Angeline Creek,Democratic,26741,34.66,False,False,2026 Montana Public Service Commission election
 2026,Montana,MT,public service commission,"District 1 – 2026 Montana Public Service Commission election, district 1",Total,,,77148,100.0,False,False,2026 Montana Public Service Commission election

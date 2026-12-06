@@ -189,9 +189,6 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,District of Columbia,DC,attorney general,2026 District of Columbia Attorney General election,Candidate,Manuel Rivera,District,15823,6.91,False,False,2026 District of Columbia Attorney General election
 2026,District of Columbia,DC,attorney general,2026 District of Columbia Attorney General election,Write-in,,,1587,0.69,False,False,2026 District of Columbia Attorney General election
 2026,District of Columbia,DC,attorney general,2026 District of Columbia Attorney General election,Total,,,228827,100.0,False,False,2026 District of Columbia Attorney General election
-2026,Florida,FL,attorney general,2026 Florida Attorney General election,Winning,James Uthmeier,Republican,4181567,50.92,True,True,2026 Florida Attorney General election
-2026,Florida,FL,attorney general,2026 Florida Attorney General election,Candidate,Jose Javier Rodriguez,Democratic,4030552,49.08,False,False,2026 Florida Attorney General election
-2026,Florida,FL,attorney general,2026 Florida Attorney General election,Total,,,8212119,100.0,False,False,2026 Florida Attorney General election
 2026,Florida,FL,agriculture commissioner,2026 Florida Commissioner of Agriculture election,Winning,Wilton Simpson,Republican,4164233,51.06,True,True,2026 Florida Commissioner of Agriculture election
 2026,Florida,FL,agriculture commissioner,2026 Florida Commissioner of Agriculture election,Candidate,Joey Mendoza Atkins,Democratic,3990551,48.93,False,False,2026 Florida Commissioner of Agriculture election
 2026,Florida,FL,agriculture commissioner,2026 Florida Commissioner of Agriculture election,Write-in,,,830,0.01,False,False,2026 Florida Commissioner of Agriculture election
@@ -519,10 +516,10 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Minnesota,MN,governor,2026 Minnesota gubernatorial election,Candidate,Steven Young,Green,51432,1.82,False,False,2026 Minnesota gubernatorial election
 2026,Minnesota,MN,governor,2026 Minnesota gubernatorial election,Write-in,,,2458,0.09,False,False,2026 Minnesota gubernatorial election
 2026,Minnesota,MN,governor,2026 Minnesota gubernatorial election,Total,,,2831267,100.0,False,False,2026 Minnesota gubernatorial election
-2026,Missouri,MO,state auditor,2026 Missouri State Auditor election,Winning,Scott Fitzpatrick (incubment),Republican,1062203,50.98,True,False,2026 Missouri State Auditor election
-2026,Missouri,MO,state auditor,2026 Missouri State Auditor election,Candidate,Quentin Wilson,Democratic,967727,46.44,False,False,2026 Missouri State Auditor election
-2026,Missouri,MO,state auditor,2026 Missouri State Auditor election,Candidate,Dustin Coffell,Libertarian,53671,2.58,False,False,2026 Missouri State Auditor election
-2026,Missouri,MO,state auditor,2026 Missouri State Auditor election,Total,,,2083601,100.0,False,False,2026 Missouri State Auditor election
+2026,Missouri,MO,state auditor,2026 Missouri State Auditor election,Winning,Scott Fitzpatrick (incubment),Republican,1063466,50.89,True,False,2026 Missouri State Auditor election
+2026,Missouri,MO,state auditor,2026 Missouri State Auditor election,Candidate,Quentin Wilson,Democratic,972268,46.53,False,False,2026 Missouri State Auditor election
+2026,Missouri,MO,state auditor,2026 Missouri State Auditor election,Candidate,Dustin Coffell,Libertarian,53847,2.58,False,False,2026 Missouri State Auditor election
+2026,Missouri,MO,state auditor,2026 Missouri State Auditor election,Total,,,2089581,100.0,False,False,2026 Missouri State Auditor election
 2026,Montana,MT,public service commission,"District 1 – 2026 Montana Public Service Commission election, district 1",Winning,Jeff Pattison,Republican,50407,65.34,True,False,2026 Montana Public Service Commission election
 2026,Montana,MT,public service commission,"District 1 – 2026 Montana Public Service Commission election, district 1",Candidate,Angeline Creek,Democratic,26741,34.66,False,False,2026 Montana Public Service Commission election
 2026,Montana,MT,public service commission,"District 1 – 2026 Montana Public Service Commission election, district 1",Total,,,77148,100.0,False,False,2026 Montana Public Service Commission election

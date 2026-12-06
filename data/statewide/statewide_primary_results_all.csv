@@ -7984,22 +7984,22 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Alabama,AL,governor,Democratic primary,Candidate,"Chad ""Chig"" Martin",Democratic,5765.0,1.6,False,False,2026 Alabama gubernatorial election
 2026,Alabama,AL,governor,Democratic primary,Candidate,"Nathan ""Nate"" Mathis",Democratic,2953.0,0.8,False,False,2026 Alabama gubernatorial election
 2026,Alabama,AL,governor,Democratic primary,Total,,,364635.0,100.0,False,False,2026 Alabama gubernatorial election
-2026,Alaska,AK,governor,Top-four primary results,Winning,Jonathan Kreiss-Tomkins Zac Johnson,Democratic,37006.0,22.5,True,False,2026 Alaska gubernatorial election
-2026,Alaska,AK,governor,Top-four primary results,Winning,Bernadette Wilson Mike Shower,Republican,16468.0,10.0,True,False,2026 Alaska gubernatorial election
-2026,Alaska,AK,governor,Top-four primary results,Winning,Dave Bronson Josh Church,Republican,13364.0,8.1,True,False,2026 Alaska gubernatorial election
-2026,Alaska,AK,governor,Top-four primary results,Winning,Treg Taylor Candice English,Republican,11928.0,7.3,True,False,2026 Alaska gubernatorial election
+2026,Alaska,AK,governor,Top-four primary results,Winning,Jonathan Kreiss-Tomkins Zac Johnson,Democratic,37006.0,22.52,True,False,2026 Alaska gubernatorial election
+2026,Alaska,AK,governor,Top-four primary results,Winning,Bernadette Wilson Mike Shower,Republican,16468.0,10.02,True,False,2026 Alaska gubernatorial election
+2026,Alaska,AK,governor,Top-four primary results,Winning,Dave Bronson Josh Church,Republican,13364.0,8.13,True,False,2026 Alaska gubernatorial election
+2026,Alaska,AK,governor,Top-four primary results,Winning,Treg Taylor Candice English,Republican,11928.0,7.26,True,False,2026 Alaska gubernatorial election
 2026,Alaska,AK,governor,Top-four primary results,Candidate,Tom Begich (withdrew) Julia Hnilicka (withdrew),Democratic,34172.0,20.8,False,False,2026 Alaska gubernatorial election
-2026,Alaska,AK,governor,Top-four primary results,Candidate,Click Bishop (withdrew) Greta Schuerch (withdrew),Republican,11527.0,7.0,False,False,2026 Alaska gubernatorial election
-2026,Alaska,AK,governor,Top-four primary results,Candidate,Adam Crum Robert Craig,Republican,8922.0,5.4,False,False,2026 Alaska gubernatorial election
-2026,Alaska,AK,governor,Top-four primary results,Candidate,Shelley Hughes Blake Gettys,Republican,8776.0,5.4,False,False,2026 Alaska gubernatorial election
-2026,Alaska,AK,governor,Top-four primary results,Candidate,Bill Walker Randy Hoffbeck,Independent,7341.0,4.5,False,False,2026 Alaska gubernatorial election
-2026,Alaska,AK,governor,Top-four primary results,Candidate,Matt Heilala Jesse Sumner (withdrew),Republican,4330.0,2.6,False,False,2026 Alaska gubernatorial election
-2026,Alaska,AK,governor,Top-four primary results,Candidate,Meda DeWitt Christopher Steere,Independent,4184.0,2.5,False,False,2026 Alaska gubernatorial election
-2026,Alaska,AK,governor,Top-four primary results,Candidate,Edna DeVries George Hightower,Republican,2167.0,1.3,False,False,2026 Alaska gubernatorial election
-2026,Alaska,AK,governor,Top-four primary results,Candidate,Lesil McGuire Elizabeth Rexford,Republican,2098.0,1.3,False,False,2026 Alaska gubernatorial election
-2026,Alaska,AK,governor,Top-four primary results,Candidate,Michael Loren Gilbert Timothy Hickel,Republican,675.0,0.4,False,False,2026 Alaska gubernatorial election
-2026,Alaska,AK,governor,Top-four primary results,Candidate,"James W. ""JP4"" Parkin Ramadhani ""Ram"" Greer",Republican,638.0,0.4,False,False,2026 Alaska gubernatorial election
-2026,Alaska,AK,governor,Top-four primary results,Candidate,Destry J. Payne Sr. Cliff Silvers,Independent,372.0,0.2,False,False,2026 Alaska gubernatorial election
+2026,Alaska,AK,governor,Top-four primary results,Candidate,Click Bishop (withdrew) Greta Schuerch (withdrew),Republican,11527.0,7.02,False,False,2026 Alaska gubernatorial election
+2026,Alaska,AK,governor,Top-four primary results,Candidate,Adam Crum Robert Craig,Republican,8922.0,5.43,False,False,2026 Alaska gubernatorial election
+2026,Alaska,AK,governor,Top-four primary results,Candidate,Shelley Hughes Blake Gettys,Republican,8776.0,5.34,False,False,2026 Alaska gubernatorial election
+2026,Alaska,AK,governor,Top-four primary results,Candidate,Bill Walker Randy Hoffbeck,Independent,7341.0,4.47,False,False,2026 Alaska gubernatorial election
+2026,Alaska,AK,governor,Top-four primary results,Candidate,Matt Heilala Jesse Sumner (withdrew),Republican,4330.0,2.64,False,False,2026 Alaska gubernatorial election
+2026,Alaska,AK,governor,Top-four primary results,Candidate,Meda DeWitt Christopher Steere,Independent,4184.0,2.55,False,False,2026 Alaska gubernatorial election
+2026,Alaska,AK,governor,Top-four primary results,Candidate,Edna DeVries George Hightower,Republican,2167.0,1.32,False,False,2026 Alaska gubernatorial election
+2026,Alaska,AK,governor,Top-four primary results,Candidate,Lesil McGuire Elizabeth Rexford,Republican,2098.0,1.28,False,False,2026 Alaska gubernatorial election
+2026,Alaska,AK,governor,Top-four primary results,Candidate,Michael Loren Gilbert Timothy Hickel,Republican,675.0,0.41,False,False,2026 Alaska gubernatorial election
+2026,Alaska,AK,governor,Top-four primary results,Candidate,"James W. ""JP4"" Parkin Ramadhani ""Ram"" Greer",Republican,638.0,0.39,False,False,2026 Alaska gubernatorial election
+2026,Alaska,AK,governor,Top-four primary results,Candidate,Destry J. Payne Sr. Cliff Silvers,Independent,372.0,0.23,False,False,2026 Alaska gubernatorial election
 2026,Alaska,AK,governor,Top-four primary results,Candidate,"Henry R. ""Hank"" Kroll Tommy R. Nicholson III",Republican,335.0,0.2,False,False,2026 Alaska gubernatorial election
 2026,Alaska,AK,governor,Top-four primary results,Total,,,164303.0,100.0,False,False,2026 Alaska gubernatorial election
 2026,Arizona,AZ,attorney general,Democratic primary results,Winning,Kris Mayes,Democratic,502510.0,100.0,True,True,2026 Arizona Attorney General election
@@ -8018,33 +8018,33 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Arizona,AZ,corporation commission,Green primary results,Total,,,213.0,100.0,False,False,2026 Arizona Corporation Commission election
 2026,Arizona,AZ,secretary of state,Democratic primary results,Winning,Adrian Fontes,Democratic,496732.0,100.0,True,True,2026 Arizona Secretary of State election
 2026,Arizona,AZ,secretary of state,Democratic primary results,Total,,,496732.0,100.0,False,False,2026 Arizona Secretary of State election
-2026,Arizona,AZ,secretary of state,Republican primary results,Winning,Alexander Kolodin,Republican,345675.0,59.8,True,False,2026 Arizona Secretary of State election
-2026,Arizona,AZ,secretary of state,Republican primary results,Candidate,Gina Swoboda,Republican,231986.0,40.2,False,False,2026 Arizona Secretary of State election
+2026,Arizona,AZ,secretary of state,Republican primary results,Winning,Alexander Kolodin,Republican,345675.0,59.84,True,False,2026 Arizona Secretary of State election
+2026,Arizona,AZ,secretary of state,Republican primary results,Candidate,Gina Swoboda,Republican,231986.0,40.16,False,False,2026 Arizona Secretary of State election
 2026,Arizona,AZ,secretary of state,Republican primary results,Total,,,577661.0,100.0,False,False,2026 Arizona Secretary of State election
-2026,Arizona,AZ,secretary of state,Green primary results,Winning,Duwayne Collier,Green,421.0,66.0,True,False,2026 Arizona Secretary of State election
-2026,Arizona,AZ,secretary of state,Green primary results,Candidate,Jon Robert Ralston (write-in),Green,217.0,34.0,False,False,2026 Arizona Secretary of State election
+2026,Arizona,AZ,secretary of state,Green primary results,Winning,Duwayne Collier,Green,421.0,65.99,True,False,2026 Arizona Secretary of State election
+2026,Arizona,AZ,secretary of state,Green primary results,Candidate,Jon Robert Ralston (write-in),Green,217.0,34.01,False,False,2026 Arizona Secretary of State election
 2026,Arizona,AZ,secretary of state,Green primary results,Total,,,638.0,100.0,False,False,2026 Arizona Secretary of State election
 2026,Arizona,AZ,state mine inspector,Republican primary results,Winning,Les Presmyk,Republican,525347.0,100.0,True,True,2026 Arizona State Mine Inspector election
 2026,Arizona,AZ,state mine inspector,Republican primary results,Total,,,525347.0,100.0,False,False,2026 Arizona State Mine Inspector election
 2026,Arizona,AZ,state mine inspector,Democratic primary results,Winning,Brian Matlock,Democratic,479933.0,100.0,True,False,2026 Arizona State Mine Inspector election
 2026,Arizona,AZ,state mine inspector,Democratic primary results,Total,,,479933.0,100.0,False,False,2026 Arizona State Mine Inspector election
-2026,Arizona,AZ,state treasurer,Republican primary results,Winning,Elijah Norton,Republican,326944.0,56.4,True,False,2026 Arizona State Treasurer election
-2026,Arizona,AZ,state treasurer,Republican primary results,Candidate,Katherine Haley,Republican,252792.0,43.6,False,False,2026 Arizona State Treasurer election
+2026,Arizona,AZ,state treasurer,Republican primary results,Winning,Elijah Norton,Republican,326944.0,56.39,True,False,2026 Arizona State Treasurer election
+2026,Arizona,AZ,state treasurer,Republican primary results,Candidate,Katherine Haley,Republican,252792.0,43.61,False,False,2026 Arizona State Treasurer election
 2026,Arizona,AZ,state treasurer,Republican primary results,Total,,,579736.0,100.0,False,False,2026 Arizona State Treasurer election
 2026,Arizona,AZ,state treasurer,Democratic primary results,Winning,Nick Mansour,Democratic,485793.0,100.0,True,False,2026 Arizona State Treasurer election
 2026,Arizona,AZ,state treasurer,Democratic primary results,Total,,,485793.0,100.0,False,False,2026 Arizona State Treasurer election
-2026,Arizona,AZ,superintendent of public instruction,Republican primary results,Winning,Kimberly Yee,Republican,322387.0,53.2,True,False,2026 Arizona Superintendent of Public Instruction election
-2026,Arizona,AZ,superintendent of public instruction,Republican primary results,Candidate,Tom Horne,Republican,283333.0,46.8,False,True,2026 Arizona Superintendent of Public Instruction election
+2026,Arizona,AZ,superintendent of public instruction,Republican primary results,Winning,Kimberly Yee,Republican,322387.0,53.22,True,False,2026 Arizona Superintendent of Public Instruction election
+2026,Arizona,AZ,superintendent of public instruction,Republican primary results,Candidate,Tom Horne,Republican,283333.0,46.78,False,True,2026 Arizona Superintendent of Public Instruction election
 2026,Arizona,AZ,superintendent of public instruction,Republican primary results,Total,,,605720.0,100.0,False,False,2026 Arizona Superintendent of Public Instruction election
-2026,Arizona,AZ,superintendent of public instruction,Democratic primary results,Winning,Teresa Ruiz,Democratic,390671.0,79.5,True,False,2026 Arizona Superintendent of Public Instruction election
-2026,Arizona,AZ,superintendent of public instruction,Democratic primary results,Candidate,Brett Newby,Democratic,100806.0,20.5,False,False,2026 Arizona Superintendent of Public Instruction election
+2026,Arizona,AZ,superintendent of public instruction,Democratic primary results,Winning,Teresa Ruiz,Democratic,390671.0,79.49,True,False,2026 Arizona Superintendent of Public Instruction election
+2026,Arizona,AZ,superintendent of public instruction,Democratic primary results,Candidate,Brett Newby,Democratic,100806.0,20.51,False,False,2026 Arizona Superintendent of Public Instruction election
 2026,Arizona,AZ,superintendent of public instruction,Democratic primary results,Total,,,491477.0,100.0,False,False,2026 Arizona Superintendent of Public Instruction election
 2026,Arizona,AZ,governor,Democratic primary results,Winning,Katie Hobbs,Democratic,512550.0,100.0,True,True,2026 Arizona gubernatorial election
 2026,Arizona,AZ,governor,Democratic primary results,Total,,,512550.0,100.0,False,False,2026 Arizona gubernatorial election
-2026,Arizona,AZ,governor,Republican primary results,Winning,Andy Biggs,Republican,453819.0,74.0,True,False,2026 Arizona gubernatorial election
+2026,Arizona,AZ,governor,Republican primary results,Winning,Andy Biggs,Republican,453819.0,74.03,True,False,2026 Arizona gubernatorial election
 2026,Arizona,AZ,governor,Republican primary results,Candidate,David Schweikert,Republican,88284.0,14.4,False,False,2026 Arizona gubernatorial election
-2026,Arizona,AZ,governor,Republican primary results,Candidate,Scott Neely,Republican,42871.0,7.0,False,False,2026 Arizona gubernatorial election
-2026,Arizona,AZ,governor,Republican primary results,Candidate,Ken Miceli,Republican,28026.0,4.6,False,False,2026 Arizona gubernatorial election
+2026,Arizona,AZ,governor,Republican primary results,Candidate,Scott Neely,Republican,42871.0,6.99,False,False,2026 Arizona gubernatorial election
+2026,Arizona,AZ,governor,Republican primary results,Candidate,Ken Miceli,Republican,28026.0,4.57,False,False,2026 Arizona gubernatorial election
 2026,Arizona,AZ,governor,Republican primary results,Total,,,613000.0,100.0,False,False,2026 Arizona gubernatorial election
 2026,Arizona,AZ,governor,No Labels primary results,Winning,Teri Hourihan,Labels,5596.0,56.1,True,False,2026 Arizona gubernatorial election
 2026,Arizona,AZ,governor,No Labels primary results,Candidate,Hugh Lytle,Labels,4384.0,43.9,False,False,2026 Arizona gubernatorial election
@@ -8694,14 +8694,14 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Minnesota,MN,governor,Republican primary results,Candidate,Raul Estrada,Republican,2408.0,0.6,False,False,2026 Minnesota gubernatorial election
 2026,Minnesota,MN,governor,Republican primary results,Candidate,Loner Blue,Republican,1393.0,0.3,False,False,2026 Minnesota gubernatorial election
 2026,Minnesota,MN,governor,Republican primary results,Total,,,413605.0,100.0,False,False,2026 Minnesota gubernatorial election
-2026,Missouri,MO,state auditor,Republican primary results,Winning,Scott Fitzpatrick,Republican,549997.0,85.5,True,True,2026 Missouri State Auditor election
-2026,Missouri,MO,state auditor,Republican primary results,Candidate,Gerald (Jerry) Wistrand Jr.,Republican,93012.0,14.5,False,False,2026 Missouri State Auditor election
-2026,Missouri,MO,state auditor,Republican primary results,Total,,,643009.0,100.0,False,False,2026 Missouri State Auditor election
-2026,Missouri,MO,state auditor,Democratic primary results,Winning,Quentin Wilson,Democratic,325648.0,67.8,True,False,2026 Missouri State Auditor election
-2026,Missouri,MO,state auditor,Democratic primary results,Candidate,Gregory Upchurch,Democratic,154346.0,32.2,False,False,2026 Missouri State Auditor election
-2026,Missouri,MO,state auditor,Democratic primary results,Total,,,479994.0,100.0,False,False,2026 Missouri State Auditor election
-2026,Missouri,MO,state auditor,Libertarian primary results,Winning,Dustin Coffell,Libertarian,6716.0,100.0,True,False,2026 Missouri State Auditor election
-2026,Missouri,MO,state auditor,Libertarian primary results,Total,,,6716.0,100.0,False,False,2026 Missouri State Auditor election
+2026,Missouri,MO,state auditor,Republican primary results,Winning,Scott Fitzpatrick,Republican,551033.0,85.5,True,True,2026 Missouri State Auditor election
+2026,Missouri,MO,state auditor,Republican primary results,Candidate,Gerald (Jerry) Wistrand Jr.,Republican,93200.0,14.5,False,False,2026 Missouri State Auditor election
+2026,Missouri,MO,state auditor,Republican primary results,Total,,,644233.0,100.0,False,False,2026 Missouri State Auditor election
+2026,Missouri,MO,state auditor,Democratic primary results,Winning,Quentin Wilson,Democratic,326881.0,67.9,True,False,2026 Missouri State Auditor election
+2026,Missouri,MO,state auditor,Democratic primary results,Candidate,Gregory Upchurch,Democratic,154854.0,32.1,False,False,2026 Missouri State Auditor election
+2026,Missouri,MO,state auditor,Democratic primary results,Total,,,481735.0,100.0,False,False,2026 Missouri State Auditor election
+2026,Missouri,MO,state auditor,Libertarian primary results,Winning,Dustin Coffell,Libertarian,6726.0,100.0,True,False,2026 Missouri State Auditor election
+2026,Missouri,MO,state auditor,Libertarian primary results,Total,,,6726.0,100.0,False,False,2026 Missouri State Auditor election
 2026,Montana,MT,public service commission,District 1 – Republican primary results,Winning,Jeff Pattison,Republican,22077.0,66.6,True,False,2026 Montana Public Service Commission election
 2026,Montana,MT,public service commission,District 1 – Republican primary results,Candidate,Jeremy Trebas,Republican,11076.0,33.4,False,False,2026 Montana Public Service Commission election
 2026,Montana,MT,public service commission,District 1 – Republican primary results,Total,,,33153.0,100.0,False,False,2026 Montana Public Service Commission election
