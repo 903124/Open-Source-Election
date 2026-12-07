@@ -1,56 +1,55 @@
 year,state,state_code,chamber,district,race,candidate,party,votes,percentage,winner,incumbent
-2026,Alabama,AL,State Senate,1,general,Tim Melson,Republican,,,True,True
-2026,Alabama,AL,State Senate,2,general,John Roberts,Republican,27130.0,44.0,False,False
-2026,Alabama,AL,State Senate,2,general,Rudolph Valentino Drake,Democratic,34585.0,56.0,True,False
-2026,Alabama,AL,State Senate,3,general,Arthur Orr,Republican,,,True,True
-2026,Alabama,AL,State Senate,3,general,John Dickey,Democratic,,,False,False
-2026,Alabama,AL,State Senate,4,general,Garlan Gudger,Republican,,,True,True
-2026,Alabama,AL,State Senate,5,general,Matt Woods,Republican,,,True,False
-2026,Alabama,AL,State Senate,6,general,Larry Stutts,Republican,,,True,True
-2026,Alabama,AL,State Senate,6,general,Bobby Martin,Democratic,,,False,False
-2026,Alabama,AL,State Senate,7,general,Sam Givhan,Republican,,,True,True
-2026,Alabama,AL,State Senate,7,general,Jared Sluss,Democratic,,,False,False
-2026,Alabama,AL,State Senate,8,general,Steve Livingston,Republican,,,True,True
-2026,Alabama,AL,State Senate,8,general,Katie Kramer,Democratic,,,False,False
-2026,Alabama,AL,State Senate,9,general,Wes Kitchens,Republican,,,True,False
-2026,Alabama,AL,State Senate,10,general,Andrew Jones,Republican,,,True,True
-2026,Alabama,AL,State Senate,10,general,Jesse Battles,Independent,,,False,False
-2026,Alabama,AL,State Senate,11,general,Lance Bell,Republican,,,True,True
-2026,Alabama,AL,State Senate,11,general,Donald Mottern,Democratic,,,False,False
-2026,Alabama,AL,State Senate,12,general,Keith Kelley,Republican,,,True,True
-2026,Alabama,AL,State Senate,13,general,Randy Price,Republican,,,True,True
-2026,Alabama,AL,State Senate,13,general,Jamie Forsyth,Democratic,,,False,False
-2026,Alabama,AL,State Senate,14,general,April Weaver,Republican,,,True,True
-2026,Alabama,AL,State Senate,14,general,Mandie Ledkins,Democratic,,,False,False
-2026,Alabama,AL,State Senate,15,general,Scott Ortis,Republican,,,True,False
-2026,Alabama,AL,State Senate,16,general,J. T. Waggoner,Republican,,,True,True
-2026,Alabama,AL,State Senate,16,general,Spencer Stone,Democratic,,,False,False
-2026,Alabama,AL,State Senate,17,general,Shay Shelnutt,Republican,,,True,False
-2026,Alabama,AL,State Senate,18,general,Rodger Smitherman,Democratic,,,True,True
-2026,Alabama,AL,State Senate,19,general,Merika Coleman,Democratic,,,True,True
-2026,Alabama,AL,State Senate,20,general,Linda Coleman-Madison,Democratic,,,True,True
-2026,Alabama,AL,State Senate,21,general,Gerald Allen,Republican,,,True,True
-2026,Alabama,AL,State Senate,21,general,Jolie Woodrow Minor Jr.,Independent,,,False,False
-2026,Alabama,AL,State Senate,22,general,Terry Waters,Republican,,,True,False
-2026,Alabama,AL,State Senate,22,general,Ashley Sharpe,Democratic,,,False,False
-2026,Alabama,AL,State Senate,23,general,Robert Stewart,Democratic,,,True,True
-2026,Alabama,AL,State Senate,23,general,Thayer Spencer,Republican,,,False,False
-2026,Alabama,AL,State Senate,24,general,Bobby Singleton,Democratic,,,True,True
-2026,Alabama,AL,State Senate,25,general,Will Barfoot,Republican,,,True,True
-2026,Alabama,AL,State Senate,25,general,Phadra Carson Foster,Democratic,,,False,False
-2026,Alabama,AL,State Senate,26,general,Kirk Hatcher,Democratic,,,True,True
-2026,Alabama,AL,State Senate,27,general,Jay Hovey,Republican,,,True,True
-2026,Alabama,AL,State Senate,28,general,Billy Beasley,Democratic,,,True,True
-2026,Alabama,AL,State Senate,28,general,Brent Comer,Republican,,,False,False
-2026,Alabama,AL,State Senate,29,general,Donnie Chesteen,Republican,,,True,True
-2026,Alabama,AL,State Senate,29,general,Jimmy McCray,Democratic,,,False,False
-2026,Alabama,AL,State Senate,30,general,Clyde Chambliss,Republican,,,True,True
-2026,Alabama,AL,State Senate,31,general,Josh Carnley,Republican,,,True,True
-2026,Alabama,AL,State Senate,32,general,Chris Elliott,Republican,,,True,True
-2026,Alabama,AL,State Senate,32,general,Janet Appleby,Democratic,,,False,False
-2026,Alabama,AL,State Senate,33,general,Vivian Davis Figures,Democratic,,,True,True
-2026,Alabama,AL,State Senate,34,general,Rusty Glover,Republican,,,True,False
-2026,Alabama,AL,State Senate,35,general,David Sessions,Republican,,,True,True
+2026,Alabama,AL,State Senate,1,general,Tim Melson,Republican,36690,96.59,True,True
+2026,Alabama,AL,State Senate,2,general,Rudolph Valentino Drake,Democratic,34733,55.95,True,False
+2026,Alabama,AL,State Senate,2,general,John Roberts,Republican,27177,43.77,False,False
+2026,Alabama,AL,State Senate,3,general,Arthur Orr,Republican,30711,61.15,True,True
+2026,Alabama,AL,State Senate,3,general,John Dickey,Democratic,19479,38.79,False,False
+2026,Alabama,AL,State Senate,4,general,Garlan Gudger,Republican,36715,98.41,True,True
+2026,Alabama,AL,State Senate,5,general,Matt Woods,Republican,36015,98.74,True,False
+2026,Alabama,AL,State Senate,6,general,Larry Stutts,Republican,27365,62.85,True,True
+2026,Alabama,AL,State Senate,6,general,Bobby Martin,Democratic,16104,36.98,False,False
+2026,Alabama,AL,State Senate,7,general,Jared Sluss,Democratic,30394,50.51,True,False
+2026,Alabama,AL,State Senate,7,general,Sam Givhan,Republican,29748,49.43,False,True
+2026,Alabama,AL,State Senate,8,general,Steve Livingston,Republican,32208,65.96,True,True
+2026,Alabama,AL,State Senate,8,general,Katie Kramer,Democratic,16574,33.94,False,False
+2026,Alabama,AL,State Senate,9,general,Wes Kitchens,Republican,33480,96.87,True,False
+2026,Alabama,AL,State Senate,10,general,Jesse Battles,Independent,20392,49.87,True,False
+2026,Alabama,AL,State Senate,10,general,Andrew Jones,Republican,20320,49.7,False,True
+2026,Alabama,AL,State Senate,11,general,Lance Bell,Republican,31282,64.78,True,True
+2026,Alabama,AL,State Senate,11,general,Donald Mottern,Democratic,16973,35.15,False,False
+2026,Alabama,AL,State Senate,12,general,Keith Kelley,Republican,28032,96.25,True,True
+2026,Alabama,AL,State Senate,13,general,Randy Price,Republican,30629,65.24,True,True
+2026,Alabama,AL,State Senate,13,general,Jamie Forsyth,Democratic,16263,34.64,False,False
+2026,Alabama,AL,State Senate,14,general,April Weaver,Republican,28405,60.4,True,True
+2026,Alabama,AL,State Senate,14,general,Mandie Ledkins,Democratic,18590,39.53,False,False
+2026,Alabama,AL,State Senate,15,general,Scott Ortis,Republican,38430,96.41,True,False
+2026,Alabama,AL,State Senate,16,general,J. T. Waggoner,Republican,29218,53.66,True,True
+2026,Alabama,AL,State Senate,16,general,Spencer Stone,Democratic,25172,46.23,False,False
+2026,Alabama,AL,State Senate,17,general,Shay Shelnutt,Republican,37548,97.68,True,False
+2026,Alabama,AL,State Senate,18,general,Rodger Smitherman,Democratic,39708,99.3,True,True
+2026,Alabama,AL,State Senate,19,general,Merika Coleman,Democratic,39018,98.77,True,True
+2026,Alabama,AL,State Senate,20,general,Linda Coleman-Madison,Democratic,41443,99.34,True,True
+2026,Alabama,AL,State Senate,21,general,Gerald Allen,Republican,19201,59.16,True,True
+2026,Alabama,AL,State Senate,21,general,Jolie Woodrow Minor Jr.,Independent,13060,40.24,False,False
+2026,Alabama,AL,State Senate,22,general,Terry Waters,Republican,30344,72.57,True,False
+2026,Alabama,AL,State Senate,22,general,Ashley Sharpe,Democratic,11438,27.36,False,False
+2026,Alabama,AL,State Senate,23,general,Robert Stewart,Democratic,34706,62.31,True,True
+2026,Alabama,AL,State Senate,23,general,Thayer Spencer,Republican,20920,37.56,False,False
+2026,Alabama,AL,State Senate,24,general,Bobby Singleton,Democratic,36401,98.24,True,True
+2026,Alabama,AL,State Senate,25,general,Will Barfoot,Republican,32457,56.25,True,True
+2026,Alabama,AL,State Senate,25,general,Phadra Carson Foster,Democratic,25195,43.67,False,False
+2026,Alabama,AL,State Senate,26,general,Kirk Hatcher,Democratic,40641,99.12,True,True
+2026,Alabama,AL,State Senate,27,general,Jay Hovey,Republican,30375,96.09,True,True
+2026,Alabama,AL,State Senate,28,general,Billy Beasley,Democratic,26678,62.91,True,True
+2026,Alabama,AL,State Senate,28,general,Brent Comer,Republican,15703,37.03,False,False
+2026,Alabama,AL,State Senate,29,general,Donnie Chesteen,Republican,34629,97.57,True,True
+2026,Alabama,AL,State Senate,30,general,Clyde Chambliss,Republican,29510,97.23,True,True
+2026,Alabama,AL,State Senate,31,general,Josh Carnley,Republican,30854,98.2,True,True
+2026,Alabama,AL,State Senate,32,general,Chris Elliott,Republican,42908,71.31,True,True
+2026,Alabama,AL,State Senate,32,general,Janet Appleby,Democratic,17209,28.6,False,False
+2026,Alabama,AL,State Senate,33,general,Vivian Davis Figures,Democratic,33635,97.92,True,True
+2026,Alabama,AL,State Senate,34,general,Rusty Glover,Republican,26969,95.88,True,False
+2026,Alabama,AL,State Senate,35,general,David Sessions,Republican,28065,96.13,True,True
 2026,Alaska,AK,State Senate,DISTRICT A,general,"Stedman, Bert K.",Republican,11422,96.5,True,False
 2026,Alaska,AK,State Senate,DISTRICT C,general,Louise Stutes,Republican,7426,50.0,True,False
 2026,Alaska,AK,State Senate,DISTRICT C,general,Heath Smith,Republican,5505,37.1,False,False
@@ -1513,8 +1512,8 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Texas,TX,State Senate,19,general,Marcus Cardenas,Republican,100630.0,,False,False
 2026,Texas,TX,State Senate,21,general,Judith Zaffirini,Democratic,188053.0,,True,True
 2026,Texas,TX,State Senate,21,general,Julie Dahlberg,Republican,84190.0,,False,False
-2026,Texas,TX,State Senate,22,special general,David Cook,Republican,,,False,False
-2026,Texas,TX,State Senate,22,special general,Amy Martinez-Salas,Democratic,,,False,False
+2026,Texas,TX,State Senate,22,special general,David Cook,Republican,171062.0,,True,False
+2026,Texas,TX,State Senate,22,special general,Amy Martinez-Salas,Democratic,137395.0,,False,False
 2026,Texas,TX,State Senate,22,general,David Cook,Republican,186433.0,,True,False
 2026,Texas,TX,State Senate,22,general,Amy Martinez-Salas,Democratic,146611.0,,False,False
 2026,Texas,TX,State Senate,24,general,Pete Flores,Republican,192054.0,,True,True

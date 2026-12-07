@@ -133,13 +133,13 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Arizona,AZ,governor,Republican primary results,Candidate,Scott Neely,Republican,42871.0,6.99,False,False,2026 Arizona gubernatorial election
 2026,Arizona,AZ,governor,Republican primary results,Candidate,Ken Miceli,Republican,28026.0,4.57,False,False,2026 Arizona gubernatorial election
 2026,Arizona,AZ,governor,Republican primary results,Total,,,613000.0,100.0,False,False,2026 Arizona gubernatorial election
-2026,Arizona,AZ,governor,No Labels primary results,Winning,Teri Hourihan,Labels,5596.0,56.1,True,False,2026 Arizona gubernatorial election
-2026,Arizona,AZ,governor,No Labels primary results,Candidate,Hugh Lytle,Labels,4384.0,43.9,False,False,2026 Arizona gubernatorial election
+2026,Arizona,AZ,governor,No Labels primary results,Winning,Teri Hourihan,Labels,5596.0,56.07,True,False,2026 Arizona gubernatorial election
+2026,Arizona,AZ,governor,No Labels primary results,Candidate,Hugh Lytle,Labels,4384.0,43.93,False,False,2026 Arizona gubernatorial election
 2026,Arizona,AZ,governor,No Labels primary results,Total,,,9980.0,100.0,False,False,2026 Arizona gubernatorial election
-2026,Arizona,AZ,governor,Green primary results,Winning,Risa Lombardo,Green,430.0,67.2,True,False,2026 Arizona gubernatorial election
-2026,Arizona,AZ,governor,Green primary results,Candidate,Carlos Melendez (write-in),Green,202.0,31.6,False,False,2026 Arizona gubernatorial election
-2026,Arizona,AZ,governor,Green primary results,Candidate,Athena Eastwood (write-in),Green,4.0,0.6,False,False,2026 Arizona gubernatorial election
-2026,Arizona,AZ,governor,Green primary results,Candidate,William Pounds (write-in),Green,4.0,0.6,False,False,2026 Arizona gubernatorial election
+2026,Arizona,AZ,governor,Green primary results,Winning,Risa Lombardo,Green,430.0,67.19,True,False,2026 Arizona gubernatorial election
+2026,Arizona,AZ,governor,Green primary results,Candidate,Carlos Melendez (write-in),Green,202.0,31.56,False,False,2026 Arizona gubernatorial election
+2026,Arizona,AZ,governor,Green primary results,Candidate,Athena Eastwood (write-in),Green,4.0,0.62,False,False,2026 Arizona gubernatorial election
+2026,Arizona,AZ,governor,Green primary results,Candidate,William Pounds (write-in),Green,4.0,0.62,False,False,2026 Arizona gubernatorial election
 2026,Arizona,AZ,governor,Green primary results,Total,,,640.0,100.0,False,False,2026 Arizona gubernatorial election
 2026,Arkansas,AR,land commissioner,Republican primary,Winning,Cole Jester,Republican,193683.0,72.2,True,False,2026 Arkansas Commissioner of State Lands election
 2026,Arkansas,AR,land commissioner,Republican primary,Total,,,268134.0,100.0,False,False,2026 Arkansas Commissioner of State Lands election
@@ -859,7 +859,7 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Nevada,NV,board of regents,District 5 – Nonpartisan primary,Winning,Mo Denis,,3419.0,29.7,True,False,2026 Nevada State Board of Regents election
 2026,Nevada,NV,board of regents,District 5 – Nonpartisan primary,Winning,Stephanie Molina,,2257.0,19.6,True,False,2026 Nevada State Board of Regents election
 2026,Nevada,NV,board of regents,District 5 – Nonpartisan primary,Candidate,Ashley Garcia,,1864.0,16.2,False,False,2026 Nevada State Board of Regents election
-2026,Nevada,NV,board of regents,District 5 – Nonpartisan primary,Candidate,Patrick Boyland,,1750.0,15.2,False,True,2026 Nevada State Board of Regents election
+2026,Nevada,NV,board of regents,District 5 – Nonpartisan primary,Candidate,Patrick Boylan,,1750.0,15.2,False,True,2026 Nevada State Board of Regents election
 2026,Nevada,NV,board of regents,District 5 – Nonpartisan primary,Candidate,Kathleen Cavalaro,,1576.0,13.7,False,False,2026 Nevada State Board of Regents election
 2026,Nevada,NV,board of regents,District 5 – Nonpartisan primary,Candidate,Tyler DeLorenzo,,660.0,5.7,False,False,2026 Nevada State Board of Regents election
 2026,Nevada,NV,board of regents,District 5 – Nonpartisan primary,Total,,,11526.0,100.0,False,False,2026 Nevada State Board of Regents election
@@ -1495,27 +1495,27 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Washington,WA,judicial,Position 7 – Blanket primary results,Candidate,David Shelvey,Nonpartisan,107635.0,6.24,False,False,2026 Washington Supreme Court election
 2026,Washington,WA,judicial,Position 7 – Blanket primary results,Write-in,,,3998.0,0.23,False,False,2026 Washington Supreme Court election
 2026,Washington,WA,judicial,Position 7 – Blanket primary results,Total,,,1726167.0,100.0,False,False,2026 Washington Supreme Court election
-2026,Wisconsin,WI,attorney general,Democratic primary results,Winning,Josh Kaul,Democratic,673582.0,99.7,True,True,2026 Wisconsin Attorney General election
-2026,Wisconsin,WI,attorney general,Democratic primary results,Write-in,,,2280.0,0.3,False,False,2026 Wisconsin Attorney General election
+2026,Wisconsin,WI,attorney general,Democratic primary results,Winning,Josh Kaul,Democratic,673582.0,99.66,True,True,2026 Wisconsin Attorney General election
+2026,Wisconsin,WI,attorney general,Democratic primary results,Write-in,,,2280.0,0.34,False,False,2026 Wisconsin Attorney General election
 2026,Wisconsin,WI,attorney general,Democratic primary results,Total,,,675862.0,100.0,False,False,2026 Wisconsin Attorney General election
-2026,Wisconsin,WI,attorney general,Republican primary results,Winning,Eric Toney,Republican,423342.0,99.7,True,False,2026 Wisconsin Attorney General election
-2026,Wisconsin,WI,attorney general,Republican primary results,Write-in,,,1164.0,0.3,False,False,2026 Wisconsin Attorney General election
+2026,Wisconsin,WI,attorney general,Republican primary results,Winning,Eric Toney,Republican,423342.0,99.73,True,False,2026 Wisconsin Attorney General election
+2026,Wisconsin,WI,attorney general,Republican primary results,Write-in,,,1164.0,0.27,False,False,2026 Wisconsin Attorney General election
 2026,Wisconsin,WI,attorney general,Republican primary results,Total,,,424506.0,100.0,False,False,2026 Wisconsin Attorney General election
-2026,Wisconsin,WI,secretary of state,Democratic primary results,Winning,JoCasta Zamarripa,Democratic,641609.0,99.6,True,False,2026 Wisconsin Secretary of State election
-2026,Wisconsin,WI,secretary of state,Democratic primary results,Write-in,,,2344.0,0.4,False,False,2026 Wisconsin Secretary of State election
-2026,Wisconsin,WI,secretary of state,Democratic primary results,Total,,,643753.0,100.0,False,False,2026 Wisconsin Secretary of State election
+2026,Wisconsin,WI,secretary of state,Democratic primary results,Winning,JoCasta Zamarripa,Democratic,641609.0,99.64,True,False,2026 Wisconsin Secretary of State election
+2026,Wisconsin,WI,secretary of state,Democratic primary results,Write-in,,,2344.0,0.36,False,False,2026 Wisconsin Secretary of State election
+2026,Wisconsin,WI,secretary of state,Democratic primary results,Total,,,643953.0,100.0,False,False,2026 Wisconsin Secretary of State election
 2026,Wisconsin,WI,secretary of state,Republican primary results,Winning,Jay Schroeder,Republican,201187.0,47.2,True,False,2026 Wisconsin Secretary of State election
 2026,Wisconsin,WI,secretary of state,Republican primary results,Candidate,Nate Pollnow,Republican,108792.0,25.5,False,False,2026 Wisconsin Secretary of State election
 2026,Wisconsin,WI,secretary of state,Republican primary results,Candidate,Cindy Werner,Republican,61619.0,14.4,False,False,2026 Wisconsin Secretary of State election
 2026,Wisconsin,WI,secretary of state,Republican primary results,Candidate,Brayden Myer,Republican,54112.0,12.7,False,False,2026 Wisconsin Secretary of State election
 2026,Wisconsin,WI,secretary of state,Republican primary results,Write-in,,,1002.0,0.2,False,False,2026 Wisconsin Secretary of State election
 2026,Wisconsin,WI,secretary of state,Republican primary results,Total,,,426712.0,100.0,False,False,2026 Wisconsin Secretary of State election
-2026,Wisconsin,WI,state treasurer,Republican primary results,Winning,John Leiber,Republican,414940.0,99.8,True,True,2026 Wisconsin State Treasurer election
-2026,Wisconsin,WI,state treasurer,Republican primary results,Write-in,,,1055.0,0.2,False,False,2026 Wisconsin State Treasurer election
+2026,Wisconsin,WI,state treasurer,Republican primary results,Winning,John Leiber,Republican,414940.0,99.75,True,True,2026 Wisconsin State Treasurer election
+2026,Wisconsin,WI,state treasurer,Republican primary results,Write-in,,,1055.0,0.25,False,False,2026 Wisconsin State Treasurer election
 2026,Wisconsin,WI,state treasurer,Republican primary results,Total,,,415995.0,100.0,False,False,2026 Wisconsin State Treasurer election
-2026,Wisconsin,WI,state treasurer,Democratic primary results,Winning,Yee Leng Xiong,Democratic,381375.0,57.1,True,False,2026 Wisconsin State Treasurer election
-2026,Wisconsin,WI,state treasurer,Democratic primary results,Candidate,Dylan Helmenstine,Democratic,284960.0,42.7,False,False,2026 Wisconsin State Treasurer election
-2026,Wisconsin,WI,state treasurer,Democratic primary results,Write-in,,,1638.0,0.2,False,False,2026 Wisconsin State Treasurer election
+2026,Wisconsin,WI,state treasurer,Democratic primary results,Winning,Yee Leng Xiong,Democratic,381375.0,57.09,True,False,2026 Wisconsin State Treasurer election
+2026,Wisconsin,WI,state treasurer,Democratic primary results,Candidate,Dylan Helmenstine,Democratic,284960.0,42.66,False,False,2026 Wisconsin State Treasurer election
+2026,Wisconsin,WI,state treasurer,Democratic primary results,Write-in,,,1638.0,0.25,False,False,2026 Wisconsin State Treasurer election
 2026,Wisconsin,WI,state treasurer,Democratic primary results,Total,,,667973.0,100.0,False,False,2026 Wisconsin State Treasurer election
 2026,Wisconsin,WI,governor,Democratic primary results,Winning,David Crowley,Democratic,315413.0,39.81,True,False,2026 Wisconsin gubernatorial election
 2026,Wisconsin,WI,governor,Democratic primary results,Candidate,Francesca Hong,Democratic,311740.0,39.35,False,False,2026 Wisconsin gubernatorial election
