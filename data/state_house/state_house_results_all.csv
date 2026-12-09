@@ -46458,10 +46458,10 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Missouri,MO,State House,161,general,Louise Secker,Republican,,,True,False
 2026,Missouri,MO,State House,162,general,Roger Koch,Republican,,,True,False
 2026,Missouri,MO,State House,163,general,},Republican,,,True,False
-2026,Montana,MT,State House,1,general,Michelle Bianco,Republican,4476.0,76.12,True,False
-2026,Montana,MT,State House,1,general,Dakota Adams,Democratic,1404.0,23.88,False,False
-2026,Montana,MT,State House,2,general,Tom Millett,Republican,3763.0,75.32,True,True
-2026,Montana,MT,State House,2,general,Jane Maahs,Democratic,1233.0,24.68,False,False
+2026,Montana,MT,State House,1,general,Michelle Bianco,Republican,4546.0,76.13,True,False
+2026,Montana,MT,State House,1,general,Dakota Adams,Democratic,1425.0,23.87,False,False
+2026,Montana,MT,State House,2,general,Tom Millett,Republican,3789.0,75.36,True,True
+2026,Montana,MT,State House,2,general,Jane Maahs,Democratic,1239.0,24.64,False,False
 2026,Montana,MT,State House,3,general,Debo Powers,Democratic,3431.0,54.63,True,True
 2026,Montana,MT,State House,3,general,Derek Peachey,Republican,2849.0,45.37,False,False
 2026,Montana,MT,State House,4,general,Paula Koch,Democratic,2797.0,54.5,True,False
@@ -46484,8 +46484,8 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Montana,MT,State House,12,general,Cindy Bruckner,Democratic,2164.0,34.0,False,False
 2026,Montana,MT,State House,13,general,Finley Warden,Republican,2780.0,54.64,True,False
 2026,Montana,MT,State House,13,general,Dalton Bradford,Democratic,2308.0,45.36,False,False
-2026,Montana,MT,State House,14,general,Paul Fielder,Republican,4225.0,73.61,True,True
-2026,Montana,MT,State House,14,general,Colleen Hinds,Democratic,1515.0,26.39,False,False
+2026,Montana,MT,State House,14,general,Paul Fielder,Republican,4245.0,73.62,True,True
+2026,Montana,MT,State House,14,general,Colleen Hinds,Democratic,1521.0,26.38,False,False
 2026,Montana,MT,State House,15,general,Thedis Crowe,Democratic,1910.0,59.32,True,True
 2026,Montana,MT,State House,15,general,Ralph Foster,Republican,1310.0,40.68,False,False
 2026,Montana,MT,State House,16,general,Lona Running Wolf,Democratic,2546.0,100.0,True,False
@@ -46521,7 +46521,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Montana,MT,State House,33,general,Tristan Veverka,Democratic,922.0,22.87,False,False
 2026,Montana,MT,State House,34,general,Jerry Schillinger,Republican,4391.0,86.88,True,True
 2026,Montana,MT,State House,34,general,Jasmine Erickson,Democratic,663.0,13.12,False,False
-2026,Montana,MT,State House,35,general,Gary Parry,Republican,3823.0,80.6,True,True
+2026,Montana,MT,State House,35,general,Gary Parry,Republican,3822.0,80.6,True,True
 2026,Montana,MT,State House,35,general,Natalie Parker,Democratic,920.0,19.4,False,False
 2026,Montana,MT,State House,36,general,Ty Linger,Republican,2766.0,73.06,True,False
 2026,Montana,MT,State House,36,general,Benjamin Keyes,Democratic,1020.0,26.94,False,False
@@ -46559,8 +46559,8 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Montana,MT,State House,53,general,Matthew Hankins,Democratic,1418.0,27.9,False,False
 2026,Montana,MT,State House,54,general,Lee Deming,Republican,2610.0,68.43,True,True
 2026,Montana,MT,State House,54,general,Janine Coole,Democratic,1204.0,31.57,False,False
-2026,Montana,MT,State House,55,general,Brad Barker,Republican,4169.0,69.09,True,True
-2026,Montana,MT,State House,55,general,Richard Gessling,Democratic,1865.0,30.91,False,False
+2026,Montana,MT,State House,55,general,Brad Barker,Republican,4169.0,69.1,True,True
+2026,Montana,MT,State House,55,general,Richard Gessling,Democratic,1864.0,30.9,False,False
 2026,Montana,MT,State House,56,general,Fiona Nave,Republican,4576.0,100.0,True,True
 2026,Montana,MT,State House,57,general,Becky Edwards,Democratic,3654.0,55.41,True,False
 2026,Montana,MT,State House,57,general,Bob Crank,Republican,2941.0,44.59,False,False
@@ -46603,8 +46603,8 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Montana,MT,State House,76,general,Trish Schreiber,Republican,3632.0,66.67,True,False
 2026,Montana,MT,State House,76,general,Shayne Morgan,Nonpartisan,1816.0,33.33,False,False
 2026,Montana,MT,State House,77,general,Jane Gillette,Republican,4582.0,100.0,True,True
-2026,Montana,MT,State House,78,general,Randyn Gregg,Republican,3957.0,77.42,True,True
-2026,Montana,MT,State House,78,general,Mark White,Democratic,1154.0,22.58,False,False
+2026,Montana,MT,State House,78,general,Randyn Gregg,Republican,3956.0,77.37,True,True
+2026,Montana,MT,State House,78,general,Mark White,Democratic,1157.0,22.63,False,False
 2026,Montana,MT,State House,79,general,Luke Muszkiewicz,Democratic,3593.0,60.19,True,True
 2026,Montana,MT,State House,79,general,Chiko Olson,Republican,2376.0,39.81,False,False
 2026,Montana,MT,State House,80,general,Megan Lane,Democratic,2603.0,57.82,True,False
@@ -48140,6 +48140,37 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,North Dakota,ND,State House,41,general,Dem–NPL,Republican,,,True,False
 2026,North Dakota,ND,State House,43,general,Dem–NPL,,,,True,False
 2026,North Dakota,ND,State House,47,general,Jon Lee,Republican,,,True,False
+2026,Ohio,OH,State House,1,general,Dontavius Jarrells,Democratic,34676.0,84.98,True,True
+2026,Ohio,OH,State House,1,general,Joel Greff,Republican,6130.0,15.02,False,False
+2026,Ohio,OH,State House,2,general,Charity Martin King,Democratic,32015.0,100.0,True,False
+2026,Ohio,OH,State House,3,general,Ismail Mohamed,Democratic,29582.0,84.06,True,True
+2026,Ohio,OH,State House,3,general,Bernadine Kent,Republican,5574.0,15.84,False,False
+2026,Ohio,OH,State House,3,general,Elegant Afriyie,Write-in,35.0,0.1,False,False
+2026,Ohio,OH,State House,4,general,Beryl Piccolantonio,Democratic,43696.0,100.0,True,True
+2026,Ohio,OH,State House,5,general,Meredith Lawson-Rowe,Democratic,29226.0,68.42,True,True
+2026,Ohio,OH,State House,5,general,Richard Cole,Republican,13467.0,31.53,False,False
+2026,Ohio,OH,State House,5,general,Eboney C. Eldridge,Write-in,20.0,0.05,False,False
+2026,Ohio,OH,State House,6,general,Christine Cockley,Democratic,23255.0,67.03,True,True
+2026,Ohio,OH,State House,6,general,Matthew Jackson,Republican,11437.0,32.97,False,False
+2026,Ohio,OH,State House,7,general,Ukeme Awakessian Jetter,Democratic,37155.0,70.13,True,False
+2026,Ohio,OH,State House,7,general,William Mercier,Republican,12779.0,24.12,False,False
+2026,Ohio,OH,State House,7,general,Cameron Koffel,,3043.0,5.74,False,False
+2026,Ohio,OH,State House,8,general,Anita Somani,Democratic,36279.0,71.0,True,True
+2026,Ohio,OH,State House,8,general,Kelly Hunter-Kalagidis,Republican,14818.0,29.0,False,False
+2026,Ohio,OH,State House,9,general,Munira Abdullahi,Democratic,29566.0,73.11,True,True
+2026,Ohio,OH,State House,9,general,Bruce Euans,Republican,10876.0,26.89,False,False
+2026,Ohio,OH,State House,10,general,Mark Sigrist,Democratic,26863.0,59.59,True,True
+2026,Ohio,OH,State House,10,general,Denise D'Angelo,Republican,18220.0,40.41,False,False
+2026,Ohio,OH,State House,11,general,Crystal Lett,Democratic,36221.0,62.41,True,True
+2026,Ohio,OH,State House,11,general,Shawn Kaeser,Republican,21812.0,37.59,False,False
+2026,Ohio,OH,State House,12,general,Brian Stewart,Republican,29429.0,66.48,True,True
+2026,Ohio,OH,State House,12,general,Lee Yarsky,Democratic,14836.0,33.52,False,False
+2026,Ohio,OH,State House,13,general,Tristan Rader,Democratic,33910.0,83.79,True,True
+2026,Ohio,OH,State House,13,general,Billy Fronimo,Republican,6560.0,16.21,False,False
+2026,Ohio,OH,State House,14,general,Sean Brennan,Democratic,25883.0,65.88,True,True
+2026,Ohio,OH,State House,14,general,David J. Morgan,Republican,13404.0,34.12,False,False
+2026,Ohio,OH,State House,15,general,Chris Glassburn,Democratic,26637.0,61.23,True,True
+2026,Ohio,OH,State House,15,general,Daniel Conway,Republican,16866.0,38.77,False,False
 2026,Ohio,OH,State House,23,general,Julie Belich,Republican,,,True,False
 2026,Ohio,OH,State House,23,general,Dan Troy,Democratic,,,False,True
 2026,Ohio,OH,State House,43,general,David Karmol,Republican,,,True,False
@@ -49543,7 +49574,8 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Texas,TX,State House,150,general,Valoree Swanson,Republican,,,True,True
 2026,Texas,TX,State House,150,general,A'Yonna Kellum,Democratic,,,False,False
 2026,Texas,TX,State House,76,general,Suleman Lalani,Democratic,,,True,False
-2026,Utah,UT,State House,,general,Source: State of Utah,,,,True,False
+2026,Utah,UT,State House,,general,File:Utah House of Reps 2026.svg,,,,True,False
+2026,Utah,UT,State House,,general,Source: State of Utah,,,,False,False
 2026,Utah,UT,State House,1,general,Thomas Peterson,Republican,,,True,False
 2026,Utah,UT,State House,1,general,Chris Reid,Democratic,,,False,False
 2026,Utah,UT,State House,1,general,Jason O'Dell,Constitution,,,False,False

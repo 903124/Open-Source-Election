@@ -16718,6 +16718,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Minnesota,MN,State Senate,2,general,Calvin Larson Jr,,649.0,1.72,False,False
 2026,Minnesota,MN,State Senate,3,general,Grant Hauschild,Democratic-Farmer-Labor,,,True,False
 2026,Minnesota,MN,State Senate,3,general,Andrea Zupancich,Republican,20866.0,45.54,False,False
+2026,Minnesota,MN,State Senate,4,general,Austin Peterson*,Democratic-Farmer-Labor,,,True,False
 2026,Minnesota,MN,State Senate,5,general,Mike Wiener,Republican,,,True,False
 2026,Minnesota,MN,State Senate,5,general,Skylar Fynboh,Democratic-Farmer-Labor,12197.0,28.58,False,False
 2026,Minnesota,MN,State Senate,6,general,Keri Heintzeman,Republican,,,True,False
@@ -17362,52 +17363,54 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Pennsylvania,PA,State Senate,36,special general,James Andrew Malone,Democratic,27034.0,49.99,False,False
 2026,Pennsylvania,PA,State Senate,36,special general,Josh Parsons,Republican,26508.0,49.02,False,False
 2026,Pennsylvania,PA,State Senate,36,special general,Zachary Moore,Libertarian,483.0,0.89,False,False
-2026,Pennsylvania,PA,State Senate,2,general,Christine Tartaglione,Democratic,38998.0,100.0,True,False
-2026,Pennsylvania,PA,State Senate,4,general,Art Haywood,Democratic,103620.0,88.2,True,False
-2026,Pennsylvania,PA,State Senate,4,general,Todd Johnson,Republican,13827.0,11.8,False,False
-2026,Pennsylvania,PA,State Senate,6,general,Eileen Albillar,Democratic,61771.0,51.1,True,False
-2026,Pennsylvania,PA,State Senate,6,general,Frank Farry,Republican,59146.0,48.9,False,False
-2026,Pennsylvania,PA,State Senate,8,general,Anthony H. Williams,Democratic,74460.0,100.0,True,False
-2026,Pennsylvania,PA,State Senate,10,general,Steve Santarsiero,Democratic,82221.0,64.2,True,False
-2026,Pennsylvania,PA,State Senate,10,general,Gregory J. Bankos Jr.,Republican,45832.0,35.8,False,False
-2026,Pennsylvania,PA,State Senate,12,general,Maria Collett,Democratic,81902.0,66.2,True,False
-2026,Pennsylvania,PA,State Senate,12,general,Robert F. Costello III,Republican,41721.0,33.8,False,False
-2026,Pennsylvania,PA,State Senate,14,general,Nick Miller,Democratic,54741.0,62.5,True,False
-2026,Pennsylvania,PA,State Senate,14,general,Omy Juriel Maldonado,Republican,32833.0,37.5,False,False
-2026,Pennsylvania,PA,State Senate,16,general,Mark Pinsley,Democratic,63536.0,51.3,True,False
-2026,Pennsylvania,PA,State Senate,16,general,Jarrett Coleman,Republican,60315.0,48.7,False,False
-2026,Pennsylvania,PA,State Senate,18,general,Lisa Boscola,Democratic,67988.0,65.0,True,False
-2026,Pennsylvania,PA,State Senate,18,general,Scott Janney,Republican,36607.0,35.0,False,False
+2026,Pennsylvania,PA,State Senate,2,general,Christine Tartaglione,Democratic,39355.0,100.0,True,False
+2026,Pennsylvania,PA,State Senate,4,general,Art Haywood,Democratic,104695.0,88.3,True,False
+2026,Pennsylvania,PA,State Senate,4,general,Todd Johnson,Republican,13921.0,11.7,False,False
+2026,Pennsylvania,PA,State Senate,6,general,Eileen Albillar,Democratic,62183.0,51.2,True,False
+2026,Pennsylvania,PA,State Senate,6,general,Frank Farry,Republican,59333.0,48.8,False,False
+2026,Pennsylvania,PA,State Senate,8,general,Anthony H. Williams,Democratic,75064.0,100.0,True,False
+2026,Pennsylvania,PA,State Senate,10,general,Steve Santarsiero,Democratic,82809.0,64.3,True,False
+2026,Pennsylvania,PA,State Senate,10,general,Gregory J. Bankos Jr.,Republican,46014.0,35.7,False,False
+2026,Pennsylvania,PA,State Senate,12,general,Maria Collett,Democratic,82680.0,66.3,True,False
+2026,Pennsylvania,PA,State Senate,12,general,Robert F. Costello III,Republican,41942.0,33.7,False,False
+2026,Pennsylvania,PA,State Senate,14,general,Nick Miller,Democratic,55232.0,62.6,True,False
+2026,Pennsylvania,PA,State Senate,14,general,Omy Juriel Maldonado,Republican,32939.0,37.4,False,False
+2026,Pennsylvania,PA,State Senate,16,general,Mark Pinsley,Democratic,64158.0,51.4,True,False
+2026,Pennsylvania,PA,State Senate,16,general,Jarrett Coleman,Republican,60571.0,48.6,False,False
+2026,Pennsylvania,PA,State Senate,18,general,Lisa Boscola,Democratic,68034.0,65.0,True,False
+2026,Pennsylvania,PA,State Senate,18,general,Scott Janney,Republican,36615.0,35.0,False,False
 2026,Pennsylvania,PA,State Senate,20,general,Lisa Baker,Republican,65910.0,61.4,True,False
 2026,Pennsylvania,PA,State Senate,20,general,Jackie Baker,Democratic,41518.0,38.6,False,False
 2026,Pennsylvania,PA,State Senate,22,general,Marty Flynn,Democratic,58460.0,65.6,True,False
 2026,Pennsylvania,PA,State Senate,22,general,Sharon Soltis,Republican,30610.0,34.4,False,False
-2026,Pennsylvania,PA,State Senate,24,general,Christopher Thomas,Democratic,63073.0,54.3,True,False
-2026,Pennsylvania,PA,State Senate,24,general,Tracy Pennycuick,Republican,50875.0,43.8,False,False
-2026,Pennsylvania,PA,State Senate,24,general,Michael Schonewolf Jr,Green,2134.0,1.8,False,False
+2026,Pennsylvania,PA,State Senate,24,general,Christopher Thomas,Democratic,63518.0,54.4,True,False
+2026,Pennsylvania,PA,State Senate,24,general,Tracy Pennycuick,Republican,51031.0,43.7,False,False
+2026,Pennsylvania,PA,State Senate,24,general,Michael Schonewolf Jr,Green,2157.0,1.9,False,False
 2026,Pennsylvania,PA,State Senate,26,general,Tim Kearney,Democratic,70646.0,68.5,True,False
 2026,Pennsylvania,PA,State Senate,26,general,Gail Scott,Republican,32424.0,31.5,False,False
 2026,Pennsylvania,PA,State Senate,28,general,Kristin Phillips-Hill,Republican,65546.0,61.4,True,False
 2026,Pennsylvania,PA,State Senate,28,general,Thomas Johnson,Democratic,41136.0,38.6,False,False
 2026,Pennsylvania,PA,State Senate,30,general,Judy Ward,Republican,63357.0,72.3,True,False
 2026,Pennsylvania,PA,State Senate,30,general,Sean Steeg,Democratic,24263.0,27.7,False,False
-2026,Pennsylvania,PA,State Senate,32,general,Patrick J. Stefano,Republican,60512.0,70.8,True,False
-2026,Pennsylvania,PA,State Senate,34,general,Greg Rothman,Republican,65030.0,56.9,True,False
+2026,Pennsylvania,PA,State Senate,32,general,Patrick J. Stefano,Republican,60822.0,70.4,True,False
+2026,Pennsylvania,PA,State Senate,32,general,Jacob Cecil,Democratic,25449.0,29.5,False,False
+2026,Pennsylvania,PA,State Senate,34,general,Greg Rothman,Republican,65031.0,56.9,True,False
 2026,Pennsylvania,PA,State Senate,34,general,Nathan Wood,Democratic,49351.0,43.1,False,False
-2026,Pennsylvania,PA,State Senate,36,general,Tom Jones,Republican,65325.0,54.5,True,False
+2026,Pennsylvania,PA,State Senate,36,general,Tom Jones,Republican,65326.0,54.5,True,False
 2026,Pennsylvania,PA,State Senate,36,general,James Malone,Democratic,54579.0,45.5,False,False
-2026,Pennsylvania,PA,State Senate,38,general,Lindsey Williams,Democratic,73941.0,63.7,True,False
-2026,Pennsylvania,PA,State Senate,38,general,Thomas West,Republican,42100.0,36.3,False,False
+2026,Pennsylvania,PA,State Senate,38,general,Lindsey Williams,Democratic,74356.0,63.8,True,False
+2026,Pennsylvania,PA,State Senate,38,general,Thomas West,Republican,42251.0,36.2,False,False
 2026,Pennsylvania,PA,State Senate,40,general,Brian Wrightson,Democratic,50549.0,51.5,True,False
 2026,Pennsylvania,PA,State Senate,40,general,Rosemary Brown,Republican,47540.0,48.5,False,False
-2026,Pennsylvania,PA,State Senate,42,general,Wayne D. Fontana,Democratic,83109.0,100.0,True,False
-2026,Pennsylvania,PA,State Senate,44,general,Katie Muth,Democratic,77790.0,64.3,True,False
-2026,Pennsylvania,PA,State Senate,44,general,Melissa C. Dicranian,Republican,43141.0,35.7,False,False
+2026,Pennsylvania,PA,State Senate,42,general,Wayne D. Fontana,Democratic,83669.0,100.0,True,False
+2026,Pennsylvania,PA,State Senate,44,general,Katie Muth,Democratic,77969.0,64.4,True,False
+2026,Pennsylvania,PA,State Senate,44,general,Melissa C. Dicranian,Republican,43196.0,35.6,False,False
 2026,Pennsylvania,PA,State Senate,46,general,Camera C. Bartolotta,Republican,50400.0,56.0,True,False
 2026,Pennsylvania,PA,State Senate,46,general,Jodie Borello,Independent,39621.0,44.0,False,False
-2026,Pennsylvania,PA,State Senate,48,general,Chris Gebhard,Republican,61192.0,62.0,True,False
+2026,Pennsylvania,PA,State Senate,48,general,Chris Gebhard,Republican,61276.0,62.0,True,False
 2026,Pennsylvania,PA,State Senate,48,general,Wayne Moyer,Democratic,37583.0,38.0,False,False
 2026,Pennsylvania,PA,State Senate,50,general,Michele Brooks,Republican,59708.0,64.2,True,False
+2026,Pennsylvania,PA,State Senate,50,general,Sue Mulvey,Democratic,33244.0,35.8,False,False
 2026,Rhode Island,RI,State Senate,4,general,Stefano Famiglietti,Democratic,1706.0,83.02,True,True
 2026,Rhode Island,RI,State Senate,4,general,Alex Asermely,Republican,333.0,16.2,False,False
 2026,Rhode Island,RI,State Senate,1,general,Jake Bissaillon,Democratic,,,True,True
@@ -17482,8 +17485,8 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Texas,TX,State Senate,19,general,Marcus Cardenas,Republican,100630.0,,False,False
 2026,Texas,TX,State Senate,21,general,Judith Zaffirini,Democratic,188053.0,,True,True
 2026,Texas,TX,State Senate,21,general,Julie Dahlberg,Republican,84190.0,,False,False
-2026,Texas,TX,State Senate,22,special general,David Cook,Republican,171062.0,,True,False
-2026,Texas,TX,State Senate,22,special general,Amy Martinez-Salas,Democratic,137395.0,,False,False
+2026,Texas,TX,State Senate,22,special general,David Cook,Republican,186639.0,56.17,True,False
+2026,Texas,TX,State Senate,22,special general,Amy Martinez-Salas,Democratic,145665.0,43.83,False,False
 2026,Texas,TX,State Senate,22,general,David Cook,Republican,186433.0,,True,False
 2026,Texas,TX,State Senate,22,general,Amy Martinez-Salas,Democratic,146611.0,,False,False
 2026,Texas,TX,State Senate,24,general,Pete Flores,Republican,192054.0,,True,True
