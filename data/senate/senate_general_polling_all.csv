@@ -16210,41 +16210,41 @@ Year,State,Primary_Type,Poll_Source,Date,Date_Start,Date_End,Sample,MoE,Candidat
 2018,Washington,General,Public Policy Polling (D),2018-05-22 to 2018-05-23,2018-05-22,2018-05-23,675 (LV),3.8,Susan Hutchison,R,36%,False,"May 22–23, 2018",General,
 2018,Washington,General,Elway,2018-10-04 to 2018-10-09,2018-10-04,2018-10-09,405 (RV),5.0,Maria Cantwell,D,53%,True,"October 4–9, 2018",General,
 2018,Washington,General,Elway,2018-10-04 to 2018-10-09,2018-10-04,2018-10-09,405 (RV),5.0,Susan Hutchison,R,39%,False,"October 4–9, 2018",General,
-2018,West Virginia,General,Public Policy Polling,2016-04-29 to 2016-05-01,2016-04-29,2016-05-01,"1,201",,Generic Republican,Unknown,46%,False,"April 29 – May 1, 2016",Hypothetical,Generic Republican vs. Evan Jenkins
-2018,West Virginia,General,Public Policy Polling,2016-04-29 to 2016-05-01,2016-04-29,2016-05-01,"1,201",,Evan Jenkins,R,18%,False,"April 29 – May 1, 2016",Hypothetical,Generic Republican vs. Evan Jenkins
+2018,West Virginia,General,Public Policy Polling,2016-04-29 to 2016-05-01,2016-04-29,2016-05-01,"1,201",2.8,Joe Manchin,D,46%,True,"April 29 – May 1, 2016",Hypothetical,Joe Manchin vs. David McKinley
+2018,West Virginia,General,Public Policy Polling,2016-04-29 to 2016-05-01,2016-04-29,2016-05-01,"1,201",2.8,David McKinley,R,36%,False,"April 29 – May 1, 2016",Hypothetical,Joe Manchin vs. David McKinley
 2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,4.4,Joe Manchin,D,57%,True,"November 16–17, 2016",General,
 2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,4.4,Patrick Morrisey,R,35%,False,"November 16–17, 2016",General,
-2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,,Generic Republican,Unknown,51%,False,"November 16–17, 2016",Hypothetical,Generic Republican vs. Evan Jenkins vs. Alex Mooney
-2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,,Generic Republican,Unknown,58%,False,"November 16–17, 2016",Hypothetical,Generic Republican vs. Evan Jenkins vs. Alex Mooney
-2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,,Generic Republican,Unknown,54%,False,"November 16–17, 2016",Hypothetical,Generic Republican vs. Evan Jenkins vs. Alex Mooney
-2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,,Evan Jenkins,R,10%,False,"November 16–17, 2016",Hypothetical,Generic Republican vs. Evan Jenkins vs. Alex Mooney
-2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,,Evan Jenkins,R,14%,False,"November 16–17, 2016",Hypothetical,Generic Republican vs. Evan Jenkins vs. Alex Mooney
-2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,,Evan Jenkins,R,12%,False,"November 16–17, 2016",Hypothetical,Generic Republican vs. Evan Jenkins vs. Alex Mooney
-2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,,Evan Jenkins,R,28%,False,"November 16–17, 2016",Hypothetical,Generic Republican vs. Evan Jenkins vs. Alex Mooney
-2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,,Evan Jenkins,R,25%,False,"November 16–17, 2016",Hypothetical,Generic Republican vs. Evan Jenkins vs. Alex Mooney
-2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,,Evan Jenkins,R,18%,False,"November 16–17, 2016",Hypothetical,Generic Republican vs. Evan Jenkins vs. Alex Mooney
-2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,,Alex Mooney,R,41%,False,"November 16–17, 2016",Hypothetical,Generic Republican vs. Evan Jenkins vs. Alex Mooney
-2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,,Alex Mooney,R,31%,False,"November 16–17, 2016",Hypothetical,Generic Republican vs. Evan Jenkins vs. Alex Mooney
-2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,,Alex Mooney,R,39%,False,"November 16–17, 2016",Hypothetical,Generic Republican vs. Evan Jenkins vs. Alex Mooney
-2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,4.4,David McKinley,R,42%,False,"November 16–17, 2016",Hypothetical,David McKinley vs. Carte Goodwin
-2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,4.4,Carte Goodwin,D,36%,False,"November 16–17, 2016",Hypothetical,David McKinley vs. Carte Goodwin
+2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,4.4,Joe Manchin,D,51%,True,"November 16–17, 2016",Hypothetical,Joe Manchin vs. Patrick Morrisey vs. Evan Jenkins vs. Alex Mooney vs. David McKinley vs. Carte Goodwin
+2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,4.4,Joe Manchin,D,58%,True,"November 16–17, 2016",Hypothetical,Joe Manchin vs. Patrick Morrisey vs. Evan Jenkins vs. Alex Mooney vs. David McKinley vs. Carte Goodwin
+2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,4.4,Joe Manchin,D,54%,True,"November 16–17, 2016",Hypothetical,Joe Manchin vs. Patrick Morrisey vs. Evan Jenkins vs. Alex Mooney vs. David McKinley vs. Carte Goodwin
+2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,4.4,Patrick Morrisey,R,43%,False,"November 16–17, 2016",Hypothetical,Joe Manchin vs. Patrick Morrisey vs. Evan Jenkins vs. Alex Mooney vs. David McKinley vs. Carte Goodwin
+2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,4.4,Evan Jenkins,R,39%,False,"November 16–17, 2016",Hypothetical,Joe Manchin vs. Patrick Morrisey vs. Evan Jenkins vs. Alex Mooney vs. David McKinley vs. Carte Goodwin
+2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,4.4,Evan Jenkins,R,43%,False,"November 16–17, 2016",Hypothetical,Joe Manchin vs. Patrick Morrisey vs. Evan Jenkins vs. Alex Mooney vs. David McKinley vs. Carte Goodwin
+2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,4.4,Alex Mooney,R,28%,False,"November 16–17, 2016",Hypothetical,Joe Manchin vs. Patrick Morrisey vs. Evan Jenkins vs. Alex Mooney vs. David McKinley vs. Carte Goodwin
+2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,4.4,Alex Mooney,R,31%,False,"November 16–17, 2016",Hypothetical,Joe Manchin vs. Patrick Morrisey vs. Evan Jenkins vs. Alex Mooney vs. David McKinley vs. Carte Goodwin
+2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,4.4,David McKinley,R,34%,False,"November 16–17, 2016",Hypothetical,Joe Manchin vs. Patrick Morrisey vs. Evan Jenkins vs. Alex Mooney vs. David McKinley vs. Carte Goodwin
+2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,4.4,David McKinley,R,42%,False,"November 16–17, 2016",Hypothetical,Joe Manchin vs. Patrick Morrisey vs. Evan Jenkins vs. Alex Mooney vs. David McKinley vs. Carte Goodwin
+2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,4.4,Carte Goodwin,D,36%,False,"November 16–17, 2016",Hypothetical,Joe Manchin vs. Patrick Morrisey vs. Evan Jenkins vs. Alex Mooney vs. David McKinley vs. Carte Goodwin
+2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,4.4,Carte Goodwin,D,41%,False,"November 16–17, 2016",Hypothetical,Joe Manchin vs. Patrick Morrisey vs. Evan Jenkins vs. Alex Mooney vs. David McKinley vs. Carte Goodwin
+2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,4.4,Carte Goodwin,D,31%,False,"November 16–17, 2016",Hypothetical,Joe Manchin vs. Patrick Morrisey vs. Evan Jenkins vs. Alex Mooney vs. David McKinley vs. Carte Goodwin
+2018,West Virginia,General,Harper Polling,2016-11-16 to 2016-11-17,2016-11-16,2016-11-17,500,4.4,Carte Goodwin,D,39%,False,"November 16–17, 2016",Hypothetical,Joe Manchin vs. Patrick Morrisey vs. Evan Jenkins vs. Alex Mooney vs. David McKinley vs. Carte Goodwin
 2018,West Virginia,General,Research America Inc.,2017-08-11 to 2017-08-20,2017-08-11,2017-08-20,400,4.9,Joe Manchin,D,51%,True,"August 11–20, 2017",General,
 2018,West Virginia,General,Research America Inc.,2017-08-11 to 2017-08-20,2017-08-11,2017-08-20,400,4.9,Patrick Morrisey,R,37%,False,"August 11–20, 2017",General,
-2018,West Virginia,General,Research America Inc.,2017-08-11 to 2017-08-20,2017-08-11,2017-08-20,400,,Generic Republican,Unknown,50%,False,"August 11–20, 2017",Hypothetical,Generic Republican vs. Evan Jenkins
-2018,West Virginia,General,Research America Inc.,2017-08-11 to 2017-08-20,2017-08-11,2017-08-20,400,,Evan Jenkins,R,10%,False,"August 11–20, 2017",Hypothetical,Generic Republican vs. Evan Jenkins
+2018,West Virginia,General,Research America Inc.,2017-08-11 to 2017-08-20,2017-08-11,2017-08-20,400,4.9,Joe Manchin,D,50%,True,"August 11–20, 2017",Hypothetical,Joe Manchin vs. Evan Jenkins
+2018,West Virginia,General,Research America Inc.,2017-08-11 to 2017-08-20,2017-08-11,2017-08-20,400,4.9,Evan Jenkins,R,40%,False,"August 11–20, 2017",Hypothetical,Joe Manchin vs. Evan Jenkins
 2018,West Virginia,General,Zogby Analytics,2017-09-27 to 2017-09-30,2017-09-27,2017-09-30,320,5.5,Joe Manchin,D,45%,True,"September 27–30, 2017",General,
 2018,West Virginia,General,Zogby Analytics,2017-09-27 to 2017-09-30,2017-09-27,2017-09-30,320,5.5,Patrick Morrisey,R,38%,False,"September 27–30, 2017",General,
-2018,West Virginia,General,Zogby Analytics,2017-09-27 to 2017-09-30,2017-09-27,2017-09-30,320,,Generic Republican,Unknown,49%,False,"September 27–30, 2017",Hypothetical,Generic Republican vs. Evan Jenkins
-2018,West Virginia,General,Zogby Analytics,2017-09-27 to 2017-09-30,2017-09-27,2017-09-30,320,5.5,Generic Republican,Unknown,40%,False,"September 27–30, 2017",Hypothetical,Generic Republican vs. Generic Democrat
-2018,West Virginia,General,Zogby Analytics,2017-09-27 to 2017-09-30,2017-09-27,2017-09-30,320,,Evan Jenkins,R,15%,False,"September 27–30, 2017",Hypothetical,Generic Republican vs. Evan Jenkins
-2018,West Virginia,General,Zogby Analytics,2017-09-27 to 2017-09-30,2017-09-27,2017-09-30,320,,Evan Jenkins,R,17%,False,"September 27–30, 2017",Hypothetical,Generic Republican vs. Evan Jenkins
-2018,West Virginia,General,Zogby Analytics,2017-09-27 to 2017-09-30,2017-09-27,2017-09-30,320,5.5,Generic Democrat,Unknown,35%,False,"September 27–30, 2017",Hypothetical,Generic Republican vs. Generic Democrat
-2018,West Virginia,General,SurveyMonkey,2018-02-12 to 2018-03-05,2018-02-12,2018-03-05,"1,591",,Generic Republican,Unknown,43%,False,"February 12 – March 5, 2018",Hypothetical,Generic Republican vs. Evan Jenkins
-2018,West Virginia,General,SurveyMonkey,2018-02-12 to 2018-03-05,2018-02-12,2018-03-05,"1,591",,Evan Jenkins,R,5%,False,"February 12 – March 5, 2018",Hypothetical,Generic Republican vs. Evan Jenkins
-2018,West Virginia,General,National Research Inc. (R-GOPAC),2018-04-17 to 2018-04-19,2018-04-17,2018-04-19,,,Generic Republican,Unknown,37%,False,"April 17–19, 2018",Hypothetical,Generic Republican vs. Evan Jenkins vs. Generic Democrat
-2018,West Virginia,General,National Research Inc. (R-GOPAC),2018-04-17 to 2018-04-19,2018-04-17,2018-04-19,,,Generic Republican,Unknown,49%,False,"April 17–19, 2018",Hypothetical,Generic Republican vs. Evan Jenkins vs. Generic Democrat
-2018,West Virginia,General,National Research Inc. (R-GOPAC),2018-04-17 to 2018-04-19,2018-04-17,2018-04-19,,,Evan Jenkins,R,20%,False,"April 17–19, 2018",Hypothetical,Generic Republican vs. Evan Jenkins vs. Generic Democrat
-2018,West Virginia,General,National Research Inc. (R-GOPAC),2018-04-17 to 2018-04-19,2018-04-17,2018-04-19,,,Generic Democrat,Unknown,37%,False,"April 17–19, 2018",Hypothetical,Generic Republican vs. Evan Jenkins vs. Generic Democrat
+2018,West Virginia,General,Zogby Analytics,2017-09-27 to 2017-09-30,2017-09-27,2017-09-30,320,5.5,Joe Manchin,D,49%,True,"September 27–30, 2017",Hypothetical,Joe Manchin vs. Generic Republican vs. Evan Jenkins vs. Alex Mooney vs. Generic Democrat
+2018,West Virginia,General,Zogby Analytics,2017-09-27 to 2017-09-30,2017-09-27,2017-09-30,320,5.5,Generic Republican,Unknown,40%,False,"September 27–30, 2017",Hypothetical,Joe Manchin vs. Generic Republican vs. Evan Jenkins vs. Alex Mooney vs. Generic Democrat
+2018,West Virginia,General,Zogby Analytics,2017-09-27 to 2017-09-30,2017-09-27,2017-09-30,320,5.5,Evan Jenkins,R,36%,False,"September 27–30, 2017",Hypothetical,Joe Manchin vs. Generic Republican vs. Evan Jenkins vs. Alex Mooney vs. Generic Democrat
+2018,West Virginia,General,Zogby Analytics,2017-09-27 to 2017-09-30,2017-09-27,2017-09-30,320,5.5,Alex Mooney,R,35%,False,"September 27–30, 2017",Hypothetical,Joe Manchin vs. Generic Republican vs. Evan Jenkins vs. Alex Mooney vs. Generic Democrat
+2018,West Virginia,General,Zogby Analytics,2017-09-27 to 2017-09-30,2017-09-27,2017-09-30,320,5.5,Generic Democrat,Unknown,35%,False,"September 27–30, 2017",Hypothetical,Joe Manchin vs. Generic Republican vs. Evan Jenkins vs. Alex Mooney vs. Generic Democrat
+2018,West Virginia,General,SurveyMonkey,2018-02-12 to 2018-03-05,2018-02-12,2018-03-05,"1,591",3.5,Joe Manchin,D,43%,True,"February 12 – March 5, 2018",Hypothetical,Joe Manchin vs. Generic Republican
+2018,West Virginia,General,SurveyMonkey,2018-02-12 to 2018-03-05,2018-02-12,2018-03-05,"1,591",3.5,Generic Republican,Unknown,52%,False,"February 12 – March 5, 2018",Hypothetical,Joe Manchin vs. Generic Republican
+2018,West Virginia,General,National Research Inc. (R-GOPAC),2018-04-17 to 2018-04-19,2018-04-17,2018-04-19,,,Joe Manchin,D,37%,True,"April 17–19, 2018",Hypothetical,Joe Manchin vs. Generic Republican vs. Generic Democrat
+2018,West Virginia,General,National Research Inc. (R-GOPAC),2018-04-17 to 2018-04-19,2018-04-17,2018-04-19,,,Generic Republican,Unknown,41%,False,"April 17–19, 2018",Hypothetical,Joe Manchin vs. Generic Republican vs. Generic Democrat
+2018,West Virginia,General,National Research Inc. (R-GOPAC),2018-04-17 to 2018-04-19,2018-04-17,2018-04-19,,,Generic Republican,Unknown,49%,False,"April 17–19, 2018",Hypothetical,Joe Manchin vs. Generic Republican vs. Generic Democrat
+2018,West Virginia,General,National Research Inc. (R-GOPAC),2018-04-17 to 2018-04-19,2018-04-17,2018-04-19,,,Generic Democrat,Unknown,37%,False,"April 17–19, 2018",Hypothetical,Joe Manchin vs. Generic Republican vs. Generic Democrat
 2018,West Virginia,General,WPA Intelligence (R),2018-05-10,2018-05-10,2018-05-10,400,4.9,Joe Manchin,D,44%,True,"May 10, 2018",General,
 2018,West Virginia,General,WPA Intelligence (R),2018-05-10,2018-05-10,2018-05-10,400,4.9,Patrick Morrisey,R,46%,False,"May 10, 2018",General,
 2018,West Virginia,General,Global Strategy Group (D-Manchin),2018-05-13 to 2018-05-16,2018-05-13,2018-05-16,600,4.0,Joe Manchin,D,50%,True,"May 13–16, 2018",General,
@@ -24805,7 +24805,6 @@ Year,State,Primary_Type,Poll_Source,Date,Date_Start,Date_End,Sample,MoE,Candidat
 2026,Texas,General,Emerson College,2026-01-10 to 2026-01-12,2026-01-10,2026-01-12,"1,165 (RV)",2.8,Wesley Hunt,R,47%,False,"January 10–12, 2026",Hypothetical,Wesley Hunt vs. James Talarico
 2026,Texas,General,University of Houston,2026-01-20 to 2026-01-31,2026-01-20,2026-01-31,"1,502 (LV)",2.5,Ken Paxton,R,46%,False,"January 20–31, 2026",General,
 2026,Texas,General,University of Houston,2026-01-20 to 2026-01-31,2026-01-20,2026-01-31,"1,502 (LV)",2.5,James Talarico,D,44%,False,"January 20–31, 2026",General,
-2026,Texas,General,University of Houston,2026-01-20 to 2026-01-31,2026-01-20,2026-01-31,"1,502 (LV)",2.5,Ted Brown,L,3%,False,"January 20–31, 2026",General,
 2026,Texas,General,University of Houston,2026-01-20 to 2026-01-31,2026-01-20,2026-01-31,"1,502 (LV)",2.5,John Cornyn,R,44%,True,"January 20–31, 2026",Hypothetical,John Cornyn vs. James Talarico
 2026,Texas,General,University of Houston,2026-01-20 to 2026-01-31,2026-01-20,2026-01-31,"1,502 (LV)",2.5,John Cornyn,R,45%,True,"January 20–31, 2026",Hypothetical,John Cornyn vs. Jasmine Crockett
 2026,Texas,General,University of Houston,2026-01-20 to 2026-01-31,2026-01-20,2026-01-31,"1,502 (LV)",2.5,James Talarico,D,43%,False,"January 20–31, 2026",Hypothetical,John Cornyn vs. James Talarico
@@ -24824,7 +24823,6 @@ Year,State,Primary_Type,Poll_Source,Date,Date_Start,Date_End,Sample,MoE,Candidat
 2026,Texas,General,Public Policy Polling,2026-03-04 to 2026-03-05,2026-03-04,2026-03-05,576 (V),4.1,James Talarico,D,44%,False,"March 4–5, 2026",Hypothetical,John Cornyn vs. James Talarico
 2026,Texas,General,Impact Research (D),2026-03-12 to 2026-03-17,2026-03-12,2026-03-17,900 (LV),3.3,Ken Paxton,R,43%,False,"March 12–17, 2026",General,
 2026,Texas,General,Impact Research (D),2026-03-12 to 2026-03-17,2026-03-12,2026-03-17,900 (LV),3.3,James Talarico,D,44%,False,"March 12–17, 2026",General,
-2026,Texas,General,Impact Research (D),2026-03-12 to 2026-03-17,2026-03-12,2026-03-17,900 (LV),3.3,Ted Brown,L,5%,False,"March 12–17, 2026",General,
 2026,Texas,General,Politico,2026-03-12 to 2026-03-17,2026-03-12,2026-03-17,900 (LV),3.3,John Cornyn,R,41%,True,"March 12–17, 2026",Hypothetical,John Cornyn vs. James Talarico
 2026,Texas,General,Politico,2026-03-12 to 2026-03-17,2026-03-12,2026-03-17,900 (LV),3.3,James Talarico,D,43%,False,"March 12–17, 2026",Hypothetical,John Cornyn vs. James Talarico
 2026,Texas,General,University of Texas,2026-04-10 to 2026-04-20,2026-04-10,2026-04-20,"1,200 (RV)",2.8,Ken Paxton,R,34%,False,"April 10–20, 2026",General,
@@ -24837,22 +24835,18 @@ Year,State,Primary_Type,Poll_Source,Date,Date_Start,Date_End,Sample,MoE,Candidat
 2026,Texas,General,Texas Public Opinion Research (D),2026-04-17 to 2026-04-20,2026-04-17,2026-04-20,"1,018 (LV)",3.3,James Talarico,D,44%,False,"April 17–20, 2026",Hypothetical,John Cornyn vs. James Talarico
 2026,Texas,General,Texas Southern University,2026-04-22 to 2026-05-06,2026-04-22,2026-05-06,"1,223 (LV)",2.8,Ken Paxton,R,45%,False,"April 22 – May 6, 2026",General,
 2026,Texas,General,Texas Southern University,2026-04-22 to 2026-05-06,2026-04-22,2026-05-06,"1,223 (LV)",2.8,James Talarico,D,45%,False,"April 22 – May 6, 2026",General,
-2026,Texas,General,Texas Southern University,2026-04-22 to 2026-05-06,2026-04-22,2026-05-06,"1,223 (LV)",2.8,Ted Brown,L,2%,False,"April 22 – May 6, 2026",General,
 2026,Texas,General,Texas Southern University,2026-04-22 to 2026-05-06,2026-04-22,2026-05-06,"1,223 (LV)",2.8,John Cornyn,R,45%,True,"April 22 – May 6, 2026",Hypothetical,John Cornyn vs. James Talarico
 2026,Texas,General,Texas Southern University,2026-04-22 to 2026-05-06,2026-04-22,2026-05-06,"1,223 (LV)",2.8,James Talarico,D,44%,False,"April 22 – May 6, 2026",Hypothetical,John Cornyn vs. James Talarico
 2026,Texas,General,Public Policy Polling,2026-05-22 to 2026-05-23,2026-05-22,2026-05-23,643 (RV),,Ken Paxton,R,38%,False,"May 22–23, 2026",General,
 2026,Texas,General,Public Policy Polling,2026-05-22 to 2026-05-23,2026-05-22,2026-05-23,643 (RV),,James Talarico,D,45%,False,"May 22–23, 2026",General,
-2026,Texas,General,Public Policy Polling,2026-05-22 to 2026-05-23,2026-05-22,2026-05-23,643 (RV),,Ted Brown,L,3%,False,"May 22–23, 2026",General,
 2026,Texas,General,Texas Public Opinion Research (D),2026-05-27 to 2026-05-28,2026-05-27,2026-05-28,"1,670 (LV)",2.8,Ken Paxton,R,44%,False,"May 27–28, 2026",General,
 2026,Texas,General,Texas Public Opinion Research (D),2026-05-27 to 2026-05-28,2026-05-27,2026-05-28,"1,670 (LV)",2.8,James Talarico,D,47%,False,"May 27–28, 2026",General,
-2026,Texas,General,Texas Public Opinion Research (D),2026-05-27 to 2026-05-28,2026-05-27,2026-05-28,"1,670 (LV)",2.8,Ted Brown,L,1%,False,"May 27–28, 2026",General,
 2026,Texas,General,Texas A&M University,2026-06-01 to 2026-06-04,2026-06-01,2026-06-04,807 (LV),4.0,Ken Paxton,R,46%,False,"June 1–4, 2026",General,
 2026,Texas,General,Texas A&M University,2026-06-01 to 2026-06-04,2026-06-01,2026-06-04,807 (LV),4.0,James Talarico,D,46%,False,"June 1–4, 2026",General,
 2026,Texas,General,Quantus Insights,2026-06-03 to 2026-06-04,2026-06-03,2026-06-04,800 (LV),3.5,Ken Paxton,R,45%,False,"June 3–4, 2026",General,
 2026,Texas,General,Quantus Insights,2026-06-03 to 2026-06-04,2026-06-03,2026-06-04,800 (LV),3.5,James Talarico,D,43%,False,"June 3–4, 2026",General,
 2026,Texas,General,University of Texas,2026-06-05 to 2026-06-12,2026-06-05,2026-06-12,"1,200 (RV)",2.8,Ken Paxton,R,43%,False,"June 5–12, 2026",General,
 2026,Texas,General,University of Texas,2026-06-05 to 2026-06-12,2026-06-05,2026-06-12,"1,200 (RV)",2.8,James Talarico,D,42%,False,"June 5–12, 2026",General,
-2026,Texas,General,University of Texas,2026-06-05 to 2026-06-12,2026-06-05,2026-06-12,"1,200 (RV)",2.8,Ted Brown,L,3%,False,"June 5–12, 2026",General,
 2026,Texas,General,New York Times,2026-06-19 to 2026-06-27,2026-06-19,2026-06-27,656 (LV),4.5,Ken Paxton,R,47%,False,"June 19–27, 2026",General,
 2026,Texas,General,New York Times,2026-06-19 to 2026-06-27,2026-06-19,2026-06-27,656 (LV),4.5,James Talarico,D,47%,False,"June 19–27, 2026",General,
 2026,Texas,General,Substack,2026-06-21,2026-06-21,2026-06-21,800 (LV),,Ken Paxton,R,49%,False,"June 21, 2026",General,
@@ -24861,7 +24855,6 @@ Year,State,Primary_Type,Poll_Source,Date,Date_Start,Date_End,Sample,MoE,Candidat
 2026,Texas,General,A2 Insights,2026-06-23 to 2026-06-28,2026-06-23,2026-06-28,618 (LV),5.3,James Talarico,D,48%,False,"June 23–28, 2026",General,
 2026,Texas,General,Substack,2026-07-15 to 2026-07-17,2026-07-15,2026-07-17,"1,048 (LV)",3.4,Ken Paxton,R,40%,False,"July 15–17, 2026",General,
 2026,Texas,General,Substack,2026-07-15 to 2026-07-17,2026-07-15,2026-07-17,"1,048 (LV)",3.4,James Talarico,D,45%,False,"July 15–17, 2026",General,
-2026,Texas,General,Substack,2026-07-15 to 2026-07-17,2026-07-15,2026-07-17,"1,048 (LV)",3.4,Ted Brown,L,1%,False,"July 15–17, 2026",General,
 2026,Texas,General,YouGov Blue,2026-07-15 to 2026-07-31,2026-07-15,2026-07-31,"1,001 (RV)",3.6,Ken Paxton,R,45%,False,"July 15–31, 2026",General,
 2026,Texas,General,YouGov Blue,2026-07-15 to 2026-07-31,2026-07-15,2026-07-31,"1,001 (RV)",3.6,James Talarico,D,48%,False,"July 15–31, 2026",General,
 2026,Texas,General,Fox News,2026-07-23 to 2026-07-27,2026-07-23,2026-07-27,"1,005 (RV)",3.0,Ken Paxton,R,48%,False,"July 23–27, 2026",General,
@@ -24870,15 +24863,12 @@ Year,State,Primary_Type,Poll_Source,Date,Date_Start,Date_End,Sample,MoE,Candidat
 2026,Texas,General,Texas Southern University,2026-07-27 to 2026-07-30,2026-07-27,2026-07-30,"1,200 (LV)",2.8,Ken Paxton,R,45%,False,"July 27–30, 2026",General,
 2026,Texas,General,Texas A&M University,2026-07-27 to 2026-07-30,2026-07-27,2026-07-30,619 (LV),4.7,James Talarico,D,47%,False,"July 27–30, 2026",General,
 2026,Texas,General,Texas Southern University,2026-07-27 to 2026-07-30,2026-07-27,2026-07-30,"1,200 (LV)",2.8,James Talarico,D,47%,False,"July 27–30, 2026",General,
-2026,Texas,General,Texas Southern University,2026-07-27 to 2026-07-30,2026-07-27,2026-07-30,"1,200 (LV)",2.8,Ted Brown,L,2%,False,"July 27–30, 2026",General,
 2026,Texas,General,University of Texas,2026-08-05 to 2026-08-13,2026-08-05,2026-08-13,"1,200 (RV)",2.8,Ken Paxton,R,39%,False,"August 5–13, 2026",General,
 2026,Texas,General,University of Texas,2026-08-05 to 2026-08-13,2026-08-05,2026-08-13,"1,200 (RV)",2.8,James Talarico,D,42%,False,"August 5–13, 2026",General,
-2026,Texas,General,University of Texas,2026-08-05 to 2026-08-13,2026-08-05,2026-08-13,"1,200 (RV)",2.8,Ted Brown,L,3%,False,"August 5–13, 2026",General,
 2026,Texas,General,Emerson College,2026-08-09 to 2026-08-10,2026-08-09,2026-08-10,1000 (LV),3.0,Ken Paxton,R,47%,False,"August 9–10, 2026",General,
 2026,Texas,General,Emerson College,2026-08-09 to 2026-08-10,2026-08-09,2026-08-10,1000 (LV),3.0,James Talarico,D,46%,False,"August 9–10, 2026",General,
 2026,Texas,General,Substack,2026-08-21 to 2026-08-24,2026-08-21,2026-08-24,"1,000 (LV)",3.3,Ken Paxton,R,42%,False,"August 21–24, 2026",General,
 2026,Texas,General,Substack,2026-08-21 to 2026-08-24,2026-08-21,2026-08-24,"1,000 (LV)",3.3,James Talarico,D,48%,False,"August 21–24, 2026",General,
-2026,Texas,General,Substack,2026-08-21 to 2026-08-24,2026-08-21,2026-08-24,"1,000 (LV)",3.3,Ted Brown,L,1%,False,"August 21–24, 2026",General,
 2026,Texas,General,Texas Public Policy Foundation,2026-08-24 to 2026-08-26,2026-08-24,2026-08-26,"1,167 (LV)",2.9,Ken Paxton,R,50%,False,"August 24–26, 2026",General,
 2026,Texas,General,Texas Public Policy Foundation,2026-08-24 to 2026-08-26,2026-08-24,2026-08-26,"1,167 (LV)",2.9,James Talarico,D,50%,False,"August 24–26, 2026",General,
 2026,Texas,General,Overton Insights (R),2026-08-24 to 2026-08-26,2026-08-24,2026-08-26,"1,167 (LV)",2.9,John Cornyn,R,43%,True,"August 24–26, 2026",Hypothetical,John Cornyn vs. James Talarico
@@ -24891,81 +24881,64 @@ Year,State,Primary_Type,Poll_Source,Date,Date_Start,Date_End,Sample,MoE,Candidat
 2026,Texas,General,AARP,2026-08-30 to 2026-09-01,2026-08-30,2026-09-01,895 (LV),3.3,James Talarico,D,48%,False,"August 30 – September 1, 2026",General,
 2026,Texas,General,InsiderAdvantage,2026-09-08 to 2026-09-09,2026-09-08,2026-09-09,"1,200 (LV)",2.8,Ken Paxton,R,46%,False,"September 8–9, 2026",General,
 2026,Texas,General,InsiderAdvantage,2026-09-08 to 2026-09-09,2026-09-08,2026-09-09,"1,200 (LV)",2.8,James Talarico,D,47%,False,"September 8–9, 2026",General,
-2026,Texas,General,InsiderAdvantage,2026-09-08 to 2026-09-09,2026-09-08,2026-09-09,"1,200 (LV)",2.8,Ted Brown,L,2%,False,"September 8–9, 2026",General,
 2026,Texas,General,Mason-Dixon,2026-09-08 to 2026-09-10,2026-09-08,2026-09-10,625 (LV),4.0,Ken Paxton,R,43%,False,"September 8–10, 2026",General,
 2026,Texas,General,Mason-Dixon,2026-09-08 to 2026-09-10,2026-09-08,2026-09-10,625 (LV),4.0,James Talarico,D,46%,False,"September 8–10, 2026",General,
-2026,Texas,General,Mason-Dixon,2026-09-08 to 2026-09-10,2026-09-08,2026-09-10,625 (LV),4.0,Ted Brown,L,3%,False,"September 8–10, 2026",General,
 2026,Texas,General,Siena University,2026-09-08 to 2026-09-11,2026-09-08,2026-09-11,614 (LV),4.3,Ken Paxton,R,43%,False,"September 8–11, 2026",General,
 2026,Texas,General,Siena University,2026-09-08 to 2026-09-11,2026-09-08,2026-09-11,614 (LV),4.3,James Talarico,D,49%,False,"September 8–11, 2026",General,
 2026,Texas,General,Substack,2026-09-12 to 2026-09-13,2026-09-12,2026-09-13,649 (LV),,Ken Paxton,R,45%,False,"September 12–13, 2026",General,
 2026,Texas,General,Substack,2026-09-12 to 2026-09-13,2026-09-12,2026-09-13,649 (LV),,James Talarico,D,50%,False,"September 12–13, 2026",General,
 2026,Texas,General,Emerson College,2026-09-12 to 2026-09-14,2026-09-12,2026-09-14,"1,000 (LV)",3.0,Ken Paxton,R,46%,False,"September 12–14, 2026",General,
 2026,Texas,General,Emerson College,2026-09-12 to 2026-09-14,2026-09-12,2026-09-14,"1,000 (LV)",3.0,James Talarico,D,47%,False,"September 12–14, 2026",General,
-2026,Texas,General,Emerson College,2026-09-12 to 2026-09-14,2026-09-12,2026-09-14,"1,000 (LV)",3.0,Ted Brown,L,2%,False,"September 12–14, 2026",General,
 2026,Texas,General,Trafalgar Group,2026-09-15 to 2026-09-17,2026-09-15,2026-09-17,"1,079 (LV)",2.9,Ken Paxton,R,45%,False,"September 15–17, 2026",General,
 2026,Texas,General,Trafalgar Group,2026-09-15 to 2026-09-17,2026-09-15,2026-09-17,"1,079 (LV)",2.9,James Talarico,D,46%,False,"September 15–17, 2026",General,
-2026,Texas,General,Trafalgar Group,2026-09-15 to 2026-09-17,2026-09-15,2026-09-17,"1,079 (LV)",2.9,Ted Brown,L,3%,False,"September 15–17, 2026",General,
 2026,Texas,General,Texas Southern University,2026-09-15 to 2026-09-19,2026-09-15,2026-09-19,"1,800 (LV)",2.3,Ken Paxton,R,46%,False,"September 15–19, 2026",General,
 2026,Texas,General,Texas Southern University,2026-09-15 to 2026-09-19,2026-09-15,2026-09-19,"1,800 (LV)",2.3,James Talarico,D,47%,False,"September 15–19, 2026",General,
-2026,Texas,General,Texas Southern University,2026-09-15 to 2026-09-19,2026-09-15,2026-09-19,"1,800 (LV)",2.3,Ted Brown,L,3%,False,"September 15–19, 2026",General,
 2026,Texas,General,Marist University,2026-09-17 to 2026-09-20,2026-09-17,2026-09-20,"1,139 (RV)",4.4,Ken Paxton,R,44%,False,"September 17–20, 2026",General,
 2026,Texas,General,Marist University,2026-09-17 to 2026-09-20,2026-09-17,2026-09-20,"1,139 (RV)",4.4,James Talarico,D,50%,False,"September 17–20, 2026",General,
 2026,Texas,General,UMass Lowell,2026-09-18 to 2026-09-28,2026-09-18,2026-09-28,850 (LV),4.5,Ken Paxton,R,45%,False,"September 18–28, 2026",General,
 2026,Texas,General,UMass Lowell,2026-09-18 to 2026-09-28,2026-09-18,2026-09-28,850 (LV),4.5,James Talarico,D,45%,False,"September 18–28, 2026",General,
-2026,Texas,General,UMass Lowell,2026-09-18 to 2026-09-28,2026-09-18,2026-09-28,850 (LV),4.5,Ted Brown,L,2%,False,"September 18–28, 2026",General,
 2026,Texas,General,Texas Public Opinion Research (D),2026-09-19 to 2026-09-22,2026-09-19,2026-09-22,"1,007 (LV)",3.6,Ken Paxton,R,44%,False,"September 19–22, 2026",General,
 2026,Texas,General,Texas Public Opinion Research (D),2026-09-19 to 2026-09-22,2026-09-19,2026-09-22,"1,007 (LV)",3.6,James Talarico,D,49%,False,"September 19–22, 2026",General,
-2026,Texas,General,Texas Public Opinion Research (D),2026-09-19 to 2026-09-22,2026-09-19,2026-09-22,"1,007 (LV)",3.6,Ted Brown,L,3%,False,"September 19–22, 2026",General,
 2026,Texas,General,The New York Times,2026-09-20 to 2026-09-28,2026-09-20,2026-09-28,800 (LV),3.5,Ken Paxton,R,44%,False,"September 20–28, 2026",General,
 2026,Texas,General,The New York Times,2026-09-20 to 2026-09-28,2026-09-20,2026-09-28,800 (LV),3.5,James Talarico,D,47%,False,"September 20–28, 2026",General,
-2026,Texas,General,The New York Times,2026-09-20 to 2026-09-28,2026-09-20,2026-09-28,800 (LV),3.5,Ted Brown,L,4%,False,"September 20–28, 2026",General,
 2026,Texas,General,New York Times,2026-09-21 to 2026-09-30,2026-09-21,2026-09-30,615 (LV),4.5,Ken Paxton,R,45%,False,"September 21–30, 2026",General,
 2026,Texas,General,New York Times,2026-09-21 to 2026-09-30,2026-09-21,2026-09-30,615 (LV),4.5,James Talarico,D,51%,False,"September 21–30, 2026",General,
 2026,Texas,General,Politico,2026-09-22 to 2026-09-24,2026-09-22,2026-09-24,856 (LV),3.5,Ken Paxton,R,48%,False,"September 22–24, 2026",General,
 2026,Texas,General,Politico,2026-09-22 to 2026-09-24,2026-09-22,2026-09-24,856 (LV),3.5,James Talarico,D,48%,False,"September 22–24, 2026",General,
 2026,Texas,General,Big Data Poll,2026-09-24 to 2026-09-26,2026-09-24,2026-09-26,698 (LV),4.0,Ken Paxton,R,45%,False,"September 24–26, 2026",General,
 2026,Texas,General,Big Data Poll,2026-09-24 to 2026-09-26,2026-09-24,2026-09-26,698 (LV),4.0,James Talarico,D,47%,False,"September 24–26, 2026",General,
-2026,Texas,General,Big Data Poll,2026-09-24 to 2026-09-26,2026-09-24,2026-09-26,698 (LV),4.0,Ted Brown,L,8%,False,"September 24–26, 2026",General,
 2026,Texas,General,Pulse Decision Science (R),2026-09-24 to 2026-09-27,2026-09-24,2026-09-27,800 (LV),3.5,Ken Paxton,R,48%,False,"September 24–27, 2026",General,
 2026,Texas,General,Pulse Decision Science (R),2026-09-24 to 2026-09-27,2026-09-24,2026-09-27,800 (LV),3.5,James Talarico,D,45%,False,"September 24–27, 2026",General,
 2026,Texas,General,Fox News,2026-09-24 to 2026-09-28,2026-09-24,2026-09-28,881 (LV),3.0,Ken Paxton,R,49%,False,"September 24–28, 2026",General,
 2026,Texas,General,Fox News,2026-09-24 to 2026-09-28,2026-09-24,2026-09-28,881 (LV),3.0,James Talarico,D,51%,False,"September 24–28, 2026",General,
 2026,Texas,General,University of Texas,2026-09-25 to 2026-10-05,2026-09-25,2026-10-05,861 (LV),3.3,Ken Paxton,R,47%,False,"September 25 – October 5, 2026",General,
 2026,Texas,General,University of Texas,2026-09-25 to 2026-10-05,2026-09-25,2026-10-05,861 (LV),3.3,James Talarico,D,50%,False,"September 25 – October 5, 2026",General,
-2026,Texas,General,University of Texas,2026-09-25 to 2026-10-05,2026-09-25,2026-10-05,861 (LV),3.3,Ted Brown,L,1%,False,"September 25 – October 5, 2026",General,
 2026,Texas,General,Rasmussen Reports,2026-09-28 to 2026-09-29,2026-09-28,2026-09-29,"1,128 (LV)",3.0,Ken Paxton,R,45%,False,"September 28–29, 2026",General,
 2026,Texas,General,Rasmussen Reports,2026-09-28 to 2026-09-29,2026-09-28,2026-09-29,"1,128 (LV)",3.0,James Talarico,D,46%,False,"September 28–29, 2026",General,
-2026,Texas,General,Rasmussen Reports,2026-09-28 to 2026-09-29,2026-09-28,2026-09-29,"1,128 (LV)",3.0,Ted Brown,L,4%,False,"September 28–29, 2026",General,
 2026,Texas,General,YouGov,2026-09-28 to 2026-10-05,2026-09-28,2026-10-05,"3,625 (LV)",3.0,Ken Paxton,R,44%,False,"September 28 – October 5, 2026",General,
 2026,Texas,General,YouGov,2026-09-28 to 2026-10-05,2026-09-28,2026-10-05,"3,625 (LV)",3.0,James Talarico,D,50%,False,"September 28 – October 5, 2026",General,
 2026,Texas,General,ActiVote,2026-09-30 to 2026-10-14,2026-09-30,2026-10-14,400 (LV),4.9,Ken Paxton,R,48%,False,"September 30 – October 14, 2026",General,
 2026,Texas,General,ActiVote,2026-09-30 to 2026-10-14,2026-09-30,2026-10-14,400 (LV),4.9,James Talarico,D,52%,False,"September 30 – October 14, 2026",General,
 2026,Texas,General,Verasight,2026-10-01 to 2026-10-20,2026-10-01,2026-10-20,509 (LV),4.3,Ken Paxton,R,45%,False,"October 1–20, 2026",General,
 2026,Texas,General,Verasight,2026-10-01 to 2026-10-20,2026-10-01,2026-10-20,509 (LV),4.3,James Talarico,D,48%,False,"October 1–20, 2026",General,
-2026,Texas,General,Verasight,2026-10-01 to 2026-10-20,2026-10-01,2026-10-20,509 (LV),4.3,Ted Brown,L,1%,False,"October 1–20, 2026",General,
 2026,Texas,General,Siena University,2026-10-05 to 2026-10-08,2026-10-05,2026-10-08,617 (LV),4.4,Ken Paxton,R,44%,False,"October 5–8, 2026",General,
 2026,Texas,General,Siena University,2026-10-05 to 2026-10-08,2026-10-05,2026-10-08,617 (LV),4.4,James Talarico,D,48%,False,"October 5–8, 2026",General,
 2026,Texas,General,Trafalgar Group,2026-10-06 to 2026-10-08,2026-10-06,2026-10-08,"1,086 (LV)",2.9,Ken Paxton,R,44%,False,"October 6–8, 2026",General,
 2026,Texas,General,Trafalgar Group,2026-10-06 to 2026-10-08,2026-10-06,2026-10-08,"1,086 (LV)",2.9,James Talarico,D,47%,False,"October 6–8, 2026",General,
-2026,Texas,General,Trafalgar Group,2026-10-06 to 2026-10-08,2026-10-06,2026-10-08,"1,086 (LV)",2.9,Ted Brown,L,2%,False,"October 6–8, 2026",General,
 2026,Texas,General,Marist University,2026-10-08 to 2026-10-11,2026-10-08,2026-10-11,(LV),4.9,Ken Paxton,R,45%,False,"October 8–11, 2026",General,
 2026,Texas,General,Marist University,2026-10-08 to 2026-10-11,2026-10-08,2026-10-11,(LV),4.9,James Talarico,D,47%,False,"October 8–11, 2026",General,
 2026,Texas,General,CBS News,2026-10-08 to 2026-10-16,2026-10-08,2026-10-16,"1,492 (LV)",3.5,Ken Paxton,R,49%,False,"October 8–16, 2026",General,
 2026,Texas,General,CBS News,2026-10-08 to 2026-10-16,2026-10-08,2026-10-16,"1,492 (LV)",3.5,James Talarico,D,51%,False,"October 8–16, 2026",General,
 2026,Texas,General,Quantus Insights,2026-10-09 to 2026-10-11,2026-10-09,2026-10-11,854 (LV),3.6,Ken Paxton,R,47%,False,"October 9–11, 2026",General,
 2026,Texas,General,Quantus Insights,2026-10-09 to 2026-10-11,2026-10-09,2026-10-11,854 (LV),3.6,James Talarico,D,47%,False,"October 9–11, 2026",General,
-2026,Texas,General,Quantus Insights,2026-10-09 to 2026-10-11,2026-10-09,2026-10-11,854 (LV),3.6,Ted Brown,L,2%,False,"October 9–11, 2026",General,
 2026,Texas,General,The Cook Political Report,2026-10-09 to 2026-10-13,2026-10-09,2026-10-13,934 (LV),,Ken Paxton,R,44%,False,"October 9–13, 2026",General,
 2026,Texas,General,The Cook Political Report,2026-10-09 to 2026-10-13,2026-10-09,2026-10-13,934 (LV),,James Talarico,D,49%,False,"October 9–13, 2026",General,
-2026,Texas,General,The Cook Political Report,2026-10-09 to 2026-10-13,2026-10-09,2026-10-13,934 (LV),,Ted Brown,L,3%,False,"October 9–13, 2026",General,
 2026,Texas,General,University of Houston,2026-10-10 to 2026-10-14,2026-10-10,2026-10-14,"2,000 (LV)",2.2,Ken Paxton,R,46%,False,"October 10–14, 2026",General,
 2026,Texas,General,University of Houston,2026-10-10 to 2026-10-14,2026-10-10,2026-10-14,"2,000 (LV)",2.2,James Talarico,D,48%,False,"October 10–14, 2026",General,
-2026,Texas,General,University of Houston,2026-10-10 to 2026-10-14,2026-10-10,2026-10-14,"2,000 (LV)",2.2,Ted Brown,L,3%,False,"October 10–14, 2026",General,
 2026,Texas,General,Heritage Action,2026-10-10 to 2026-10-15,2026-10-10,2026-10-15,"1,409 (LV)",2.6,Ken Paxton,R,40%,False,"October 10–15, 2026",General,
 2026,Texas,General,Heritage Action,2026-10-10 to 2026-10-15,2026-10-10,2026-10-15,"1,409 (LV)",2.6,James Talarico,D,44%,False,"October 10–15, 2026",General,
 2026,Texas,General,InsiderAdvantage,2026-10-13 to 2026-10-14,2026-10-13,2026-10-14,"1,200 (LV)",2.8,Ken Paxton,R,49%,False,"October 13–14, 2026",General,
 2026,Texas,General,InsiderAdvantage,2026-10-13 to 2026-10-14,2026-10-13,2026-10-14,"1,200 (LV)",2.8,James Talarico,D,48%,False,"October 13–14, 2026",General,
-2026,Texas,General,InsiderAdvantage,2026-10-13 to 2026-10-14,2026-10-13,2026-10-14,"1,200 (LV)",2.8,Ted Brown,L,2%,False,"October 13–14, 2026",General,
 2026,Texas,General,Univision,2026-10-13 to 2026-10-21,2026-10-13,2026-10-21,"1,000 (RV)",3.8,Ken Paxton,R,45%,False,"October 13–21, 2026",General,
 2026,Texas,General,Univision,2026-10-13 to 2026-10-21,2026-10-13,2026-10-21,"1,000 (RV)",3.8,James Talarico,D,50%,False,"October 13–21, 2026",General,
 2026,Texas,General,270toWin,2026-10-13 to 2026-11-02,2026-10-13,2026-11-02,,,Ken Paxton,R,46.4%,False,"October 13 – November 2, 2026",General,
@@ -24974,42 +24947,34 @@ Year,State,Primary_Type,Poll_Source,Date,Date_Start,Date_End,Sample,MoE,Candidat
 2026,Texas,General,Pollfinity Research,2026-10-15 to 2026-10-18,2026-10-15,2026-10-18,278 (RV),6.5,Ken Paxton,R,43%,False,"October 15–18, 2026",General,
 2026,Texas,General,Texas Public Opinion Research (D),2026-10-15 to 2026-10-18,2026-10-15,2026-10-18,969 (LV),3.9,James Talarico,D,51%,False,"October 15–18, 2026",General,
 2026,Texas,General,Pollfinity Research,2026-10-15 to 2026-10-18,2026-10-15,2026-10-18,278 (RV),6.5,James Talarico,D,48%,False,"October 15–18, 2026",General,
-2026,Texas,General,Texas Public Opinion Research (D),2026-10-15 to 2026-10-18,2026-10-15,2026-10-18,969 (LV),3.9,Ted Brown,L,2%,False,"October 15–18, 2026",General,
-2026,Texas,General,Pollfinity Research,2026-10-15 to 2026-10-18,2026-10-15,2026-10-18,278 (RV),6.5,Ted Brown,L,2%,False,"October 15–18, 2026",General,
 2026,Texas,General,Fox News,2026-10-15 to 2026-10-19,2026-10-15,2026-10-19,"1,398 (LV)",2.5,Ken Paxton,R,49%,False,"October 15–19, 2026",General,
 2026,Texas,General,Fox News,2026-10-15 to 2026-10-19,2026-10-15,2026-10-19,"1,398 (LV)",2.5,James Talarico,D,49%,False,"October 15–19, 2026",General,
 2026,Texas,General,RealClearPolitics,2026-10-15 to 2026-11-01,2026-10-15,2026-11-01,,,Ken Paxton,R,46.5%,False,"October 15 – November 1, 2026",General,
 2026,Texas,General,RealClearPolitics,2026-10-15 to 2026-11-01,2026-10-15,2026-11-01,,,James Talarico,D,49.1%,False,"October 15 – November 1, 2026",General,
 2026,Texas,General,Emerson College,2026-10-17 to 2026-10-19,2026-10-17,2026-10-19,"1,000 (LV)",3.0,Ken Paxton,R,48%,False,"October 17–19, 2026",General,
 2026,Texas,General,Emerson College,2026-10-17 to 2026-10-19,2026-10-17,2026-10-19,"1,000 (LV)",3.0,James Talarico,D,49%,False,"October 17–19, 2026",General,
-2026,Texas,General,Emerson College,2026-10-17 to 2026-10-19,2026-10-17,2026-10-19,"1,000 (LV)",3.0,Ted Brown,L,3%,False,"October 17–19, 2026",General,
 2026,Texas,General,ActiVote,2026-10-17 to 2026-10-21,2026-10-17,2026-10-21,400 (LV),4.9,Ken Paxton,R,49%,False,"October 17–21, 2026",General,
 2026,Texas,General,ActiVote,2026-10-17 to 2026-10-21,2026-10-17,2026-10-21,400 (LV),4.9,James Talarico,D,51%,False,"October 17–21, 2026",General,
 2026,Texas,General,Rasmussen Reports,2026-10-20 to 2026-10-21,2026-10-20,2026-10-21,965 (LV),3.0,Ken Paxton,R,45%,False,"October 20–21, 2026",General,
 2026,Texas,General,Rasmussen Reports,2026-10-20 to 2026-10-21,2026-10-20,2026-10-21,965 (LV),3.0,James Talarico,D,45%,False,"October 20–21, 2026",General,
-2026,Texas,General,Rasmussen Reports,2026-10-20 to 2026-10-21,2026-10-20,2026-10-21,965 (LV),3.0,Ted Brown,L,5%,False,"October 20–21, 2026",General,
 2026,Texas,General,CNN,2026-10-20 to 2026-10-27,2026-10-20,2026-10-27,923 (LV),4.2,Ken Paxton,R,43%,False,"October 20–27, 2026",General,
 2026,Texas,General,CNN,2026-10-20 to 2026-10-27,2026-10-20,2026-10-27,923 (LV),4.2,James Talarico,D,49%,False,"October 20–27, 2026",General,
 2026,Texas,General,Texas Southern University,2026-10-21 to 2026-10-25,2026-10-21,2026-10-25,"2,000 (LV)",2.2,Ken Paxton,R,47%,False,"October 21–25, 2026",General,
 2026,Texas,General,Texas Southern University,2026-10-21 to 2026-10-25,2026-10-21,2026-10-25,"2,000 (LV)",2.2,James Talarico,D,49%,False,"October 21–25, 2026",General,
-2026,Texas,General,Texas Southern University,2026-10-21 to 2026-10-25,2026-10-21,2026-10-25,"2,000 (LV)",2.2,Ted Brown,L,3%,False,"October 21–25, 2026",General,
 2026,Texas,General,YouGov Blue,2026-10-21 to 2026-10-26,2026-10-21,2026-10-26,"1,000 (RV)",4.6,Ken Paxton,R,43%,False,"October 21–26, 2026",General,
 2026,Texas,General,YouGov Blue,2026-10-21 to 2026-10-26,2026-10-21,2026-10-26,"1,000 (RV)",4.6,James Talarico,D,51%,False,"October 21–26, 2026",General,
 2026,Texas,General,ActiVote,2026-10-22 to 2026-10-28,2026-10-22,2026-10-28,400 (LV),4.9,Ken Paxton,R,48%,False,"October 22–28, 2026",General,
 2026,Texas,General,ActiVote,2026-10-22 to 2026-10-28,2026-10-22,2026-10-28,400 (LV),4.9,James Talarico,D,52%,False,"October 22–28, 2026",General,
 2026,Texas,General,Data for Progress,2026-10-23 to 2026-10-26,2026-10-23,2026-10-26,712 (LV),4.0,Ken Paxton,R,45%,False,"October 23–26, 2026",General,
 2026,Texas,General,Data for Progress,2026-10-23 to 2026-10-26,2026-10-23,2026-10-26,712 (LV),4.0,James Talarico,D,49%,False,"October 23–26, 2026",General,
-2026,Texas,General,Data for Progress,2026-10-23 to 2026-10-26,2026-10-23,2026-10-26,712 (LV),4.0,Ted Brown,L,2%,False,"October 23–26, 2026",General,
 2026,Texas,General,A2 Insights,2026-10-23 to 2026-10-27,2026-10-23,2026-10-27,631 (LV),4.9,Ken Paxton,R,47%,False,"October 23–27, 2026",General,
 2026,Texas,General,A2 Insights,2026-10-23 to 2026-10-27,2026-10-23,2026-10-27,631 (LV),4.9,James Talarico,D,50%,False,"October 23–27, 2026",General,
 2026,Texas,General,Quantus Insights,2026-10-26 to 2026-10-28,2026-10-26,2026-10-28,"1,221 (LV)",3.2,Ken Paxton,R,49%,False,"October 26–28, 2026",General,
 2026,Texas,General,Quantus Insights,2026-10-26 to 2026-10-28,2026-10-26,2026-10-28,"1,221 (LV)",3.2,James Talarico,D,48%,False,"October 26–28, 2026",General,
-2026,Texas,General,Quantus Insights,2026-10-26 to 2026-10-28,2026-10-26,2026-10-28,"1,221 (LV)",3.2,Ted Brown,L,1%,False,"October 26–28, 2026",General,
 2026,Texas,General,YouGov,2026-10-26 to 2026-10-29,2026-10-26,2026-10-29,"2,141 (LV)",2.9,Ken Paxton,R,47%,False,"October 26–29, 2026",General,
 2026,Texas,General,YouGov,2026-10-26 to 2026-10-29,2026-10-26,2026-10-29,"2,141 (LV)",2.9,James Talarico,D,51%,False,"October 26–29, 2026",General,
 2026,Texas,General,Kreate Strategies,2026-10-27 to 2026-10-30,2026-10-27,2026-10-30,900 (LV),3.3,Ken Paxton,R,45%,False,"October 27–30, 2026",General,
 2026,Texas,General,Kreate Strategies,2026-10-27 to 2026-10-30,2026-10-27,2026-10-30,900 (LV),3.3,James Talarico,D,48%,False,"October 27–30, 2026",General,
-2026,Texas,General,Kreate Strategies,2026-10-27 to 2026-10-30,2026-10-27,2026-10-30,900 (LV),3.3,Ted Brown,L,0%,False,"October 27–30, 2026",General,
 2026,Texas,General,New York Times,2026-10-27 to 2026-11-01,2026-10-27,2026-11-01,"1,215 (LV)",3.4,Ken Paxton,R,43%,False,"October 27 – November 1, 2026",General,
 2026,Texas,General,New York Times,2026-10-27 to 2026-11-01,2026-10-27,2026-11-01,"1,215 (LV)",3.4,James Talarico,D,50%,False,"October 27 – November 1, 2026",General,
 2026,Texas,General,AtlasIntel,2026-10-28 to 2026-11-01,2026-10-28,2026-11-01,"1,678 (LV)",2.0,Ken Paxton,R,45%,False,"October 28 – November 1, 2026",General,
@@ -25020,11 +24985,8 @@ Year,State,Primary_Type,Poll_Source,Date,Date_Start,Date_End,Sample,MoE,Candidat
 2026,Texas,General,Emerson College,2026-10-31 to 2026-11-01,2026-10-31,2026-11-01,500 (LV),,Ken Paxton,R,48%,False,"October 31 – November 1, 2026",General,
 2026,Texas,General,Trafalgar Group,2026-10-31 to 2026-11-01,2026-10-31,2026-11-01,"1,089 (LV)",2.9,James Talarico,D,48%,False,"October 31 – November 1, 2026",General,
 2026,Texas,General,Emerson College,2026-10-31 to 2026-11-01,2026-10-31,2026-11-01,500 (LV),,James Talarico,D,50%,False,"October 31 – November 1, 2026",General,
-2026,Texas,General,Trafalgar Group,2026-10-31 to 2026-11-01,2026-10-31,2026-11-01,"1,089 (LV)",2.9,Ted Brown,L,2%,False,"October 31 – November 1, 2026",General,
-2026,Texas,General,Emerson College,2026-10-31 to 2026-11-01,2026-10-31,2026-11-01,500 (LV),,Ted Brown,L,2%,False,"October 31 – November 1, 2026",General,
 2026,Texas,General,Research Co.,2026-10-31 to 2026-11-02,2026-10-31,2026-11-02,450 (LV),4.6,Ken Paxton,R,46%,False,"October 31 – November 2, 2026",General,
 2026,Texas,General,Research Co.,2026-10-31 to 2026-11-02,2026-10-31,2026-11-02,450 (LV),4.6,James Talarico,D,49%,False,"October 31 – November 2, 2026",General,
-2026,Texas,General,Research Co.,2026-10-31 to 2026-11-02,2026-10-31,2026-11-02,450 (LV),4.6,Ted Brown,L,1%,False,"October 31 – November 2, 2026",General,
 2026,Texas,General,Decision Desk HQ,through 2026-11-01,,2026-11-01,,,Ken Paxton,R,46.0%,False,"through November 1, 2026",General,
 2026,Texas,General,The Texas Tribune,through 2026-11-01,,2026-11-01,,,Ken Paxton,R,46.1%,False,"through November 1, 2026",General,
 2026,Texas,General,Silver Bulletin,through 2026-11-01,,2026-11-01,,,Ken Paxton,R,46.5%,False,"through November 1, 2026",General,

@@ -1287,22 +1287,6 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,North Dakota,ND,State Senate,,general,43rd,,,,False,False
 2026,North Dakota,ND,State Senate,,general,45th,,,,False,False
 2026,North Dakota,ND,State Senate,,general,47th,,,,False,False
-2026,Ohio,OH,State Senate,1,general,Rep hold,Republican,,,True,False
-2026,Ohio,OH,State Senate,3,general,Dem flip,Republican,,,True,False
-2026,Ohio,OH,State Senate,5,general,Rep hold,Republican,,,True,False
-2026,Ohio,OH,State Senate,7,general,Rep hold,Republican,,,True,False
-2026,Ohio,OH,State Senate,9,general,Dem hold,Democratic,,,True,False
-2026,Ohio,OH,State Senate,11,general,Dem hold,Democratic,,,True,False
-2026,Ohio,OH,State Senate,13,general,Rep hold,Republican,,,True,False
-2026,Ohio,OH,State Senate,15,general,Dem hold,Democratic,,,True,False
-2026,Ohio,OH,State Senate,17,general,Rep hold,Republican,,,True,False
-2026,Ohio,OH,State Senate,19,general,Rep hold,Republican,,,True,False
-2026,Ohio,OH,State Senate,21,general,Dem hold,Democratic,,,True,False
-2026,Ohio,OH,State Senate,23,general,Dem hold,Democratic,,,True,False
-2026,Ohio,OH,State Senate,25,general,Dem hold,Democratic,,,True,False
-2026,Ohio,OH,State Senate,27,general,Dem flip,Republican,,,True,False
-2026,Ohio,OH,State Senate,29,general,Rep hold,Republican,,,True,False
-2026,Ohio,OH,State Senate,31,general,Rep hold,Republican,,,True,False
 2026,Ohio,OH,State Senate,33,general,},Republican,,,True,False
 2026,Oklahoma,OK,State Senate,17,general,Justin Freeland Wood,Republican,,,True,False
 2026,Oklahoma,OK,State Senate,17,general,Ed Bolt,Democratic,,,False,False
@@ -1489,44 +1473,44 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Rhode Island,RI,State Senate,38,general,Victoria Gu,Democratic,,,True,True
 2026,Rhode Island,RI,State Senate,38,general,Westin J. Place,Republican,,,False,False
 2026,Tennessee,TN,State Senate,23,general,David Lee Marcum,Independent,,,True,False
-2026,Texas,TX,State Senate,9,special general,Taylor Rehmet,Democratic,111038.0,47.57,True,False
-2026,Texas,TX,State Senate,9,special general,Leigh Wambsganss,Republican,83387.0,35.94,True,False
-2026,Texas,TX,State Senate,9,special general,John Huffman,Republican,19608.0,16.49,False,False
-2026,Texas,TX,State Senate,4,special general,Brett Ligon,Republican,26068.0,75.06,False,False
-2026,Texas,TX,State Senate,4,special general,Ron Angeletti,Democratic,8662.0,24.94,False,False
-2026,Texas,TX,State Senate,1,general,Bryan Hughes,Republican,229545.0,,True,True
-2026,Texas,TX,State Senate,1,general,Laticia Ambroz,Democratic,91022.0,,False,False
-2026,Texas,TX,State Senate,2,general,Bob Hall,Republican,180363.0,,True,True
-2026,Texas,TX,State Senate,2,general,Keenen Colbert,Democratic,170824.0,,False,False
-2026,Texas,TX,State Senate,3,general,Trent Ashby,Republican,211888.0,,True,False
-2026,Texas,TX,State Senate,3,general,Bobby Tillman,Democratic,93016.0,,False,False
-2026,Texas,TX,State Senate,4,general,Brett Ligon,Republican,205530.0,,True,False
-2026,Texas,TX,State Senate,4,general,Ron Angeletti,Democratic,147017.0,,False,False
-2026,Texas,TX,State Senate,5,general,Charles Schwertner,Republican,197912.0,,True,True
-2026,Texas,TX,State Senate,5,general,Paul Thomasson,Democratic,173380.0,,False,False
-2026,Texas,TX,State Senate,9,general,Taylor Rehmet,Democratic,175288.0,,True,True
-2026,Texas,TX,State Senate,9,general,Leigh Wambsganss,Republican,166711.0,,False,False
-2026,Texas,TX,State Senate,11,general,Dennis Paul,Republican,174935.0,,True,False
-2026,Texas,TX,State Senate,11,general,Shannon Dicely,Democratic,164777.0,,False,False
-2026,Texas,TX,State Senate,13,general,Borris Miles,Democratic,,,True,True
-2026,Texas,TX,State Senate,18,general,Lois Kolkhorst,Republican,196125.0,,True,True
-2026,Texas,TX,State Senate,18,general,Erica Gillum,Democratic,165093.0,,False,False
-2026,Texas,TX,State Senate,19,general,Roland Gutierrez,Democratic,178739.0,,True,True
-2026,Texas,TX,State Senate,19,general,Marcus Cardenas,Republican,100630.0,,False,False
-2026,Texas,TX,State Senate,21,general,Judith Zaffirini,Democratic,188053.0,,True,True
-2026,Texas,TX,State Senate,21,general,Julie Dahlberg,Republican,84190.0,,False,False
-2026,Texas,TX,State Senate,22,special general,David Cook,Republican,186639.0,56.17,True,False
-2026,Texas,TX,State Senate,22,special general,Amy Martinez-Salas,Democratic,145665.0,43.83,False,False
-2026,Texas,TX,State Senate,22,general,David Cook,Republican,186433.0,,True,False
-2026,Texas,TX,State Senate,22,general,Amy Martinez-Salas,Democratic,146611.0,,False,False
-2026,Texas,TX,State Senate,24,general,Pete Flores,Republican,192054.0,,True,True
-2026,Texas,TX,State Senate,24,general,Joe Herrera,Democratic,147026.0,,False,False
-2026,Texas,TX,State Senate,26,general,José Menéndez,Democratic,179332.0,,True,True
-2026,Texas,TX,State Senate,26,general,Julián Villarreal,Green,33986.0,,False,False
-2026,Texas,TX,State Senate,28,general,Charles Perry,Republican,193190.0,,True,True
-2026,Texas,TX,State Senate,28,general,Riley Rodriquez,Democratic,83931.0,,False,False
-2026,Texas,TX,State Senate,31,general,Kevin Sparks,Republican,163490.0,,True,True
-2026,Texas,TX,State Senate,31,general,John Betancourt,Democratic,60021.0,,False,False
+2026,Texas,TX,State Senate,9,special general,Taylor Rehmet,Democratic,111038,47.57,True,False
+2026,Texas,TX,State Senate,9,special general,Leigh Wambsganss,Republican,83387,35.94,True,False
+2026,Texas,TX,State Senate,9,special general,John Huffman,Republican,19608,16.49,False,False
+2026,Texas,TX,State Senate,4,special general,Brett Ligon,Republican,26068,75.06,False,False
+2026,Texas,TX,State Senate,4,special general,Ron Angeletti,Democratic,8662,24.94,False,False
+2026,Texas,TX,State Senate,1,general,Bryan Hughes,Republican,229994,71.59,True,True
+2026,Texas,TX,State Senate,1,general,Laticia Ambroz,Democratic,91260,28.41,False,False
+2026,Texas,TX,State Senate,2,general,Bob Hall,Republican,180866,51.36,True,True
+2026,Texas,TX,State Senate,2,general,Keenen Colbert,Democratic,171308,48.64,False,False
+2026,Texas,TX,State Senate,3,general,Trent Ashby,Republican,212312,69.46,True,False
+2026,Texas,TX,State Senate,3,general,Bobby Tillman,Democratic,93370,30.54,False,False
+2026,Texas,TX,State Senate,4,general,Brett Ligon,Republican,205848,58.28,True,False
+2026,Texas,TX,State Senate,4,general,Ron Angeletti,Democratic,147372,41.72,False,False
+2026,Texas,TX,State Senate,5,general,Charles Schwertner,Republican,198746,53.32,True,True
+2026,Texas,TX,State Senate,5,general,Paul Thomasson,Democratic,173989,46.68,False,False
+2026,Texas,TX,State Senate,9,general,Taylor Rehmet,Democratic,175751,51.28,True,True
+2026,Texas,TX,State Senate,9,general,Leigh Wambsganss,Republican,166983,48.72,False,False
+2026,Texas,TX,State Senate,11,general,Dennis Paul,Republican,175281,51.48,True,False
+2026,Texas,TX,State Senate,11,general,Shannon Dicely,Democratic,165183,48.52,False,False
+2026,Texas,TX,State Senate,13,general,Borris Miles,Democratic,202858,100.0,True,True
+2026,Texas,TX,State Senate,18,general,Lois Kolkhorst,Republican,196668,54.26,True,True
+2026,Texas,TX,State Senate,18,general,Erica Gillum,Democratic,165779,45.74,False,False
+2026,Texas,TX,State Senate,19,general,Roland Gutierrez,Democratic,180241,64.01,True,True
+2026,Texas,TX,State Senate,19,general,Marcus Cardenas,Republican,101350,35.99,False,False
+2026,Texas,TX,State Senate,21,general,Judith Zaffirini,Democratic,188564,69.07,True,True
+2026,Texas,TX,State Senate,21,general,Julie Dahlberg,Republican,84428,30.93,False,False
+2026,Texas,TX,State Senate,22,special general,David Cook,Republican,186639,56.17,True,False
+2026,Texas,TX,State Senate,22,special general,Amy Martinez-Salas,Democratic,145665,43.83,False,False
+2026,Texas,TX,State Senate,22,general,David Cook,Republican,186747,55.96,True,False
+2026,Texas,TX,State Senate,22,general,Amy Martinez-Salas,Democratic,146974,44.04,False,False
+2026,Texas,TX,State Senate,24,general,Pete Flores,Republican,193373,56.68,True,True
+2026,Texas,TX,State Senate,24,general,Joe Herrera,Democratic,147807,43.32,False,False
+2026,Texas,TX,State Senate,26,general,José Menéndez,Democratic,181417,84.1,True,True
+2026,Texas,TX,State Senate,26,general,Julián Villarreal,Green,34310,15.9,False,False
+2026,Texas,TX,State Senate,28,general,Charles Perry,Republican,193660,69.68,True,True
+2026,Texas,TX,State Senate,28,general,Riley Rodriquez,Democratic,84273,30.32,False,False
+2026,Texas,TX,State Senate,31,general,Kevin Sparks,Republican,163900,73.11,True,True
+2026,Texas,TX,State Senate,31,general,John Betancourt,Democratic,60289,26.89,False,False
 2026,Utah,UT,State Senate,1,general,Scott Sandall,Republican,24524.0,65.8,True,True
 2026,Utah,UT,State Senate,1,general,Claudia Bigler,Democratic,9570.0,25.7,False,False
 2026,Utah,UT,State Senate,1,general,Julie Quinlan,Forward,3163.0,8.5,False,False
