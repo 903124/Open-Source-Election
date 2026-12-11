@@ -3211,7 +3211,7 @@ year,state,state_code,office,candidate,party,percentage,winner,incumbent
 2026,Hawaii,HI,governor,Josh Green,Democratic,72.6,True,True
 2026,Hawaii,HI,governor,Gary Cordery,Republican,27.4,False,False
 2026,Idaho,ID,governor,Brad Little,Republican,56.9,True,True
-2026,Idaho,ID,governor,Terri Pickens,Democratic,32.2,False,False
+2026,Idaho,ID,governor,Terri Pickens,Democratic,32.3,False,False
 2026,Idaho,ID,governor,John Stegner,Independent,7.6,False,False
 2026,Illinois,IL,governor,JB Pritzker,Democratic,60.8,True,True
 2026,Illinois,IL,governor,Darren Bailey,Republican,35.8,False,False
@@ -3223,8 +3223,8 @@ year,state,state_code,office,candidate,party,percentage,winner,incumbent
 2026,Maine,ME,governor,Hannah Pingree,Democratic,54.2,True,False
 2026,Maine,ME,governor,Robert B. Charles,Republican,37.7,False,False
 2026,Maine,ME,governor,Rick Bennett,Independent,8.1,False,False
-2026,Maryland,MD,governor,Wes Moore,Democratic,65.5,True,True
-2026,Maryland,MD,governor,Dan Cox,Republican,30.4,False,False
+2026,Maryland,MD,governor,Wes Moore,Democratic,65.4,True,True
+2026,Maryland,MD,governor,Dan Cox,Republican,30.3,False,False
 2026,Massachusetts,MA,governor,Maura Healey,Democratic,62.3,True,True
 2026,Massachusetts,MA,governor,Mike Minogue,Republican,34.3,False,False
 2026,Massachusetts,MA,governor,Andrea C. James,Independent,3.3,False,False
@@ -3235,8 +3235,8 @@ year,state,state_code,office,candidate,party,percentage,winner,incumbent
 2026,Minnesota,MN,governor,Steven Young,Green,1.8,False,False
 2026,Nebraska,NE,governor,Jim Pillen,Republican,50.2,True,True
 2026,Nebraska,NE,governor,Lynne Walz,Democratic,42.7,False,False
-2026,Nevada,NV,governor,Aaron Ford,Democratic,51.6,True,False
-2026,Nevada,NV,governor,Joe Lombardo,Republican,44.0,False,True
+2026,Nevada,NV,governor,Aaron Ford,Democratic,51.7,True,False
+2026,Nevada,NV,governor,Joe Lombardo,Republican,43.9,False,True
 2026,Nevada,NV,governor,Danielle Ford,Independent,2.9,False,False
 2026,Nevada,NV,governor,None of These Candidates,None,1.5,False,False
 2026,New Hampshire,NH,governor,Kelly Ayotte,Republican,51.4,True,True
@@ -3244,15 +3244,15 @@ year,state,state_code,office,candidate,party,percentage,winner,incumbent
 2026,New Hampshire,NH,governor,Stephen Villee,Libertarian,1.5,False,False
 2026,New Mexico,NM,governor,Deb Haaland,Democratic,57.4,True,False
 2026,New Mexico,NM,governor,Gregg Hull,Republican,42.6,False,False
-2026,New York,NY,governor,Kathy Hochul,Democratic,59.8,True,True
-2026,New York,NY,governor,Bruce Blakeman,Republican,40.0,False,False
-2026,Ohio,OH,governor,Amy Acton,Democratic,52.5,True,False
-2026,Ohio,OH,governor,Vivek Ramaswamy,Republican,44.2,False,False
+2026,New York,NY,governor,Kathy Hochul,Democratic,60.2,True,True
+2026,New York,NY,governor,Bruce Blakeman,Republican,39.6,False,False
+2026,Ohio,OH,governor,Amy Acton,Democratic,52.6,True,False
+2026,Ohio,OH,governor,Vivek Ramaswamy,Republican,44.1,False,False
 2026,Ohio,OH,governor,Donald Kissick,Libertarian,3.3,False,False
 2026,Oklahoma,OK,governor,Mike Mazzei,Republican,51.9,True,False
 2026,Oklahoma,OK,governor,Cyndi Munson,Democratic,45.9,False,False
-2026,Oregon,OR,governor,Tina Kotek,Democratic,53.2,True,True
-2026,Oregon,OR,governor,Christine Drazan,Republican,43.8,False,False
+2026,Oregon,OR,governor,Tina Kotek,Democratic,53.3,True,True
+2026,Oregon,OR,governor,Christine Drazan,Republican,43.6,False,False
 2026,Oregon,OR,governor,Brett Smith,Green,2.9,False,False
 2026,Pennsylvania,PA,governor,Josh Shapiro,Democratic,60.6,True,True
 2026,Pennsylvania,PA,governor,Stacy Garrity,Republican,38.1,False,False
@@ -3268,12 +3268,12 @@ year,state,state_code,office,candidate,party,percentage,winner,incumbent
 2026,Tennessee,TN,governor,Jerri Green,Democratic,43.0,False,False
 2026,Tennessee,TN,governor,David Hatley,Independent,9.3,False,False
 2026,Texas,TX,governor,Gina Hinojosa,Democratic,52.8,True,False
-2026,Texas,TX,governor,Greg Abbott,Republican,45.7,False,True
+2026,Texas,TX,governor,Greg Abbott,Republican,45.6,False,True
 2026,Texas,TX,governor,Pat Dixon,Libertarian,1.5,False,False
 2026,Vermont,VT,governor,Phil Scott,Republican,52.4,True,True
 2026,Vermont,VT,governor,Amanda Janoo,Democratic,45.8,False,False
-2026,Wisconsin,WI,governor,David Crowley,Democratic,54.0,True,False
-2026,Wisconsin,WI,governor,Tom Tiffany,Republican,46.0,False,False
+2026,Wisconsin,WI,governor,David Crowley,Democratic,53.9,True,False
+2026,Wisconsin,WI,governor,Tom Tiffany,Republican,45.9,False,False
 2026,Wyoming,WY,governor,Eric Barlow,Republican,68.1,True,False
 2026,Wyoming,WY,governor,Rebecca Bextel,Constitution,16.7,False,False
 2026,Wyoming,WY,governor,Kenneth Casner,Democratic,14.6,False,False
