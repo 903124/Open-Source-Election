@@ -344,7 +344,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,California,CA,State House,2,general,Michael Greer,Republican,59581,28.7,False,False
 2026,California,CA,State House,3,general,Dom Belza,Republican,81439,56.2,True,False
 2026,California,CA,State House,3,general,"James ""Jamie"" Johansson",Republican,63487,43.8,False,False
-2026,California,CA,State House,4,general,Cecilia Aguiar-Curry,Democratic,136006,100.0,True,True
+2026,California,CA,State House,4,general,Cecilia Aguiar-Curry,Democratic,136008,100.0,True,True
 2026,California,CA,State House,5,general,Joe Patterson,Republican,139502,56.9,True,True
 2026,California,CA,State House,5,general,Neva Parker,Democratic,105553,43.1,False,False
 2026,California,CA,State House,6,general,Maggy Krell,Democratic,127322,83.4,True,True
@@ -432,8 +432,8 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,California,CA,State House,48,general,Dan Tran,Republican,43193,30.0,False,False
 2026,California,CA,State House,49,general,Mike Fong,Democratic,90008,70.2,True,True
 2026,California,CA,State House,49,general,Long David Liu,Republican,38252,29.8,False,False
-2026,California,CA,State House,50,general,Robert Garcia,Democratic,91059,67.5,True,True
-2026,California,CA,State House,50,general,Victoria Viveros Mageno,Republican,43741,32.5,False,False
+2026,California,CA,State House,50,general,Robert Garcia,Democratic,91059,67.6,True,True
+2026,California,CA,State House,50,general,Victoria Viveros Mageno,Republican,43741,32.4,False,False
 2026,California,CA,State House,51,general,Rick Zbur,Democratic,93747,59.6,True,True
 2026,California,CA,State House,51,general,Colin Hernandez,Democratic,63630,40.4,False,False
 2026,California,CA,State House,52,general,Jessica Caloza,Democratic,140517,87.5,True,True
@@ -460,8 +460,8 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,California,CA,State House,62,general,Paul Irving Jones,Republican,25934,21.9,False,False
 2026,California,CA,State House,63,general,Natasha Johnson,Republican,92683,55.8,True,True
 2026,California,CA,State House,63,general,Kevin Akin,Freedom,73477,44.2,False,False
-2026,California,CA,State House,64,general,Blanca Pacheco,Democratic,105977,72.3,True,True
-2026,California,CA,State House,64,general,Raul Ortiz Jr.,Republican,40706,27.7,False,False
+2026,California,CA,State House,64,general,Blanca Pacheco,Democratic,105977,72.2,True,True
+2026,California,CA,State House,64,general,Raul Ortiz Jr.,Republican,40706,27.8,False,False
 2026,California,CA,State House,65,general,Ayanna Davis,Democratic,96570,82.3,True,False
 2026,California,CA,State House,65,general,Lydia Gutiérrez,Republican,20814,17.7,False,False
 2026,California,CA,State House,66,general,Paul Seo,Democratic,98617,59.9,True,False
@@ -773,35 +773,51 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Delaware,DE,State House,34,general,Annie Norman,Democratic,,,True,False
 2026,Delaware,DE,State House,38,general,Cylie Carie,Republican,,,True,False
 2026,Delaware,DE,State House,41,general,},Republican,,,True,False
-2026,Florida,FL,State House,3,special general,Nathan Boyles,Republican,8176,67.05,True,False
-2026,Florida,FL,State House,3,special general,Dondre Wise,Democratic,4017,32.95,False,False
-2026,Florida,FL,State House,32,special general,Brian Hodgers,Republican,14999,55.3,True,False
-2026,Florida,FL,State House,32,special general,Juan Hinojosa,Democratic,12122,44.7,False,False
-2026,Florida,FL,State House,40,special general,RaShon Young,Democratic,7330,75.06,True,False
-2026,Florida,FL,State House,40,special general,Tuan Le,Republican,2435,24.94,False,False
-2026,Florida,FL,State House,87,special general,Emily Gregory,Democratic,17113,51.2,True,False
-2026,Florida,FL,State House,87,special general,Jon Maples,Republican,16316,48.8,False,False
-2026,Florida,FL,State House,90,special general,Rob Long,Democratic,9558,63.18,True,False
-2026,Florida,FL,State House,90,special general,Maria Zack,Republican,5425,35.86,False,False
-2026,Florida,FL,State House,90,special general,Karen Ching Hsien Yeh Ho,Independent,146,0.97,False,False
-2026,Florida,FL,State House,1,general,Michelle Salzman,Republican,,,True,False
-2026,Florida,FL,State House,2,general,Jon Fay,Republican,,,True,False
-2026,Florida,FL,State House,4,general,Patt Maney,Republican,,,True,False
-2026,Florida,FL,State House,5,general,Shane Abbott,Republican,,,True,False
-2026,Florida,FL,State House,6,general,Tricia Berry,Republican,,,True,False
-2026,Florida,FL,State House,7,general,Jason Shoaf,Republican,,,True,False
-2026,Florida,FL,State House,8,general,Gallop Franklin,Democratic,,,True,False
-2026,Florida,FL,State House,9,general,Allison Tant,Democratic,,,True,False
-2026,Florida,FL,State House,10,general,Marshall Rawson,Republican,,,True,False
-2026,Florida,FL,State House,11,general,Sam Garrison,Republican,,,True,False
-2026,Florida,FL,State House,12,general,Terrance Freeman,Republican,,,True,False
+2026,Florida,FL,State House,3,special general,Nathan Boyles,Republican,8176.0,67.05,True,False
+2026,Florida,FL,State House,3,special general,Dondre Wise,Democratic,4017.0,32.95,False,False
+2026,Florida,FL,State House,32,special general,Brian Hodgers,Republican,14999.0,55.3,True,False
+2026,Florida,FL,State House,32,special general,Juan Hinojosa,Democratic,12122.0,44.7,False,False
+2026,Florida,FL,State House,40,special general,RaShon Young,Democratic,7330.0,75.06,True,False
+2026,Florida,FL,State House,40,special general,Tuan Le,Republican,2435.0,24.94,False,False
+2026,Florida,FL,State House,87,special general,Emily Gregory,Democratic,17113.0,51.2,True,False
+2026,Florida,FL,State House,87,special general,Jon Maples,Republican,16316.0,48.8,False,False
+2026,Florida,FL,State House,90,special general,Rob Long,Democratic,9558.0,63.18,True,False
+2026,Florida,FL,State House,90,special general,Maria Zack,Republican,5425.0,35.86,False,False
+2026,Florida,FL,State House,90,special general,Karen Ching Hsien Yeh Ho,Independent,146.0,0.97,False,False
+2026,Florida,FL,State House,1,general,Michelle Salzman,Republican,38034.0,59.6,True,True
+2026,Florida,FL,State House,1,general,Francesca Yabraian,Democratic,25831.0,40.4,False,False
+2026,Florida,FL,State House,2,general,Jon Fay,Republican,38777.0,56.6,True,False
+2026,Florida,FL,State House,2,general,Johnny Thompson,Democratic,29701.0,43.4,False,False
+2026,Florida,FL,State House,3,general,Nathan Boyles,Republican,49703.0,72.9,True,True
+2026,Florida,FL,State House,3,general,Ingrid Wadsworth,Democratic,18507.0,27.1,False,False
+2026,Florida,FL,State House,4,general,Patt Maney,Republican,43569.0,67.9,True,True
+2026,Florida,FL,State House,4,general,John Emerling,Democratic,20638.0,32.1,False,False
+2026,Florida,FL,State House,5,general,Shane Abbott,Republican,53990.0,77.5,True,True
+2026,Florida,FL,State House,5,general,Alex Finney,Democratic,15649.0,22.5,False,False
+2026,Florida,FL,State House,6,general,Tricia Berry,Republican,48372.0,69.7,True,False
+2026,Florida,FL,State House,6,general,Stephanie Leonard,Democratic,21063.0,30.3,False,False
+2026,Florida,FL,State House,7,general,Jason Shoaf,Republican,,,True,True
+2026,Florida,FL,State House,8,general,Gallop Franklin,Democratic,,,True,True
+2026,Florida,FL,State House,9,general,Allison Tant,Democratic,57127.0,63.5,True,True
+2026,Florida,FL,State House,9,general,Tracy Robinson,Republican,32857.0,36.5,False,False
+2026,Florida,FL,State House,10,general,Marshall Rawson,Republican,43867.0,68.1,True,False
+2026,Florida,FL,State House,10,general,Merrillee Malwitz-Jipson,Democratic,20526.0,31.9,False,False
+2026,Florida,FL,State House,10,general,James Batley,Write-in,1.0,0.0,False,False
+2026,Florida,FL,State House,11,general,Sam Garrison,Republican,,,True,True
+2026,Florida,FL,State House,12,general,Terrance Freeman,Republican,32870.0,51.7,True,False
+2026,Florida,FL,State House,12,general,Benjamin Sandlin,Democratic,30697.0,48.3,False,False
 2026,Florida,FL,State House,13,general,Audrey Gibson,Democratic,,,True,False
-2026,Florida,FL,State House,14,general,Kimberly Daniels,Democratic,,,True,False
-2026,Florida,FL,State House,15,general,Dean Black,Republican,,,True,False
-2026,Florida,FL,State House,16,general,Kiyan Michael,Republican,,,True,False
-2026,Florida,FL,State House,17,general,Jessica Baker,Republican,,,True,False
-2026,Florida,FL,State House,18,general,Kim Kendall,Republican,,,True,False
-2026,Florida,FL,State House,19,general,Sam Greco,Republican,,,True,False
+2026,Florida,FL,State House,14,general,Kimberly Daniels,Democratic,,,True,True
+2026,Florida,FL,State House,15,general,Dean Black,Republican,54684.0,61.6,True,True
+2026,Florida,FL,State House,15,general,Chadd Charland,Independent,33964.0,38.3,False,False
+2026,Florida,FL,State House,15,general,Lloyd Caulker,Write-in,79.0,0.1,False,False
+2026,Florida,FL,State House,16,general,Kiyan Michael,Republican,,,True,True
+2026,Florida,FL,State House,17,general,Jessica Baker,Republican,34947.0,50.7,True,True
+2026,Florida,FL,State House,17,general,Jacob Guerrero,Democratic,34000.0,49.3,False,False
+2026,Florida,FL,State House,18,general,Kim Kendall,Republican,69240.0,65.1,True,True
+2026,Florida,FL,State House,18,general,Art Stresing,Democratic,37070.0,34.9,False,False
+2026,Florida,FL,State House,19,general,Sam Greco,Republican,54291.0,58.5,True,True
+2026,Florida,FL,State House,19,general,Suzanna Pavelle,Democratic,38435.0,41.5,False,False
 2026,Florida,FL,State House,20,general,Judson Sapp,Republican,,,True,False
 2026,Florida,FL,State House,21,general,Jacquelyn Randall,Democratic,,,True,False
 2026,Florida,FL,State House,22,general,Amy Trask,Democratic,,,True,False
@@ -4386,212 +4402,214 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,North Dakota,ND,State House,41,general,Dem–NPL,Republican,,,True,False
 2026,North Dakota,ND,State House,43,general,Dem–NPL,,,,True,False
 2026,North Dakota,ND,State House,47,general,Jon Lee,Republican,,,True,False
-2026,Ohio,OH,State House,1,general,Dontavius Jarrells,Democratic,34676.0,84.98,True,True
-2026,Ohio,OH,State House,1,general,Joel Greff,Republican,6130.0,15.02,False,False
-2026,Ohio,OH,State House,2,general,Charity Martin King,Democratic,32015.0,100.0,True,False
-2026,Ohio,OH,State House,3,general,Ismail Mohamed,Democratic,29582.0,84.06,True,True
-2026,Ohio,OH,State House,3,general,Bernadine Kent,Republican,5574.0,15.84,False,False
-2026,Ohio,OH,State House,3,general,Elegant Afriyie (write-in),,35.0,0.1,False,False
-2026,Ohio,OH,State House,4,general,Beryl Piccolantonio,Democratic,43696.0,100.0,True,True
-2026,Ohio,OH,State House,5,general,Meredith Lawson-Rowe,Democratic,29226.0,68.42,True,True
-2026,Ohio,OH,State House,5,general,Richard Cole,Republican,13467.0,31.53,False,False
-2026,Ohio,OH,State House,5,general,Eboney C. Eldridge (write-in),,20.0,0.05,False,False
-2026,Ohio,OH,State House,6,general,Christine Cockley,Democratic,23255.0,67.03,True,True
-2026,Ohio,OH,State House,6,general,Matthew Jackson,Republican,11437.0,32.97,False,False
-2026,Ohio,OH,State House,7,general,Ukeme Awakessian Jetter,Democratic,37155.0,70.13,True,False
-2026,Ohio,OH,State House,7,general,William Mercier,Republican,12779.0,24.12,False,False
-2026,Ohio,OH,State House,7,general,Cameron Koffel,,3043.0,5.74,False,False
-2026,Ohio,OH,State House,8,general,Anita Somani,Democratic,36279.0,71.0,True,True
-2026,Ohio,OH,State House,8,general,Kelly Hunter-Kalagidis,Republican,14818.0,29.0,False,False
-2026,Ohio,OH,State House,9,general,Munira Abdullahi,Democratic,29566.0,73.11,True,True
-2026,Ohio,OH,State House,9,general,Bruce Euans,Republican,10876.0,26.89,False,False
-2026,Ohio,OH,State House,10,general,Mark Sigrist,Democratic,26863.0,59.59,True,True
-2026,Ohio,OH,State House,10,general,Denise D'Angelo,Republican,18220.0,40.41,False,False
-2026,Ohio,OH,State House,11,general,Crystal Lett,Democratic,36221.0,62.41,True,True
-2026,Ohio,OH,State House,11,general,Shawn Kaeser,Republican,21812.0,37.59,False,False
-2026,Ohio,OH,State House,12,general,Brian Stewart,Republican,29429.0,66.48,True,True
-2026,Ohio,OH,State House,12,general,Lee Yarsky,Democratic,14836.0,33.52,False,False
-2026,Ohio,OH,State House,13,general,Tristan Rader,Democratic,33910.0,83.79,True,True
-2026,Ohio,OH,State House,13,general,Billy Fronimo,Republican,6560.0,16.21,False,False
-2026,Ohio,OH,State House,14,general,Sean Brennan,Democratic,25883.0,65.88,True,True
-2026,Ohio,OH,State House,14,general,David J. Morgan,Republican,13404.0,34.12,False,False
-2026,Ohio,OH,State House,15,general,Chris Glassburn,Democratic,26637.0,61.23,True,True
-2026,Ohio,OH,State House,15,general,Daniel Conway,Republican,16866.0,38.77,False,False
-2026,Ohio,OH,State House,16,general,Scott DiMauro,Democratic,35620.0,64.28,True,False
-2026,Ohio,OH,State House,16,general,Sophia Tjotjos,Republican,19795.0,35.72,False,False
-2026,Ohio,OH,State House,17,general,Megan Coy,Democratic,29183.0,52.26,True,False
-2026,Ohio,OH,State House,17,general,Mike Dovilla,Republican,26658.0,47.74,False,True
-2026,Ohio,OH,State House,18,general,Davida Russell,Democratic,47349.0,91.16,True,False
-2026,Ohio,OH,State House,18,general,Maureen Lynn,Republican,4592.0,8.84,False,False
-2026,Ohio,OH,State House,19,general,Nicole Sigurdson,Democratic,35247.0,61.59,True,False
-2026,Ohio,OH,State House,19,general,Ed Hargate,Republican,21984.0,38.41,False,False
-2026,Ohio,OH,State House,20,general,Eugene Miller,Democratic,24376.0,100.0,True,False
-2026,Ohio,OH,State House,21,general,Eric Synenberg,Democratic,40512.0,,True,True
-2026,Ohio,OH,State House,21,general,Tina Barhams,Republican,7857.0,16.24,False,False
-2026,Ohio,OH,State House,22,general,Darnell Brewer,Democratic,32136.0,100.0,True,True
-2026,Ohio,OH,State House,23,general,Dan Troy,Democratic,32731.0,58.08,True,True
-2026,Ohio,OH,State House,23,general,Julie Belich,Republican,23623.0,41.92,False,False
-2026,Ohio,OH,State House,24,general,Dani Isaacsohn,Democratic,26722.0,100.0,True,True
-2026,Ohio,OH,State House,25,general,Cecil Thomas,Democratic,32046.0,100.0,True,True
-2026,Ohio,OH,State House,26,general,Ashley Bryant Bailey,Democratic,40963.0,74.52,True,True
-2026,Ohio,OH,State House,26,general,Tom Brinkman,Republican,14003.0,25.48,False,False
-2026,Ohio,OH,State House,27,general,Rachel Baker,Democratic,37626.0,,True,True
-2026,Ohio,OH,State House,27,general,Nancy Aichholz,Republican,24794.0,39.72,False,False
-2026,Ohio,OH,State House,28,general,Karen Brownlee,Democratic,34166.0,60.9,True,True
-2026,Ohio,OH,State House,28,general,Jill Cole,Republican,21937.0,39.1,False,False
-2026,Ohio,OH,State House,29,general,Jonathan Bradner,Democratic,24476.0,50.39,True,False
-2026,Ohio,OH,State House,29,general,Cindy Abrams,Republican,24095.0,49.61,False,True
-2026,Ohio,OH,State House,30,general,Mike Odioso,Republican,32935.0,63.04,True,True
-2026,Ohio,OH,State House,30,general,Caleb Price,Democratic,19306.0,36.96,False,False
-2026,Ohio,OH,State House,31,general,J. Noah Spinner,Democratic,31919.0,57.2,True,False
-2026,Ohio,OH,State House,31,general,Mike Kahoe,Republican,23881.0,42.8,False,False
-2026,Ohio,OH,State House,32,general,Jack Daniels,Republican,23277.0,52.12,True,True
-2026,Ohio,OH,State House,32,general,Djordjije Popovic,Democratic,21381.0,47.88,False,False
-2026,Ohio,OH,State House,33,general,Veronica Sims,Democratic,32064.0,80.12,True,True
-2026,Ohio,OH,State House,33,general,Napoleon Rodgers Jr.,Republican,7957.0,19.88,False,False
-2026,Ohio,OH,State House,34,general,Derrick Hall,Democratic,33012.0,61.26,True,True
-2026,Ohio,OH,State House,34,general,Craig Shubert,Republican,20875.0,38.74,False,False
-2026,Ohio,OH,State House,35,general,Samantha Salamon,Democratic,34798.0,55.79,True,False
-2026,Ohio,OH,State House,35,general,Vik Sandhu,Republican,27573.0,44.21,False,False
-2026,Ohio,OH,State House,36,general,Rose Lounsbury,Democratic,26535.0,55.72,True,False
-2026,Ohio,OH,State House,36,general,Andrea White,Republican,19964.0,41.92,False,True
-2026,Ohio,OH,State House,36,general,Chuck Horn,,1121.0,2.35,False,False
-2026,Ohio,OH,State House,37,general,Tom Herner,Democratic,27018.0,50.22,True,False
-2026,Ohio,OH,State House,37,general,Tom Young,Republican,26782.0,49.78,False,True
-2026,Ohio,OH,State House,38,general,Desiree Tims,Democratic,31783.0,100.0,True,True
-2026,Ohio,OH,State House,39,general,Daquan Neal,Democratic,23444.0,51.99,True,False
-2026,Ohio,OH,State House,39,general,Mark Campbell,Republican,21648.0,48.01,False,False
-2026,Ohio,OH,State House,40,general,Rodney Creech,Republican,30126.0,65.35,True,True
-2026,Ohio,OH,State House,40,general,Timothy Hornbacker,Democratic,13693.0,29.7,False,False
-2026,Ohio,OH,State House,40,general,Joshua Umbaugh,Libertarian,2283.0,4.95,False,False
-2026,Ohio,OH,State House,41,general,Erika White,Democratic,28446.0,66.4,True,True
-2026,Ohio,OH,State House,41,general,Ian Chamberlin,Republican,14397.0,33.6,False,False
-2026,Ohio,OH,State House,42,general,Elgin Rogers Jr.,Democratic,21622.0,71.4,True,True
-2026,Ohio,OH,State House,42,general,Robert McMahon,Republican,8662.0,28.6,False,False
-2026,Ohio,OH,State House,43,general,Michele Grim,Democratic,24657.0,66.25,True,True
-2026,Ohio,OH,State House,43,general,David Karmol,Republican,11333.0,30.45,False,False
-2026,Ohio,OH,State House,43,general,Zach Hall,Libertarian,1228.0,3.3,False,False
-2026,Ohio,OH,State House,44,general,David Fournier,Democratic,27363.0,48.21,True,False
-2026,Ohio,OH,State House,44,general,Edward Schimmel,Republican,27051.0,47.66,False,False
-2026,Ohio,OH,State House,44,general,Lyndsey Stough,,2343.0,4.13,False,False
-2026,Ohio,OH,State House,45,general,Jennifer Gross,Republican,29475.0,55.72,True,True
-2026,Ohio,OH,State House,45,general,Jayson Rasheed,Democratic,23423.0,44.28,False,False
-2026,Ohio,OH,State House,46,general,Thomas Hall,Republican,27396.0,58.34,True,True
-2026,Ohio,OH,State House,46,general,Benjamin McCall,Democratic,19565.0,41.66,False,False
-2026,Ohio,OH,State House,47,general,Diane Mullins,Republican,20723.0,52.19,True,True
-2026,Ohio,OH,State House,47,general,Jordan Haire,Democratic,17707.0,44.6,False,False
-2026,Ohio,OH,State House,47,general,Justin Purviance,Libertarian,1275.0,3.21,False,False
-2026,Ohio,OH,State House,48,general,Christina Hagan,Republican,30745.0,57.19,True,False
-2026,Ohio,OH,State House,48,general,Nick Morris,Democratic,23014.0,42.81,False,False
-2026,Ohio,OH,State House,49,general,Krista Allison,Democratic,21936.0,55.13,True,False
-2026,Ohio,OH,State House,49,general,Jim Thomas,Republican,17851.0,44.87,False,True
-2026,Ohio,OH,State House,50,general,Matthew Kishman,Republican,25743.0,58.82,True,True
-2026,Ohio,OH,State House,50,general,Rylan Finzer,Democratic,18022.0,41.18,False,False
-2026,Ohio,OH,State House,51,general,Jodi Salvo,Republican,26278.0,65.25,True,True
-2026,Ohio,OH,State House,51,general,Amanda Fontana,Democratic,13993.0,34.75,False,False
-2026,Ohio,OH,State House,52,general,Mike Baker,Democratic,28681.0,54.97,True,False
-2026,Ohio,OH,State House,52,general,Cliff Winkel,Republican,23491.0,45.03,False,False
-2026,Ohio,OH,State House,53,general,Matt Lundy,Democratic,27490.0,60.72,True,False
-2026,Ohio,OH,State House,53,general,Bradley Lacko,Republican,17783.0,39.28,False,False
-2026,Ohio,OH,State House,54,general,Kellie Deeter,Republican,29461.0,59.83,True,True
-2026,Ohio,OH,State House,54,general,Brenda Buchanan,Democratic,19781.0,40.17,False,False
-2026,Ohio,OH,State House,55,general,Michelle Teska,Republican,38255.0,64.85,True,True
-2026,Ohio,OH,State House,55,general,Paul Kurtz,Democratic,18982.0,32.18,False,False
-2026,Ohio,OH,State House,55,general,Philip Pirdy,Libertarian,1757.0,2.98,False,False
-2026,Ohio,OH,State House,56,general,Adam Mathews,Republican,29719.0,55.05,True,True
-2026,Ohio,OH,State House,56,general,Laalitya Acharya,Democratic,24268.0,44.95,False,False
-2026,Ohio,OH,State House,57,general,Jesse Styles,Republican,29908.0,52.61,True,False
-2026,Ohio,OH,State House,57,general,Rick Walker,Democratic,23677.0,41.65,False,False
-2026,Ohio,OH,State House,57,general,Belinda Grassi,,3264.0,5.74,False,False
-2026,Ohio,OH,State House,58,general,John Boccieri,Democratic,26077.0,63.7,True,False
-2026,Ohio,OH,State House,58,general,Heather Fronk,Republican,14863.0,36.3,False,False
-2026,Ohio,OH,State House,59,general,Tex Fischer,Republican,28170.0,55.58,True,True
-2026,Ohio,OH,State House,59,general,Wayne Penny Jr.,Democratic,22516.0,44.42,False,False
-2026,Ohio,OH,State House,60,general,Shelby Kimball,Democratic,32904.0,52.21,True,False
-2026,Ohio,OH,State House,60,general,Brian Lorenz,Republican,30118.0,47.79,False,True
-2026,Ohio,OH,State House,61,general,Shawn Stevens,Republican,35106.0,55.56,True,False
-2026,Ohio,OH,State House,61,general,Vince McGrail,Democratic,28080.0,44.44,False,False
-2026,Ohio,OH,State House,62,general,Jean Schmidt,Republican,28980.0,52.73,True,True
-2026,Ohio,OH,State House,62,general,Ian Schwartz,Democratic,22397.0,40.75,False,False
-2026,Ohio,OH,State House,62,general,Ron Grethel,Libertarian,3581.0,6.52,False,False
-2026,Ohio,OH,State House,63,general,Adam Bird,Republican,30253.0,68.3,True,True
-2026,Ohio,OH,State House,63,general,Debbie Davidson,Democratic,14040.0,31.7,False,False
-2026,Ohio,OH,State House,64,general,Nick Santucci,Republican,27108.0,100.0,True,True
-2026,Ohio,OH,State House,65,general,David Thomas,Republican,27336.0,57.2,True,True
-2026,Ohio,OH,State House,65,general,John Barbo,Democratic,20452.0,42.8,False,False
-2026,Ohio,OH,State House,66,general,Sean Hutson,Republican,,,True,False
-2026,Ohio,OH,State House,66,general,Heather Sample,Democratic,,,False,False
-2026,Ohio,OH,State House,66,general,Justin Peroli,Libertarian,,,False,False
-2026,Ohio,OH,State House,67,general,Melanie Miller,Republican,,,True,True
-2026,Ohio,OH,State House,67,general,Heather Sample,Democratic,,,False,False
-2026,Ohio,OH,State House,68,general,Thaddeus Claggett,Republican,,,True,True
-2026,Ohio,OH,State House,68,general,Mason Blankenship,Democratic,,,False,False
-2026,Ohio,OH,State House,69,general,Kevin D. Miller,Republican,,,True,True
-2026,Ohio,OH,State House,69,general,Amy Rigsby,Democratic,,,False,False
-2026,Ohio,OH,State House,70,general,Brian Lampton,Republican,,,True,True
-2026,Ohio,OH,State House,70,general,Kim McCarthy,Democratic,,,False,False
-2026,Ohio,OH,State House,71,general,Levi Dean,Republican,,,True,True
-2026,Ohio,OH,State House,71,general,Krista Magaw,Democratic,,,False,False
-2026,Ohio,OH,State House,72,general,Heidi Workman,Republican,,,True,True
-2026,Ohio,OH,State House,72,general,Jeff Clapper,Democratic,,,False,False
-2026,Ohio,OH,State House,72,general,Michael Frike,Libertarian,,,False,False
-2026,Ohio,OH,State House,73,general,Jeff LaRe,Republican,,,True,True
-2026,Ohio,OH,State House,73,general,Whittney Wood,Democratic,,,False,False
-2026,Ohio,OH,State House,74,general,Bernard Willis,Republican,,,True,True
-2026,Ohio,OH,State House,74,general,Darrell Jackson,Democratic,,,False,False
-2026,Ohio,OH,State House,75,general,Haraz Ghanbari,Republican,23528.0,49.79,False,True
-2026,Ohio,OH,State House,75,general,Richard Rettig,Democratic,23722.0,50.21,True,False
-2026,Ohio,OH,State House,76,general,Marilyn John,Republican,,,True,True
-2026,Ohio,OH,State House,76,general,Colton Stidam,Democratic,,,False,False
-2026,Ohio,OH,State House,77,general,Meredith Craig,Republican,,,True,True
-2026,Ohio,OH,State House,77,general,Brooke Dillon,Democratic,,,False,False
-2026,Ohio,OH,State House,78,general,Matt Huffman,Republican,,,True,True
-2026,Ohio,OH,State House,78,general,Jeffrey Givan,Democratic,,,False,False
-2026,Ohio,OH,State House,79,general,Monica Robb Blasdel,Republican,,,True,True
-2026,Ohio,OH,State House,79,general,Bob Guy,Democratic,,,False,False
-2026,Ohio,OH,State House,80,general,Johnathan Newman,Republican,,,True,True
-2026,Ohio,OH,State House,80,general,Katie Wagner,Democratic,,,False,False
-2026,Ohio,OH,State House,81,general,Patti Rockey,Republican,,,True,False
-2026,Ohio,OH,State House,81,general,David Swanson,Democratic,,,False,False
-2026,Ohio,OH,State House,82,general,Roy Klopfenstein,Republican,,,True,True
-2026,Ohio,OH,State House,82,general,Maddux McCray,Democratic,,,False,False
-2026,Ohio,OH,State House,82,general,Christopher Elder,Libertarian,,,False,False
-2026,Ohio,OH,State House,83,general,Ty Mathews,Republican,,,True,False
-2026,Ohio,OH,State House,83,general,Sheila Coressel,Democratic,,,False,False
-2026,Ohio,OH,State House,84,general,Angela King,Republican,,,True,False
-2026,Ohio,OH,State House,84,general,Adrienne Childrey,Democratic,,,False,False
-2026,Ohio,OH,State House,85,general,Tim Barhorst,Republican,,,True,False
-2026,Ohio,OH,State House,85,general,Victoria Maddox,Democratic,,,False,False
-2026,Ohio,OH,State House,86,general,Benjamin Weber,Republican,,,True,False
-2026,Ohio,OH,State House,86,general,Kent Halloran,Democratic,,,False,False
-2026,Ohio,OH,State House,87,general,Jeffrey McClain,Republican,,,True,False
-2026,Ohio,OH,State House,87,general,Lora Covrett,Democratic,,,False,False
-2026,Ohio,OH,State House,88,general,Gary Click,Republican,,,True,True
-2026,Ohio,OH,State House,88,general,Easton Retzke,Democratic,,,False,False
-2026,Ohio,OH,State House,88,general,Benjamin Machoukas,Libertarian,,,False,False
-2026,Ohio,OH,State House,89,general,D. J. Swearingen,Republican,,,True,True
-2026,Ohio,OH,State House,89,general,Easton Retzke,Democratic,,,False,False
-2026,Ohio,OH,State House,90,general,Justin Pizzuli,Republican,,,True,True
-2026,Ohio,OH,State House,90,general,Collin Docterman,Democratic,,,False,False
-2026,Ohio,OH,State House,91,general,Bob Peterson,Republican,,,True,True
-2026,Ohio,OH,State House,91,general,Amy Wright,Democratic,,,False,False
-2026,Ohio,OH,State House,92,general,Mark Johnson,Republican,,,True,True
-2026,Ohio,OH,State House,92,general,Sarah Seniff,Democratic,,,False,False
-2026,Ohio,OH,State House,93,general,Jason Stephens,Republican,25332.0,70.07,True,True
-2026,Ohio,OH,State House,93,general,Jessica Harper,Democratic,10822.0,29.93,False,False
-2026,Ohio,OH,State House,94,general,Kevin Ritter,Republican,25078.0,60.87,True,True
-2026,Ohio,OH,State House,94,general,Wenda Sheard,Democratic,16119.0,39.13,False,False
-2026,Ohio,OH,State House,95,general,Ty Moore,Republican,22414.0,60.27,True,True
-2026,Ohio,OH,State House,95,general,Paul Cameron,Democratic,14778.0,39.73,False,False
-2026,Ohio,OH,State House,96,general,Ron Ferguson,Republican,24985.0,65.81,True,True
-2026,Ohio,OH,State House,96,general,Charrie Foglio,Democratic,12981.0,34.19,False,False
-2026,Ohio,OH,State House,97,general,Adam Holmes,Republican,24818.0,69.19,True,True
-2026,Ohio,OH,State House,97,general,Tim Godwin,Libertarian,4514.0,12.58,False,False
-2026,Ohio,OH,State House,97,general,Kris Geis (write-in),Write-in,6538.0,18.23,False,False
-2026,Ohio,OH,State House,98,general,Mark Hiner,Republican,25155.0,70.98,True,True
-2026,Ohio,OH,State House,98,general,Scott Grund,Democratic,10283.0,29.02,False,False
-2026,Ohio,OH,State House,99,general,Sarah Fowler Arthur,Republican,28521.0,58.51,True,True
-2026,Ohio,OH,State House,99,general,Louis Murphy,Democratic,20227.0,41.49,False,False
+2026,Ohio,OH,State House,1,general,Dontavius Jarrells,Democratic,34676,84.98,True,True
+2026,Ohio,OH,State House,1,general,Joel Greff,Republican,6130,15.02,False,False
+2026,Ohio,OH,State House,2,general,Charity Martin King,Democratic,32015,100.0,True,False
+2026,Ohio,OH,State House,3,general,Ismail Mohamed,Democratic,29582,84.06,True,True
+2026,Ohio,OH,State House,3,general,Bernadine Kent,Republican,5574,15.84,False,False
+2026,Ohio,OH,State House,3,general,Elegant Afriyie (write-in),,35,0.1,False,False
+2026,Ohio,OH,State House,4,general,Beryl Piccolantonio,Democratic,43696,100.0,True,True
+2026,Ohio,OH,State House,5,general,Meredith Lawson-Rowe,Democratic,29226,68.42,True,True
+2026,Ohio,OH,State House,5,general,Richard Cole,Republican,13467,31.53,False,False
+2026,Ohio,OH,State House,5,general,Eboney C. Eldridge (write-in),,20,0.05,False,False
+2026,Ohio,OH,State House,6,general,Christine Cockley,Democratic,23255,67.03,True,True
+2026,Ohio,OH,State House,6,general,Matthew Jackson,Republican,11437,32.97,False,False
+2026,Ohio,OH,State House,7,general,Ukeme Awakessian Jetter,Democratic,37155,70.13,True,False
+2026,Ohio,OH,State House,7,general,William Mercier,Republican,12779,24.12,False,False
+2026,Ohio,OH,State House,7,general,Cameron Koffel,,3043,5.74,False,False
+2026,Ohio,OH,State House,8,general,Anita Somani,Democratic,36279,71.0,True,True
+2026,Ohio,OH,State House,8,general,Kelly Hunter-Kalagidis,Republican,14818,29.0,False,False
+2026,Ohio,OH,State House,9,general,Munira Abdullahi,Democratic,29566,73.11,True,True
+2026,Ohio,OH,State House,9,general,Bruce Euans,Republican,10876,26.89,False,False
+2026,Ohio,OH,State House,10,general,Mark Sigrist,Democratic,26863,59.59,True,True
+2026,Ohio,OH,State House,10,general,Denise D'Angelo,Republican,18220,40.41,False,False
+2026,Ohio,OH,State House,11,general,Crystal Lett,Democratic,36221,62.41,True,True
+2026,Ohio,OH,State House,11,general,Shawn Kaeser,Republican,21812,37.59,False,False
+2026,Ohio,OH,State House,12,general,Brian Stewart,Republican,29429,66.48,True,True
+2026,Ohio,OH,State House,12,general,Lee Yarsky,Democratic,14836,33.52,False,False
+2026,Ohio,OH,State House,13,general,Tristan Rader,Democratic,33910,83.79,True,True
+2026,Ohio,OH,State House,13,general,Billy Fronimo,Republican,6560,16.21,False,False
+2026,Ohio,OH,State House,14,general,Sean Brennan,Democratic,25883,65.88,True,True
+2026,Ohio,OH,State House,14,general,David J. Morgan,Republican,13404,34.12,False,False
+2026,Ohio,OH,State House,15,general,Chris Glassburn,Democratic,26637,61.23,True,True
+2026,Ohio,OH,State House,15,general,Daniel Conway,Republican,16866,38.77,False,False
+2026,Ohio,OH,State House,16,general,Scott DiMauro,Democratic,35620,64.28,True,False
+2026,Ohio,OH,State House,16,general,Sophia Tjotjos,Republican,19795,35.72,False,False
+2026,Ohio,OH,State House,17,general,Megan Coy,Democratic,29183,52.26,True,False
+2026,Ohio,OH,State House,17,general,Mike Dovilla,Republican,26658,47.74,False,True
+2026,Ohio,OH,State House,18,general,Davida Russell,Democratic,47349,91.16,True,False
+2026,Ohio,OH,State House,18,general,Maureen Lynn,Republican,4592,8.84,False,False
+2026,Ohio,OH,State House,19,general,Nicole Sigurdson,Democratic,35247,61.59,True,False
+2026,Ohio,OH,State House,19,general,Ed Hargate,Republican,21984,38.41,False,False
+2026,Ohio,OH,State House,20,general,Eugene Miller,Democratic,24376,100.0,True,False
+2026,Ohio,OH,State House,21,general,Eric Synenberg,Democratic,40512,83.76,True,True
+2026,Ohio,OH,State House,21,general,Tina Barhams,Republican,7857,16.24,False,False
+2026,Ohio,OH,State House,22,general,Darnell Brewer,Democratic,32136,100.0,True,True
+2026,Ohio,OH,State House,23,general,Dan Troy,Democratic,32731,58.08,True,True
+2026,Ohio,OH,State House,23,general,Julie Belich,Republican,23623,41.92,False,False
+2026,Ohio,OH,State House,24,general,Dani Isaacsohn,Democratic,26722,100.0,True,True
+2026,Ohio,OH,State House,25,general,Cecil Thomas,Democratic,32046,100.0,True,True
+2026,Ohio,OH,State House,26,general,Ashley Bryant Bailey,Democratic,40963,74.52,True,True
+2026,Ohio,OH,State House,26,general,Tom Brinkman,Republican,14003,25.48,False,False
+2026,Ohio,OH,State House,27,general,Rachel Baker,Democratic,37626,60.28,True,True
+2026,Ohio,OH,State House,27,general,Nancy Aichholz,Republican,24794,39.72,False,False
+2026,Ohio,OH,State House,28,general,Karen Brownlee,Democratic,34166,60.9,True,True
+2026,Ohio,OH,State House,28,general,Jill Cole,Republican,21937,39.1,False,False
+2026,Ohio,OH,State House,29,general,Jonathan Bradner,Democratic,24476,50.39,True,False
+2026,Ohio,OH,State House,29,general,Cindy Abrams,Republican,24095,49.61,False,True
+2026,Ohio,OH,State House,30,general,Mike Odioso,Republican,32935,63.04,True,True
+2026,Ohio,OH,State House,30,general,Caleb Price,Democratic,19306,36.96,False,False
+2026,Ohio,OH,State House,31,general,J. Noah Spinner,Democratic,31919,57.2,True,False
+2026,Ohio,OH,State House,31,general,Mike Kahoe,Republican,23881,42.8,False,False
+2026,Ohio,OH,State House,32,general,Jack Daniels,Republican,23277,52.12,True,True
+2026,Ohio,OH,State House,32,general,Djordjije Popovic,Democratic,21381,47.88,False,False
+2026,Ohio,OH,State House,33,general,Veronica Sims,Democratic,32064,80.12,True,True
+2026,Ohio,OH,State House,33,general,Napoleon Rodgers Jr.,Republican,7957,19.88,False,False
+2026,Ohio,OH,State House,34,general,Derrick Hall,Democratic,33012,61.26,True,True
+2026,Ohio,OH,State House,34,general,Craig Shubert,Republican,20875,38.74,False,False
+2026,Ohio,OH,State House,35,general,Samantha Salamon,Democratic,34798,55.79,True,False
+2026,Ohio,OH,State House,35,general,Vik Sandhu,Republican,27573,44.21,False,False
+2026,Ohio,OH,State House,36,general,Rose Lounsbury,Democratic,26535,55.72,True,False
+2026,Ohio,OH,State House,36,general,Andrea White,Republican,19964,41.92,False,True
+2026,Ohio,OH,State House,36,general,Chuck Horn,,1121,2.35,False,False
+2026,Ohio,OH,State House,37,general,Tom Herner,Democratic,27018,50.22,True,False
+2026,Ohio,OH,State House,37,general,Tom Young,Republican,26782,49.78,False,True
+2026,Ohio,OH,State House,38,general,Desiree Tims,Democratic,31783,100.0,True,True
+2026,Ohio,OH,State House,39,general,Daquan Neal,Democratic,23444,51.99,True,False
+2026,Ohio,OH,State House,39,general,Mark Campbell,Republican,21648,48.01,False,False
+2026,Ohio,OH,State House,40,general,Rodney Creech,Republican,30126,65.35,True,True
+2026,Ohio,OH,State House,40,general,Timothy Hornbacker,Democratic,13693,29.7,False,False
+2026,Ohio,OH,State House,40,general,Joshua Umbaugh,Libertarian,2283,4.95,False,False
+2026,Ohio,OH,State House,41,general,Erika White,Democratic,28446,66.4,True,True
+2026,Ohio,OH,State House,41,general,Ian Chamberlin,Republican,14397,33.6,False,False
+2026,Ohio,OH,State House,42,general,Elgin Rogers Jr.,Democratic,21622,71.4,True,True
+2026,Ohio,OH,State House,42,general,Robert McMahon,Republican,8662,28.6,False,False
+2026,Ohio,OH,State House,43,general,Michele Grim,Democratic,24657,66.25,True,True
+2026,Ohio,OH,State House,43,general,David Karmol,Republican,11333,30.45,False,False
+2026,Ohio,OH,State House,43,general,Zach Hall,Libertarian,1228,3.3,False,False
+2026,Ohio,OH,State House,44,general,David Fournier,Democratic,27363,48.21,True,False
+2026,Ohio,OH,State House,44,general,Edward Schimmel,Republican,27051,47.66,False,False
+2026,Ohio,OH,State House,44,general,Lyndsey Stough,,2343,4.13,False,False
+2026,Ohio,OH,State House,45,general,Jennifer Gross,Republican,29475,55.72,True,True
+2026,Ohio,OH,State House,45,general,Jayson Rasheed,Democratic,23423,44.28,False,False
+2026,Ohio,OH,State House,46,general,Thomas Hall,Republican,27396,58.34,True,True
+2026,Ohio,OH,State House,46,general,Benjamin McCall,Democratic,19565,41.66,False,False
+2026,Ohio,OH,State House,47,general,Diane Mullins,Republican,20723,52.19,True,True
+2026,Ohio,OH,State House,47,general,Jordan Haire,Democratic,17707,44.6,False,False
+2026,Ohio,OH,State House,47,general,Justin Purviance,Libertarian,1275,3.21,False,False
+2026,Ohio,OH,State House,48,general,Christina Hagan,Republican,30745,57.19,True,False
+2026,Ohio,OH,State House,48,general,Nick Morris,Democratic,23014,42.81,False,False
+2026,Ohio,OH,State House,49,general,Krista Allison,Democratic,21936,55.13,True,False
+2026,Ohio,OH,State House,49,general,Jim Thomas,Republican,17851,44.87,False,True
+2026,Ohio,OH,State House,50,general,Matthew Kishman,Republican,25743,58.82,True,True
+2026,Ohio,OH,State House,50,general,Rylan Finzer,Democratic,18022,41.18,False,False
+2026,Ohio,OH,State House,51,general,Jodi Salvo,Republican,26278,65.25,True,True
+2026,Ohio,OH,State House,51,general,Amanda Fontana,Democratic,13993,34.75,False,False
+2026,Ohio,OH,State House,52,general,Mike Baker,Democratic,28681,54.97,True,False
+2026,Ohio,OH,State House,52,general,Cliff Winkel,Republican,23491,45.03,False,False
+2026,Ohio,OH,State House,53,general,Matt Lundy,Democratic,27490,60.72,True,False
+2026,Ohio,OH,State House,53,general,Bradley Lacko,Republican,17783,39.28,False,False
+2026,Ohio,OH,State House,54,general,Kellie Deeter,Republican,29461,59.83,True,True
+2026,Ohio,OH,State House,54,general,Brenda Buchanan,Democratic,19781,40.17,False,False
+2026,Ohio,OH,State House,55,general,Michelle Teska,Republican,38255,64.85,True,True
+2026,Ohio,OH,State House,55,general,Paul Kurtz,Democratic,18982,32.18,False,False
+2026,Ohio,OH,State House,55,general,Philip Pirdy,Libertarian,1757,2.98,False,False
+2026,Ohio,OH,State House,56,general,Adam Mathews,Republican,29719,55.05,True,True
+2026,Ohio,OH,State House,56,general,Laalitya Acharya,Democratic,24268,44.95,False,False
+2026,Ohio,OH,State House,57,general,Jesse Styles,Republican,29908,52.61,True,False
+2026,Ohio,OH,State House,57,general,Rick Walker,Democratic,23677,41.65,False,False
+2026,Ohio,OH,State House,57,general,Belinda Grassi,,3264,5.74,False,False
+2026,Ohio,OH,State House,58,general,John Boccieri,Democratic,26077,63.7,True,False
+2026,Ohio,OH,State House,58,general,Heather Fronk,Republican,14863,36.3,False,False
+2026,Ohio,OH,State House,59,general,Tex Fischer,Republican,28170,55.58,True,True
+2026,Ohio,OH,State House,59,general,Wayne Penny Jr.,Democratic,22516,44.42,False,False
+2026,Ohio,OH,State House,60,general,Shelby Kimball,Democratic,32904,52.21,True,False
+2026,Ohio,OH,State House,60,general,Brian Lorenz,Republican,30118,47.79,False,True
+2026,Ohio,OH,State House,61,general,Shawn Stevens,Republican,35106,55.56,True,False
+2026,Ohio,OH,State House,61,general,Vince McGrail,Democratic,28080,44.44,False,False
+2026,Ohio,OH,State House,62,general,Jean Schmidt,Republican,28980,52.73,True,True
+2026,Ohio,OH,State House,62,general,Ian Schwartz,Democratic,22397,40.75,False,False
+2026,Ohio,OH,State House,62,general,Ron Grethel,Libertarian,3581,6.52,False,False
+2026,Ohio,OH,State House,63,general,Adam Bird,Republican,30253,68.3,True,True
+2026,Ohio,OH,State House,63,general,Debbie Davidson,Democratic,14040,31.7,False,False
+2026,Ohio,OH,State House,64,general,Nick Santucci,Republican,27108,100.0,True,True
+2026,Ohio,OH,State House,65,general,David Thomas,Republican,27336,57.2,True,True
+2026,Ohio,OH,State House,65,general,John Barbo,Democratic,20452,42.8,False,False
+2026,Ohio,OH,State House,66,general,Sean Hutson,Republican,31616,56.43,True,True
+2026,Ohio,OH,State House,66,general,Chris Nardo,Democratic,22295,39.79,False,False
+2026,Ohio,OH,State House,66,general,Justin Peroli,Libertarian,2118,3.78,False,False
+2026,Ohio,OH,State House,67,general,Melanie Miller,Republican,31176,63.94,True,True
+2026,Ohio,OH,State House,67,general,Heather Sample,Democratic,17579,36.06,False,False
+2026,Ohio,OH,State House,68,general,Thaddeus Claggett,Republican,25776,51.71,True,True
+2026,Ohio,OH,State House,68,general,Mason Blankenship,Democratic,24075,48.29,False,False
+2026,Ohio,OH,State House,69,general,Kevin D. Miller,Republican,33423,70.37,True,True
+2026,Ohio,OH,State House,69,general,Amy Rigsby,Democratic,14072,29.63,False,False
+2026,Ohio,OH,State House,70,general,Brian Lampton,Republican,29179,54.25,True,True
+2026,Ohio,OH,State House,70,general,Kim McCarthy,Democratic,24606,45.75,False,False
+2026,Ohio,OH,State House,71,general,Levi Dean,Republican,28839,63.96,True,True
+2026,Ohio,OH,State House,71,general,Krista Magaw,Democratic,16250,36.04,False,False
+2026,Ohio,OH,State House,72,general,Heidi Workman,Republican,23148,48.79,True,True
+2026,Ohio,OH,State House,72,general,Jeff Clapper,Democratic,22765,47.99,False,False
+2026,Ohio,OH,State House,72,general,Michael Fricke,Libertarian,1528,3.22,False,False
+2026,Ohio,OH,State House,73,general,Jeff LaRe,Republican,28079,52.11,True,True
+2026,Ohio,OH,State House,73,general,Whittney Wood,Democratic,25809,47.89,False,False
+2026,Ohio,OH,State House,74,general,Bernard Willis,Republican,21809,54.91,True,True
+2026,Ohio,OH,State House,74,general,Darrell Jackson,Democratic,17910,45.09,False,False
+2026,Ohio,OH,State House,75,general,Richard Rettig,Democratic,23722,50.21,True,False
+2026,Ohio,OH,State House,75,general,Haraz Ghanbari,Republican,23528,49.79,False,True
+2026,Ohio,OH,State House,76,general,Marilyn John,Republican,28976,65.44,True,True
+2026,Ohio,OH,State House,76,general,Colton Stidam,Democratic,15303,34.56,False,False
+2026,Ohio,OH,State House,77,general,Meredith Craig,Republican,27062,65.58,True,True
+2026,Ohio,OH,State House,77,general,Brooke Dillon,Democratic,14205,34.42,False,False
+2026,Ohio,OH,State House,78,general,Matt Huffman,Republican,27846,69.21,True,True
+2026,Ohio,OH,State House,78,general,Jeffrey Givan,Democratic,12389,30.79,False,False
+2026,Ohio,OH,State House,79,general,Monica Robb Blasdel,Republican,29344,70.19,True,True
+2026,Ohio,OH,State House,79,general,Bob Guy,Democratic,12464,29.81,False,False
+2026,Ohio,OH,State House,80,general,Johnathan Newman,Republican,35187,67.25,True,True
+2026,Ohio,OH,State House,80,general,Katie Wagner,Democratic,17134,32.75,False,False
+2026,Ohio,OH,State House,81,general,Patti Rockey,Republican,30185,67.89,True,False
+2026,Ohio,OH,State House,81,general,David Swanson,Democratic,14276,32.11,False,False
+2026,Ohio,OH,State House,82,general,Roy Klopfenstein,Republican,32400,72.5,True,True
+2026,Ohio,OH,State House,82,general,Maddux McCray,Democratic,10541,23.59,False,False
+2026,Ohio,OH,State House,82,general,Christopher Elder,Libertarian,1746,3.91,False,False
+2026,Ohio,OH,State House,83,general,Ty Mathews,Republican,30909,69.0,True,False
+2026,Ohio,OH,State House,83,general,Sheila Coressel,Democratic,13886,31.0,False,False
+2026,Ohio,OH,State House,84,general,Angela King,Republican,37226,80.38,True,False
+2026,Ohio,OH,State House,84,general,Adrienne Childrey,Democratic,9088,19.62,False,False
+2026,Ohio,OH,State House,85,general,Tim Barhorst,Republican,34263,74.97,True,False
+2026,Ohio,OH,State House,85,general,Victoria Maddox,Democratic,11442,25.03,False,False
+2026,Ohio,OH,State House,86,general,Benjamin Weber,Republican,26744,59.17,True,False
+2026,Ohio,OH,State House,86,general,Kent Halloran,Democratic,18456,40.83,False,False
+2026,Ohio,OH,State House,87,general,Jeffrey McClain,Republican,30329,69.71,True,False
+2026,Ohio,OH,State House,87,general,Lora Covrett,Democratic,11111,25.54,False,False
+2026,Ohio,OH,State House,87,general,Craig Swartz,,2058,4.73,False,False
+2026,Ohio,OH,State House,87,general,Greg White (write-in),,12,0.03,False,False
+2026,Ohio,OH,State House,88,general,Gary Click,Republican,24168,58.47,True,True
+2026,Ohio,OH,State House,88,general,Aaron Jones,Democratic,17165,41.53,False,False
+2026,Ohio,OH,State House,89,general,Caleb Stidham,Republican,27823,56.16,True,False
+2026,Ohio,OH,State House,89,general,Easton Retzke,Democratic,21521,43.44,False,False
+2026,Ohio,OH,State House,89,general,Steve Kraus (write-in),,195,0.39,False,False
+2026,Ohio,OH,State House,90,general,Justin Pizzuli,Republican,25294,70.43,True,True
+2026,Ohio,OH,State House,90,general,Collin Docterman,Democratic,10622,29.57,False,False
+2026,Ohio,OH,State House,91,general,Bob Peterson,Republican,26466,72.11,True,True
+2026,Ohio,OH,State House,91,general,Amy Wright,Democratic,10238,27.89,False,False
+2026,Ohio,OH,State House,92,general,Mark Johnson,Republican,24256,64.17,True,True
+2026,Ohio,OH,State House,92,general,Sarah Senff,Democratic,13544,35.83,False,False
+2026,Ohio,OH,State House,93,general,Jason Stephens,Republican,25662,69.97,True,True
+2026,Ohio,OH,State House,93,general,Jessica Harper,Democratic,11012,30.03,False,False
+2026,Ohio,OH,State House,94,general,Kevin Ritter,Republican,25445,60.83,True,True
+2026,Ohio,OH,State House,94,general,Wenda Sheard,Democratic,16384,39.17,False,False
+2026,Ohio,OH,State House,95,general,Ty Moore,Republican,22656,59.39,True,True
+2026,Ohio,OH,State House,95,general,Paul Cameron,Democratic,15491,40.61,False,False
+2026,Ohio,OH,State House,96,general,Ron Ferguson,Republican,25209,65.78,True,True
+2026,Ohio,OH,State House,96,general,Charrie Foglio,Democratic,13116,34.22,False,False
+2026,Ohio,OH,State House,97,general,Adam Holmes,Republican,25097,69.16,True,True
+2026,Ohio,OH,State House,97,general,Kris Geis,,6613,18.22,False,False
+2026,Ohio,OH,State House,97,general,Tim Godwin,Libertarian,4580,12.62,False,False
+2026,Ohio,OH,State House,98,general,Mark Hiner,Republican,25527,70.89,True,True
+2026,Ohio,OH,State House,98,general,Scott Grund,Democratic,10480,29.11,False,False
+2026,Ohio,OH,State House,99,general,Sarah Fowler Arthur,Republican,28818,58.47,True,True
+2026,Ohio,OH,State House,99,general,Louis Murphy,Democratic,20470,41.53,False,False
 2026,Oklahoma,OK,State House,35,general,Dillon Travis,Republican,,,True,False
 2026,Oklahoma,OK,State House,35,general,Luke Kruse (Democrat) Eliminated in the runoff,Democratic,,,True,False
 2026,Oklahoma,OK,State House,35,general,Mike Waters (Republican) Eliminated in the primary,Republican,,,True,False

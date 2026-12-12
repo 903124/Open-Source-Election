@@ -3240,7 +3240,7 @@ year,state,state_code,office,candidate,party,percentage,winner,incumbent
 2026,Nevada,NV,governor,Danielle Ford,Independent,2.9,False,False
 2026,Nevada,NV,governor,None of These Candidates,None,1.5,False,False
 2026,New Hampshire,NH,governor,Kelly Ayotte,Republican,51.4,True,True
-2026,New Hampshire,NH,governor,Cinde Warmington,Democratic,47.1,False,False
+2026,New Hampshire,NH,governor,Cinde Warmington,Democratic,47.0,False,False
 2026,New Hampshire,NH,governor,Stephen Villee,Libertarian,1.5,False,False
 2026,New Mexico,NM,governor,Deb Haaland,Democratic,57.4,True,False
 2026,New Mexico,NM,governor,Gregg Hull,Republican,42.6,False,False
@@ -3313,8 +3313,8 @@ year,state,state_code,office,candidate,party,percentage,winner,incumbent
 2026,Illinois,IL,attorney general,Bob Fioretti,Republican,37.7,False,False
 2026,Iowa,IA,attorney general,Nathan Willems,Democratic,50.9,True,False
 2026,Iowa,IA,attorney general,Brenna Bird,Republican,49.1,False,True
-2026,Kansas,KS,attorney general,Chris Mann,Democratic,50.6,True,False
-2026,Kansas,KS,attorney general,Kris Kobach,Republican,49.4,False,True
+2026,Kansas,KS,attorney general,Chris Mann,Democratic,50.8,True,False
+2026,Kansas,KS,attorney general,Kris Kobach,Republican,49.2,False,True
 2026,Maryland,MD,attorney general,Anthony Brown,Democratic,69.8,True,True
 2026,Maryland,MD,attorney general,James Rutledge III,Republican,30.1,False,False
 2026,Massachusetts,MA,attorney general,Andrea Campbell,Democratic,65.9,True,True
@@ -3330,12 +3330,12 @@ year,state,state_code,office,candidate,party,percentage,winner,incumbent
 2026,Nevada,NV,attorney general,None of These Candidates,None,2.2,False,False
 2026,New Mexico,NM,attorney general,Raúl Torrez,Democratic,63.0,True,True
 2026,New Mexico,NM,attorney general,Sam Kane,Republican,37.0,False,False
-2026,New York,NY,attorney general,Letitia James,Democratic,60.2,True,True
-2026,New York,NY,attorney general,Saritha Komatireddy,Republican,39.8,False,False
+2026,New York,NY,attorney general,Letitia James,Democratic,60.6,True,True
+2026,New York,NY,attorney general,Saritha Komatireddy,Republican,39.3,False,False
 2026,North Dakota,ND,attorney general,Drew Wrigley,Republican,63.8,True,True
 2026,North Dakota,ND,attorney general,Tim Lamb,North Dakota Democratic-npl,36.0,False,False
-2026,Ohio,OH,attorney general,John Kulewicz,Democratic,50.3,True,False
-2026,Ohio,OH,attorney general,Keith Faber,Republican,49.7,False,False
+2026,Ohio,OH,attorney general,John Kulewicz,Democratic,50.6,True,False
+2026,Ohio,OH,attorney general,Keith Faber,Republican,49.4,False,False
 2026,Oklahoma,OK,attorney general,Jon Echols,Republican,55.3,True,False
 2026,Oklahoma,OK,attorney general,Nick Coffey,Democratic,44.7,False,False
 2026,Rhode Island,RI,attorney general,Kimberly Ahern,Democratic,66.4,True,False
@@ -3349,7 +3349,7 @@ year,state,state_code,office,candidate,party,percentage,winner,incumbent
 2026,Vermont,VT,attorney general,Charity Clark,Democratic,67.7,True,True
 2026,Vermont,VT,attorney general,Ed Kemon,Republican,32.1,False,False
 2026,Wisconsin,WI,attorney general,Josh Kaul,Democratic,54.6,True,True
-2026,Wisconsin,WI,attorney general,Eric Toney,Republican,45.4,False,False
+2026,Wisconsin,WI,attorney general,Eric Toney,Republican,45.3,False,False
 2026,District of Columbia,DC,attorney general,Brian Schwalb,Democratic,92.4,True,True
 2026,District of Columbia,DC,attorney general,Manuel Rivera,Republican,6.9,False,False
 2026,Guam,GU,attorney general,Phil Tydingco,Nonpartisan,38.3,True,False
@@ -3372,9 +3372,6 @@ year,state,state_code,office,candidate,party,percentage,winner,incumbent
 2026,California,CA,secretary of state,Don Wagner,Republican,33.4,False,False
 2026,Colorado,CO,secretary of state,Amanda Gonzalez,Democratic,60.2,True,False
 2026,Colorado,CO,secretary of state,James Wiley,Republican,36.7,False,False
-2026,Colorado,CO,secretary of state,Sean Vadney,Libertarian,1.6,False,False
-2026,Colorado,CO,secretary of state,Amanda Campbell,American Constitution Party (colorado),0.8,False,False
-2026,Colorado,CO,secretary of state,Celeste Landry,Forward,0.7,False,False
 2026,Connecticut,CT,secretary of state,Stephanie Thomas,Democratic,63.4,True,True
 2026,Connecticut,CT,secretary of state,Peter Lumaj,Republican,36.6,False,False
 2026,Georgia,GA,secretary of state,Penny Brown Reynolds,Democratic,55.7,True,False
@@ -3385,40 +3382,28 @@ year,state,state_code,office,candidate,party,percentage,winner,incumbent
 2026,Illinois,IL,secretary of state,Diane Harris,Republican,34.5,False,False
 2026,Indiana,IN,secretary of state,Beau Bayh,Democratic,51.8,True,False
 2026,Indiana,IN,secretary of state,Max Engling,Republican,42.6,False,False
-2026,Indiana,IN,secretary of state,Greg Ballard,Independent,3.6,False,False
-2026,Indiana,IN,secretary of state,Lauri Shillings,Libertarian,2.0,False,False
 2026,Iowa,IA,secretary of state,Paul Pate,Republican,53.1,True,True
 2026,Iowa,IA,secretary of state,Ryan Peterman,Democratic,46.8,False,False
-2026,Kansas,KS,secretary of state,Pat Proctor,Republican,48.3,True,False
-2026,Kansas,KS,secretary of state,Jennifer Day,Democratic,47.5,False,False
-2026,Kansas,KS,secretary of state,Scott E. Morgan,United Kansas,4.2,False,False
+2026,Kansas,KS,secretary of state,Pat Proctor,Republican,48.1,True,False
+2026,Kansas,KS,secretary of state,Jennifer Day,Democratic,47.6,False,False
+2026,Kansas,KS,secretary of state,Scott E. Morgan,United Kansas,4.3,False,False
 2026,Massachusetts,MA,secretary of state,William F. Galvin,Democratic,71.7,True,True
 2026,Massachusetts,MA,secretary of state,Anne Brensley,Republican,28.2,False,False
 2026,Michigan,MI,secretary of state,Garlin Gilchrist,Democratic,53.8,True,False
 2026,Michigan,MI,secretary of state,Anthony Forlini,Republican,43.5,False,False
-2026,Michigan,MI,secretary of state,Christine Sloan,Libertarian,1.6,False,False
-2026,Michigan,MI,secretary of state,Scott E. Aughney,Constitution,0.6,False,False
-2026,Michigan,MI,secretary of state,Eric Borregard,Green,0.5,False,False
 2026,Minnesota,MN,secretary of state,Steve Simon,Democratic,54.7,True,True
 2026,Minnesota,MN,secretary of state,Tad Jude,Republican,41.8,False,False
-2026,Minnesota,MN,secretary of state,"George ""Chip"" Tangen",Libertarian,2.0,False,False
-2026,Minnesota,MN,secretary of state,Seth Kuhl-Stennes,Green,1.5,False,False
 2026,Nebraska,NE,secretary of state,Scott Petersen,Republican,53.4,True,False
 2026,Nebraska,NE,secretary of state,Sarah Slattery,Democratic,40.9,False,False
-2026,Nebraska,NE,secretary of state,Paul Rumbaugh,People,3.1,False,False
-2026,Nebraska,NE,secretary of state,Bob Krist,America First Party (nebraska),2.6,False,False
 2026,Nevada,NV,secretary of state,Cisco Aguilar,Democratic,57.1,True,True
 2026,Nevada,NV,secretary of state,Jim Marchant,Republican,39.2,False,False
-2026,Nevada,NV,secretary of state,Brad Lee Barnhill,Independent,1.5,False,False
-2026,Nevada,NV,secretary of state,None of These Candidates,None,1.4,False,False
-2026,Nevada,NV,secretary of state,John T. Kennedy,Libertarian,0.9,False,False
 2026,New Mexico,NM,secretary of state,Amanda López Askin,Democratic,60.9,True,False
 2026,New Mexico,NM,secretary of state,Ramona Goolsby,Republican,39.1,False,False
 2026,North Dakota,ND,secretary of state,Michael Howe,Republican,62.0,True,True
 2026,North Dakota,ND,secretary of state,Ryan Braunberger,North Dakota Democratic-npl,37.9,False,False
-2026,Ohio,OH,secretary of state,Allison Russo,Democratic,50.3,True,False
-2026,Ohio,OH,secretary of state,Robert Sprague,Republican,46.8,False,False
-2026,Ohio,OH,secretary of state,Tom Pruss,Libertarian,2.9,False,False
+2026,Ohio,OH,secretary of state,Allison Russo,Democratic,50.5,True,False
+2026,Ohio,OH,secretary of state,Robert Sprague,Republican,46.5,False,False
+2026,Ohio,OH,secretary of state,Tom Pruss,Libertarian,3.0,False,False
 2026,Rhode Island,RI,secretary of state,Gregg Amore,Democratic,95.7,True,True
 2026,Rhode Island,RI,secretary of state,Write-ins,Write-in,4.3,False,False
 2026,South Carolina,SC,secretary of state,Mark Hammond,Republican,53.0,True,True
@@ -3443,8 +3428,6 @@ year,state,state_code,office,candidate,party,percentage,winner,incumbent
 2026,California,CA,state treasurer,Jennifer Hawks,Republican,34.3,False,False
 2026,Colorado,CO,state treasurer,Jeff Bridges,Democratic,58.9,True,False
 2026,Colorado,CO,state treasurer,Kevin Grantham,Republican,38.5,False,False
-2026,Colorado,CO,state treasurer,Jodie Barr,Libertarian,2.2,False,False
-2026,Colorado,CO,state treasurer,Marilee Langner Sturgis,Voting,0.4,False,False
 2026,Connecticut,CT,state treasurer,Erick Russell,Democratic,60.3,True,True
 2026,Connecticut,CT,state treasurer,Fred Wilms,Republican,39.7,False,False
 2026,Delaware,DE,state treasurer,Ted Lauzen,Democratic,62.4,True,False
@@ -3453,14 +3436,14 @@ year,state,state_code,office,candidate,party,percentage,winner,incumbent
 2026,Florida,FL,state treasurer,Annette Taddeo,Democratic,49.1,False,False
 2026,Idaho,ID,state treasurer,Julie Ellsworth,Republican,65.4,True,True
 2026,Idaho,ID,state treasurer,Kevin Jones,Democratic,34.6,False,False
-2026,Illinois,IL,state treasurer,Mike Frerichs,Democratic,62.9,True,True
+2026,Illinois,IL,state treasurer,Mike Frerichs,Democratic,62.7,True,True
 2026,Illinois,IL,state treasurer,Max Solomon,Republican,37.1,False,False
 2026,Indiana,IN,state treasurer,Daniel Elliott,Republican,51.0,True,True
 2026,Indiana,IN,state treasurer,Coumba Kebe,Democratic,49.0,False,False
 2026,Iowa,IA,state treasurer,Roby Smith,Republican,50.3,True,True
 2026,Iowa,IA,state treasurer,John Norwood,Democratic,49.7,False,False
-2026,Kansas,KS,state treasurer,Steven Johnson,Republican,51.2,True,True
-2026,Kansas,KS,state treasurer,Juan Luengo,Democratic,44.3,False,False
+2026,Kansas,KS,state treasurer,Steven Johnson,Republican,51.0,True,True
+2026,Kansas,KS,state treasurer,Juan Luengo,Democratic,44.5,False,False
 2026,Kansas,KS,state treasurer,Eric Lund,Libertarian,4.5,False,False
 2026,Massachusetts,MA,state treasurer,Deb Goldberg,Democratic,66.2,True,True
 2026,Massachusetts,MA,state treasurer,Elizabeth Dionne,Republican,33.7,False,False
@@ -3471,8 +3454,8 @@ year,state,state_code,office,candidate,party,percentage,winner,incumbent
 2026,Nevada,NV,state treasurer,None of These Candidates,None,2.0,False,False
 2026,New Mexico,NM,state treasurer,Laura Montoya,Democratic,59.8,True,True
 2026,New Mexico,NM,state treasurer,Jim Ellison,Republican,40.2,False,False
-2026,Ohio,OH,state treasurer,Seth Walsh,Democratic,50.6,True,False
-2026,Ohio,OH,state treasurer,Jay Edwards,Republican,49.4,False,False
+2026,Ohio,OH,state treasurer,Seth Walsh,Democratic,50.8,True,False
+2026,Ohio,OH,state treasurer,Jay Edwards,Republican,49.2,False,False
 2026,Oklahoma,OK,state treasurer,Cindy Byrd,Republican,75.4,True,False
 2026,Oklahoma,OK,state treasurer,Kiefer Perry,Libertarian,24.6,False,False
 2026,Rhode Island,RI,state treasurer,James Diossa,Democratic,65.2,True,True
@@ -3482,9 +3465,7 @@ year,state,state_code,office,candidate,party,percentage,winner,incumbent
 2026,South Dakota,SD,state treasurer,Melissa Hull,Republican,62.4,True,False
 2026,South Dakota,SD,state treasurer,Margaret Kuipers,Democratic,37.6,False,False
 2026,Texas,TX,state treasurer,Sarah Eckhardt,Democratic,51.3,True,False
-2026,Texas,TX,state treasurer,Don Huffines,Republican,46.2,False,True
-2026,Texas,TX,state treasurer,Alonzo Echavarria-Garza,Libertarian,1.9,False,False
-2026,Texas,TX,state treasurer,Shehla Faizi,Green,0.7,False,False
+2026,Texas,TX,state treasurer,Don Huffines,Republican,46.1,False,True
 2026,Vermont,VT,state treasurer,Mike Pieciak,Democratic,62.3,True,True
 2026,Vermont,VT,state treasurer,Lynn LaFleur,Republican,31.1,False,False
 2026,Vermont,VT,state treasurer,Zachary Hampl,Progressive,6.5,False,False
@@ -3504,7 +3485,7 @@ year,state,state_code,office,candidate,party,percentage,winner,incumbent
 2026,Delaware,DE,state auditor,Austin Cassidy,Independent,4.9,False,False
 2026,Idaho,ID,state auditor,Brandon Woolf,Republican,66.2,True,True
 2026,Idaho,ID,state auditor,Rakesh Mohan,Democratic,33.8,False,False
-2026,Illinois,IL,state auditor,Margaret Croke,Democratic,61.8,True,False
+2026,Illinois,IL,state auditor,Margaret Croke,Democratic,61.7,True,False
 2026,Illinois,IL,state auditor,Bryan Drew,Republican,38.2,False,False
 2026,Indiana,IN,state auditor,Jessica Bailey,Democratic,49.8,True,False
 2026,Indiana,IN,state auditor,Elise Nieshalla,Republican,47.3,False,True
@@ -3518,8 +3499,8 @@ year,state,state_code,office,candidate,party,percentage,winner,incumbent
 2026,Minnesota,MN,state auditor,Zack Filipovich,Minnesota Democratic–farmer–labor,52.9,True,False
 2026,Minnesota,MN,state auditor,Scott Jensen,Republican,44.2,False,False
 2026,Minnesota,MN,state auditor,Jay Reeves,Forward,2.8,False,False
-2026,Missouri,MO,state auditor,Scott Fitzpatrick,Republican,51.0,True,True
-2026,Missouri,MO,state auditor,Quentin Wilson,Democratic,46.4,False,False
+2026,Missouri,MO,state auditor,Scott Fitzpatrick,Republican,50.9,True,True
+2026,Missouri,MO,state auditor,Quentin Wilson,Democratic,46.5,False,False
 2026,Missouri,MO,state auditor,Dustin Coffell,Libertarian,2.6,False,False
 2026,Nebraska,NE,state auditor,Mike Foley,Republican,74.3,True,True
 2026,Nebraska,NE,state auditor,John Knight,America First Party (nebraska),25.7,False,False
@@ -3528,10 +3509,10 @@ year,state,state_code,office,candidate,party,percentage,winner,incumbent
 2026,Nevada,NV,state auditor,None of These Candidates,None,2.3,False,False
 2026,New Mexico,NM,state auditor,Joseph Maestas,Democratic,60.5,True,True
 2026,New Mexico,NM,state auditor,Joshua Lawrence,Republican,39.5,False,False
-2026,New York,NY,state auditor,Tom DiNapoli,Democratic,64.6,True,True
-2026,New York,NY,state auditor,Joseph Hernandez,Republican,35.4,False,False
-2026,Ohio,OH,state auditor,Frank LaRose,Republican,50.8,True,False
-2026,Ohio,OH,state auditor,Annette Blackwell,Democratic,49.2,False,False
+2026,New York,NY,state auditor,Tom DiNapoli,Democratic,64.9,True,True
+2026,New York,NY,state auditor,Joseph Hernandez,Republican,35.0,False,False
+2026,Ohio,OH,state auditor,Frank LaRose,Republican,50.5,True,False
+2026,Ohio,OH,state auditor,Annette Blackwell,Democratic,49.5,False,False
 2026,Oklahoma,OK,state auditor,Melissa Capps,Republican,,True,False
 2026,South Carolina,SC,state auditor,Mike Burkhold,Republican,52.1,True,False
 2026,South Carolina,SC,state auditor,Tiffany Boozer,Democratic,47.9,False,False
