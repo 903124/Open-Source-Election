@@ -8170,21 +8170,21 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,California,CA,governor,Primary election results,Candidate,Kalid Meky (write-in),Democratic,5.0,0.0,False,False,2026 California gubernatorial election
 2026,California,CA,governor,Primary election results,Candidate,Michael J. Dilger (write-in),No party preference,1.0,0.0,False,False,2026 California gubernatorial election
 2026,California,CA,governor,Primary election results,Total,,,9262468.0,100.0,False,False,2026 California gubernatorial election
-2026,Colorado,CO,attorney general,Democratic primary results,Winning,Jena Griswold,Democratic,385788.0,44.2,True,False,2026 Colorado Attorney General election
-2026,Colorado,CO,attorney general,Democratic primary results,Candidate,David Seligman,Democratic,172829.0,19.8,False,False,2026 Colorado Attorney General election
-2026,Colorado,CO,attorney general,Democratic primary results,Candidate,Michael Dougherty,Democratic,170269.0,19.5,False,False,2026 Colorado Attorney General election
-2026,Colorado,CO,attorney general,Democratic primary results,Candidate,Hetal Doshi,Democratic,143662.0,16.5,False,False,2026 Colorado Attorney General election
-2026,Colorado,CO,attorney general,Democratic primary results,Total,,,872548.0,100.0,False,False,2026 Colorado Attorney General election
-2026,Colorado,CO,attorney general,Republican primary results,Winning,Michael Allen,Republican,287516.0,59.9,True,False,2026 Colorado Attorney General election
-2026,Colorado,CO,attorney general,Republican primary results,Candidate,David Willson,Republican,192529.0,40.1,False,False,2026 Colorado Attorney General election
-2026,Colorado,CO,attorney general,Republican primary results,Total,,,480045.0,100.0,False,False,2026 Colorado Attorney General election
-2026,Colorado,CO,secretary of state,Democratic primary results,Winning,Amanda Gonzalez,Democratic,530299.0,64.4,True,False,2026 Colorado Secretary of State election
-2026,Colorado,CO,secretary of state,Democratic primary results,Candidate,Jessie Danielson,Democratic,293351.0,35.6,False,False,2026 Colorado Secretary of State election
-2026,Colorado,CO,secretary of state,Democratic primary results,Total,,,823650.0,100.0,False,False,2026 Colorado Secretary of State election
-2026,Colorado,CO,secretary of state,Republican primary results,Winning,James Wiley,Republican,445626.0,100.0,True,False,2026 Colorado Secretary of State election
-2026,Colorado,CO,secretary of state,Republican primary results,Total,,,445626.0,100.0,False,False,2026 Colorado Secretary of State election
-2026,Colorado,CO,secretary of state,Libertarian primary results,Winning,Alex Astley,Libertarian,2204.0,61.9,True,False,2026 Colorado Secretary of State election
-2026,Colorado,CO,secretary of state,Libertarian primary results,Candidate,Sean Vadney,Libertarian,1357.0,38.1,False,False,2026 Colorado Secretary of State election
+2026,Colorado,CO,attorney general,Democratic primary results,Winning,Jena Griswold,Democratic,385795.0,44.21,True,False,2026 Colorado Attorney General election
+2026,Colorado,CO,attorney general,Democratic primary results,Candidate,David Seligman,Democratic,172834.0,19.81,False,False,2026 Colorado Attorney General election
+2026,Colorado,CO,attorney general,Democratic primary results,Candidate,Michael Dougherty,Democratic,170271.0,19.51,False,False,2026 Colorado Attorney General election
+2026,Colorado,CO,attorney general,Democratic primary results,Candidate,Hetal Doshi,Democratic,143669.0,16.47,False,False,2026 Colorado Attorney General election
+2026,Colorado,CO,attorney general,Democratic primary results,Total,,,872569.0,100.0,False,False,2026 Colorado Attorney General election
+2026,Colorado,CO,attorney general,Republican primary results,Winning,Michael Allen,Republican,287522.0,59.89,True,False,2026 Colorado Attorney General election
+2026,Colorado,CO,attorney general,Republican primary results,Candidate,David Willson,Republican,192533.0,40.11,False,False,2026 Colorado Attorney General election
+2026,Colorado,CO,attorney general,Republican primary results,Total,,,480055.0,100.0,False,False,2026 Colorado Attorney General election
+2026,Colorado,CO,secretary of state,Democratic primary results,Winning,Amanda Gonzalez,Democratic,530312.0,64.38,True,False,2026 Colorado Secretary of State election
+2026,Colorado,CO,secretary of state,Democratic primary results,Candidate,Jessie Danielson,Democratic,293358.0,35.62,False,False,2026 Colorado Secretary of State election
+2026,Colorado,CO,secretary of state,Democratic primary results,Total,,,823670.0,100.0,False,False,2026 Colorado Secretary of State election
+2026,Colorado,CO,secretary of state,Republican primary results,Winning,James Wiley,Republican,445635.0,100.0,True,False,2026 Colorado Secretary of State election
+2026,Colorado,CO,secretary of state,Republican primary results,Total,,,445635.0,100.0,False,False,2026 Colorado Secretary of State election
+2026,Colorado,CO,secretary of state,Libertarian primary results,Winning,Alex Astley,Libertarian,2204.0,61.89,True,False,2026 Colorado Secretary of State election
+2026,Colorado,CO,secretary of state,Libertarian primary results,Candidate,Sean Vadney,Libertarian,1357.0,38.11,False,False,2026 Colorado Secretary of State election
 2026,Colorado,CO,secretary of state,Libertarian primary results,Total,,,3561.0,100.0,False,False,2026 Colorado Secretary of State election
 2026,Colorado,CO,state board of education,District 1 – Democratic primary,Winning,Lisa Escarcega,Democratic,124451.0,100.0,True,True,2026 Colorado State Board of Education election
 2026,Colorado,CO,state board of education,District 1 – Democratic primary,Total,,,124451.0,100.0,False,False,2026 Colorado State Board of Education election
@@ -8198,19 +8198,20 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Colorado,CO,state board of education,District 7 – Democratic primary,Total,,,104867.0,100.0,False,False,2026 Colorado State Board of Education election
 2026,Colorado,CO,state board of education,District 7 – Republican primary,Winning,Steve Barton,Republican,49678.0,100.0,True,False,2026 Colorado State Board of Education election
 2026,Colorado,CO,state board of education,District 7 – Republican primary,Total,,,49678.0,100.0,False,False,2026 Colorado State Board of Education election
-2026,Colorado,CO,state treasurer,Democratic primary results,Winning,Jeff Bridges,Democratic,713618.0,100.0,True,False,2026 Colorado State Treasurer election
-2026,Colorado,CO,state treasurer,Democratic primary results,Total,,,713618.0,100.0,False,False,2026 Colorado State Treasurer election
-2026,Colorado,CO,state treasurer,Republican primary results,Winning,Kevin Grantham,Republican,447606.0,100.0,True,False,2026 Colorado State Treasurer election
-2026,Colorado,CO,state treasurer,Republican primary results,Total,,,447606.0,100.0,False,False,2026 Colorado State Treasurer election
-2026,Colorado,CO,governor,Democratic primary results,Winning,Phil Weiser,Democratic,505444.0,56.9,True,False,2026 Colorado gubernatorial election
-2026,Colorado,CO,governor,Democratic primary results,Candidate,Michael Bennet,Democratic,383131.0,43.1,False,False,2026 Colorado gubernatorial election
-2026,Colorado,CO,governor,Democratic primary results,Total,,,888575.0,100.0,False,False,2026 Colorado gubernatorial election
-2026,Colorado,CO,governor,Republican primary results,Winning,Victor Marx,Republican,208455.0,39.9,True,False,2026 Colorado gubernatorial election
-2026,Colorado,CO,governor,Republican primary results,Candidate,Barbara Kirkmeyer,Republican,205990.0,39.4,False,False,2026 Colorado gubernatorial election
-2026,Colorado,CO,governor,Republican primary results,Candidate,Scott Bottoms,Republican,108529.0,20.8,False,False,2026 Colorado gubernatorial election
-2026,Colorado,CO,governor,Republican primary results,Total,,,522974.0,100.0,False,False,2026 Colorado gubernatorial election
-2026,Colorado,CO,governor,Unity primary results,Winning,Jeff Peckman,Unity,146.0,53.7,True,False,2026 Colorado gubernatorial election
-2026,Colorado,CO,governor,Unity primary results,Candidate,Paul Noel Fiorino,Unity,126.0,46.3,False,False,2026 Colorado gubernatorial election
+2026,Colorado,CO,state treasurer,Democratic primary results,Winning,Jeff Bridges,Democratic,713633.0,100.0,True,False,2026 Colorado State Treasurer election
+2026,Colorado,CO,state treasurer,Democratic primary results,Total,,,713633.0,100.0,False,False,2026 Colorado State Treasurer election
+2026,Colorado,CO,state treasurer,Republican primary results,Winning,Kevin Grantham,Republican,447614.0,100.0,True,False,2026 Colorado State Treasurer election
+2026,Colorado,CO,state treasurer,Republican primary results,Total,,,447614.0,100.0,False,False,2026 Colorado State Treasurer election
+2026,Colorado,CO,governor,Democratic primary results,Winning,Phil Weiser,Democratic,505459.0,56.88,True,False,2026 Colorado gubernatorial election
+2026,Colorado,CO,governor,Democratic primary results,Candidate,Michael Bennet,Democratic,383138.0,43.12,False,False,2026 Colorado gubernatorial election
+2026,Colorado,CO,governor,Democratic primary results,Total,,,888597.0,100.0,False,False,2026 Colorado gubernatorial election
+2026,Colorado,CO,governor,Republican primary results,Winning,Victor Marx,Republican,208458.0,39.85,True,False,2026 Colorado gubernatorial election
+2026,Colorado,CO,governor,Republican primary results,Candidate,Barbara Kirkmeyer,Republican,205992.0,39.38,False,False,2026 Colorado gubernatorial election
+2026,Colorado,CO,governor,Republican primary results,Candidate,Scott Bottoms,Republican,108535.0,20.75,False,False,2026 Colorado gubernatorial election
+2026,Colorado,CO,governor,Republican primary results,Candidate,"Kelvin ""K-Man"" Wimberly (write-in)",Republican,93.0,0.02,False,False,2026 Colorado gubernatorial election
+2026,Colorado,CO,governor,Republican primary results,Total,,,523078.0,100.0,False,False,2026 Colorado gubernatorial election
+2026,Colorado,CO,governor,Unity primary results,Winning,Jeff Peckman,Unity,146.0,53.68,True,False,2026 Colorado gubernatorial election
+2026,Colorado,CO,governor,Unity primary results,Candidate,Paul Noel Fiorino,Unity,126.0,46.32,False,False,2026 Colorado gubernatorial election
 2026,Colorado,CO,governor,Unity primary results,Total,,,272.0,100.0,False,False,2026 Colorado gubernatorial election
 2026,Connecticut,CT,governor,"May 16, 2026 Democratic convention results",Winning,Ned Lamont,Democratic,1468.0,74.6,True,True,2026 Connecticut gubernatorial election
 2026,Connecticut,CT,governor,"May 16, 2026 Democratic convention results",Candidate,Josh Elliott,Democratic,501.0,25.4,False,False,2026 Connecticut gubernatorial election

@@ -44572,29 +44572,53 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Florida,FL,State House,18,general,Art Stresing,Democratic,37070.0,34.9,False,False
 2026,Florida,FL,State House,19,general,Sam Greco,Republican,54291.0,58.5,True,True
 2026,Florida,FL,State House,19,general,Suzanna Pavelle,Democratic,38435.0,41.5,False,False
-2026,Florida,FL,State House,20,general,Judson Sapp,Republican,,,True,False
+2026,Florida,FL,State House,20,general,Judson Sapp,Republican,51685.0,70.62,True,True
+2026,Florida,FL,State House,20,general,Lee Butler,Democratic,21507.0,29.4,False,False
 2026,Florida,FL,State House,21,general,Jacquelyn Randall,Democratic,,,True,False
-2026,Florida,FL,State House,22,general,Amy Trask,Democratic,,,True,False
-2026,Florida,FL,State House,23,general,J.J. Grow,Republican,,,True,False
-2026,Florida,FL,State House,24,general,Ryan Chamberlin,Republican,,,True,False
-2026,Florida,FL,State House,25,general,Taylor Yarkosky,Republican,,,True,False
-2026,Florida,FL,State House,26,general,Nan Cobb,Republican,,,True,False
-2026,Florida,FL,State House,27,general,Richard Gentry,Republican,,,True,False
-2026,Florida,FL,State House,28,general,Bill Partington,Republican,,,True,False
-2026,Florida,FL,State House,29,general,Webster Barnaby,Republican,,,True,False
-2026,Florida,FL,State House,30,general,Chase Tramont,Republican,,,True,False
-2026,Florida,FL,State House,31,general,Matt Woodside,Republican,,,True,False
-2026,Florida,FL,State House,33,general,Dan McDow,Democratic,,,True,False
-2026,Florida,FL,State House,34,general,Robert Brackett,Republican,,,True,False
-2026,Florida,FL,State House,35,general,Eric Gray,Democratic,,,True,False
-2026,Florida,FL,State House,36,general,Darryl Block,Democratic,,,True,False
-2026,Florida,FL,State House,37,general,Jane Aman,Democratic,,,True,False
-2026,Florida,FL,State House,38,general,Nik Dean,Democratic,,,True,False
-2026,Florida,FL,State House,39,general,Jarod Fox,Democratic,,,True,False
-2026,Florida,FL,State House,41,general,Bruce Antone,Democratic,,,True,False
-2026,Florida,FL,State House,42,general,Felipe Sousa-Lazaballet,Democratic,,,True,False
-2026,Florida,FL,State House,43,general,Samuel Vilchez Santiago,Democratic,,,True,False
-2026,Florida,FL,State House,44,general,Rita Harris,Democratic,,,True,False
+2026,Florida,FL,State House,22,general,Amy Trask,Democratic,40475.0,51.4,True,False
+2026,Florida,FL,State House,22,general,Chad Johnson,Republican,38344.0,48.6,False,True
+2026,Florida,FL,State House,23,general,J.J. Grow,Republican,61304.0,71.4,True,True
+2026,Florida,FL,State House,23,general,Mark Baker,Democratic,24609.0,28.6,False,False
+2026,Florida,FL,State House,24,general,Ryan Chamberlin,Republican,,,True,True
+2026,Florida,FL,State House,25,general,Taylor Yarkosky,Republican,44443.0,51.6,True,True
+2026,Florida,FL,State House,25,general,Banks Helfrich,Democratic,41719.0,48.4,False,False
+2026,Florida,FL,State House,26,general,Nan Cobb,Republican,47251.0,61.4,True,True
+2026,Florida,FL,State House,26,general,Robyn Lawrence,Democratic,29697.0,38.6,False,False
+2026,Florida,FL,State House,27,general,Richard Gentry,Republican,50906.0,64.9,True,True
+2026,Florida,FL,State House,27,general,Andy Ferrari,Democratic,27499.0,35.1,False,False
+2026,Florida,FL,State House,28,general,Bill Partington,Republican,41127.0,55.7,True,True
+2026,Florida,FL,State House,28,general,Sammy Jackson,Democratic,31366.0,42.5,False,False
+2026,Florida,FL,State House,28,general,Joe Hannoush,Libertarian,1370.0,1.9,False,False
+2026,Florida,FL,State House,29,general,Webster Barnaby,Republican,35105.0,51.5,True,True
+2026,Florida,FL,State House,29,general,Don Kanfer,Democratic,33099.0,48.5,False,False
+2026,Florida,FL,State House,30,general,Chase Tramont,Republican,51385.0,62.3,True,True
+2026,Florida,FL,State House,30,general,Edwin Munoz,Democratic,31063.0,37.7,False,False
+2026,Florida,FL,State House,31,general,Matt Woodside,Republican,46804.0,59.7,True,False
+2026,Florida,FL,State House,31,general,Daniel Cicirelli,Democratic,31552.0,40.3,False,False
+2026,Florida,FL,State House,32,general,Brian Hodgers,Republican,49868.0,57.7,True,True
+2026,Florida,FL,State House,32,general,Juan Hinojosa,Democratic,36632.0,42.3,False,False
+2026,Florida,FL,State House,33,general,Dan McDow,Democratic,36443.0,50.2,True,False
+2026,Florida,FL,State House,33,general,Monique Miller,Republican,36146.0,49.8,False,True
+2026,Florida,FL,State House,34,general,Robbie Brackett,Republican,55025.0,63.0,True,True
+2026,Florida,FL,State House,34,general,Jordyn Balderas,Democratic,32317.0,37.0,False,False
+2026,Florida,FL,State House,35,general,Eric Gray,Democratic,41052.0,56.1,True,False
+2026,Florida,FL,State House,35,general,Erika Booth,Republican,32117.0,43.9,False,True
+2026,Florida,FL,State House,36,general,Darryl Block,Democratic,38071.0,54.7,True,False
+2026,Florida,FL,State House,36,general,Rachel Plakon,Republican,31481.0,45.3,False,True
+2026,Florida,FL,State House,37,general,Jane Aman,Democratic,34335.0,58.7,True,False
+2026,Florida,FL,State House,37,general,Robert Prater,Republican,24111.0,41.3,False,False
+2026,Florida,FL,State House,38,general,Nik Dean,Democratic,39077.0,56.2,True,False
+2026,Florida,FL,State House,38,general,Emily Buckley,Republican,30406.0,43.8,False,False
+2026,Florida,FL,State House,39,general,Jarod Fox,Democratic,40524.0,55.5,True,False
+2026,Florida,FL,State House,39,general,Doug Bankson,Republican,32539.0,44.5,False,True
+2026,Florida,FL,State House,40,general,RaShon Young,Democratic,39347.0,75.2,True,False
+2026,Florida,FL,State House,40,general,Tuan Le,Republican,13006.0,24.8,False,False
+2026,Florida,FL,State House,41,general,Bruce Antone,Democratic,,,True,True
+2026,Florida,FL,State House,42,general,Felipe Sousa-Lazaballet,Democratic,49778.0,62.4,True,False
+2026,Florida,FL,State House,42,general,Bonnie Jackson,Republican,29980.0,37.6,False,False
+2026,Florida,FL,State House,43,general,Samuel Vilchez Santiago,Democratic,31533.0,66.2,True,False
+2026,Florida,FL,State House,43,general,Jorge Malavet,Republican,16118.0,33.8,False,False
+2026,Florida,FL,State House,44,general,Rita Harris,Democratic,,,True,True
 2026,Florida,FL,State House,45,general,Leonard Spencer,Democratic,,,True,False
 2026,Florida,FL,State House,46,general,Jose Alvarez,Democratic,,,True,False
 2026,Florida,FL,State House,47,general,Anthony Nieves,Democratic,,,True,False
@@ -49113,129 +49137,26 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Rhode Island,RI,State House,73,general,TBD,Democratic,,,True,False
 2026,Rhode Island,RI,State House,74,general,TBD,Democratic,,,True,False
 2026,Rhode Island,RI,State House,75,general,},Democratic,,,True,False
-2026,South Carolina,SC,State House,1,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,2,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,3,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,4,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,5,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,6,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,7,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,8,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,9,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,10,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,11,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,12,general,Dem flip,Republican,,,True,False
-2026,South Carolina,SC,State House,13,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,14,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,15,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,16,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,17,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,18,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,19,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,20,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,21,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,22,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,23,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,24,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,25,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,26,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,27,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,28,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,29,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,30,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,31,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,32,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,33,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,34,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,35,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,36,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,37,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,38,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,39,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,40,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,41,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,42,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,43,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,44,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,45,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,46,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,47,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,48,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,49,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,50,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,51,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,52,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,53,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,54,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,55,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,56,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,57,general,Dem flip,Republican,,,True,False
-2026,South Carolina,SC,State House,58,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,59,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,60,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,61,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,62,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,63,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,64,general,Dem flip,Republican,,,True,False
-2026,South Carolina,SC,State House,65,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,66,general,Dem flip,Republican,,,True,False
-2026,South Carolina,SC,State House,67,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,68,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,69,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,70,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,71,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,72,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,73,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,74,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,75,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,76,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,77,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,78,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,79,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,80,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,81,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,82,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,83,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,84,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,85,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,86,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,87,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,88,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,89,general,Dem flip,Republican,,,True,False
-2026,South Carolina,SC,State House,90,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,91,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,92,general,Dem flip,Republican,,,True,False
-2026,South Carolina,SC,State House,93,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,94,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,95,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,96,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,97,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,98,general,Dem flip,Republican,,,True,False
-2026,South Carolina,SC,State House,99,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,100,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,101,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,102,general,Dem flip,Republican,,,True,False
-2026,South Carolina,SC,State House,103,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,104,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,105,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,106,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,107,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,108,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,109,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,110,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,111,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,112,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,113,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,114,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,115,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,116,general,Dem flip,Republican,,,True,False
-2026,South Carolina,SC,State House,117,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,118,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,119,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,120,general,Rep Hold,Republican,,,True,False
-2026,South Carolina,SC,State House,121,general,Dem Hold,Democratic,,,True,False
-2026,South Carolina,SC,State House,122,general,Dem flip,Republican,,,True,False
-2026,South Carolina,SC,State House,123,general,Rep Hold,Republican,,,True,False
+2026,South Carolina,SC,State House,4,general,Clay Counts,Republican,,,True,False
+2026,South Carolina,SC,State House,12,general,Jumelle Brooks,Democratic,,,True,False
+2026,South Carolina,SC,State House,14,general,Rick Shealy,Republican,,,True,False
+2026,South Carolina,SC,State House,21,general,Dianne Mitchell,Republican,,,True,False
+2026,South Carolina,SC,State House,52,general,Malcolm Taylor,Democratic,,,True,False
+2026,South Carolina,SC,State House,57,general,Cynthia Ford,Democratic,,,True,False
+2026,South Carolina,SC,State House,64,general,Michele Demery,Democratic,,,True,False
+2026,South Carolina,SC,State House,66,general,Heather Hart,Democratic,,,True,False
+2026,South Carolina,SC,State House,86,general,Tommy Paradise,Republican,,,True,False
+2026,South Carolina,SC,State House,88,general,John Lastinger,Republican,,,True,False
+2026,South Carolina,SC,State House,89,general,Joe Madge,Democratic,,,True,False
+2026,South Carolina,SC,State House,92,general,Byron Walters,Democratic,,,True,False
+2026,South Carolina,SC,State House,96,general,Hunter Hackett,Republican,,,True,False
+2026,South Carolina,SC,State House,98,general,Sonja Ogletree Satani,Democratic,,,True,False
+2026,South Carolina,SC,State House,99,general,Jarrod Brooks,Republican,,,True,False
+2026,South Carolina,SC,State House,102,general,Montez Aiken,Democratic,,,True,False
+2026,South Carolina,SC,State House,115,general,Nick Uricchio,Democratic,,,True,False
+2026,South Carolina,SC,State House,116,general,Clay N. Middleton,Democratic,,,True,False
+2026,South Carolina,SC,State House,121,general,Shannon DeLoach,Democratic,,,True,False
+2026,South Carolina,SC,State House,122,general,Korey Williams,Democratic,,,True,False
 2026,South Carolina,SC,State House,124,general,},Republican,,,True,False
 2026,South Dakota,SD,State House,1,general,Daniel Kjos,Republican,5446.0,39.06,True,False
 2026,South Dakota,SD,State House,1,general,Nick Fosness,Republican,5144.0,36.89,True,True
