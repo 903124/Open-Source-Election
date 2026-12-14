@@ -1611,7 +1611,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Kentucky,KY,State House,11,general,J. T. Payne,Republican,8449.0,62.74,True,True
 2026,Kentucky,KY,State House,11,general,Janelle Rowena Glass,Democratic,5018.0,37.26,False,False
 2026,Kentucky,KY,State House,12,general,Jim Gooch Jr.,Republican,,,True,True
-2026,Kentucky,KY,State House,13,general,DJ Johnson,Republican,7083.0,55.29,True,True
+2026,Kentucky,KY,State House,13,general,D. J. Johnson,Republican,7083.0,55.29,True,True
 2026,Kentucky,KY,State House,13,general,Rhondalyn Randolph,Democratic,5728.0,44.71,False,False
 2026,Kentucky,KY,State House,14,general,Wes Pate,Republican,10236.0,72.9,True,False
 2026,Kentucky,KY,State House,14,general,Donna Haynes,Democratic,3806.0,27.1,False,False
@@ -1646,7 +1646,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Kentucky,KY,State House,34,general,Victoria Ligon,Republican,5678.0,26.46,False,False
 2026,Kentucky,KY,State House,35,general,Lisa Willner,Democratic,6359.0,66.48,True,True
 2026,Kentucky,KY,State House,35,general,Bret Shultz,Republican,3206.0,33.52,False,False
-2026,Kentucky,KY,State House,36,general,John F. Hodgson,Republican,10389.0,50.24,True,True
+2026,Kentucky,KY,State House,36,general,John F. Hodgson,Republican,10390.0,50.24,True,True
 2026,Kentucky,KY,State House,36,general,"William ""Woody"" Zorn",Democratic,10289.0,49.76,False,False
 2026,Kentucky,KY,State House,37,general,Emily Myers Callaway,Republican,,,True,True
 2026,Kentucky,KY,State House,38,general,Rachel Roarx,Democratic,7474.0,61.44,True,True
@@ -5519,297 +5519,297 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Tennessee,TN,State House,93,general,Mitchell Morrison,Write-in,,,False,False
 2026,Tennessee,TN,State House,93,general,Tommy Brewington,Write-in,,,False,False
 2026,Tennessee,TN,State House,93,general,Calvin Lacy,Write-in,,,False,False
-2026,Texas,TX,State House,1,general,Chris Spencer,Republican,44948.0,71.56,True,False
-2026,Texas,TX,State House,1,general,Sean Huffman,Democratic,17860.0,28.44,False,False
-2026,Texas,TX,State House,2,general,Brent Money,Republican,54383.0,75.57,True,True
-2026,Texas,TX,State House,2,general,Fatima La'Juan Muse,Democratic,17585.0,24.43,False,False
-2026,Texas,TX,State House,3,general,Kristen Plaisance,Republican,57057.0,67.08,True,False
-2026,Texas,TX,State House,3,general,Nicole King,Democratic,27998.0,32.92,False,False
-2026,Texas,TX,State House,4,general,Keith Bell,Republican,44595.0,57.51,True,True
-2026,Texas,TX,State House,4,general,Mark A. Moseley,Democratic,32950.0,42.49,False,False
-2026,Texas,TX,State House,5,general,Cole Hefner,Republican,54287.0,76.95,True,True
-2026,Texas,TX,State House,5,general,Hector Garza,Democratic,16259.0,23.05,False,False
-2026,Texas,TX,State House,6,general,Daniel Alders,Republican,44514.0,64.21,True,False
-2026,Texas,TX,State House,6,general,Lorenzo Johnson,Democratic,24816.0,35.79,False,False
-2026,Texas,TX,State House,7,general,Jay Dean,Republican,43889.0,67.31,True,True
-2026,Texas,TX,State House,7,general,Fantasha Allen,Democratic,21318.0,32.69,False,False
-2026,Texas,TX,State House,8,general,Cody Harris,Republican,46159.0,74.65,True,True
-2026,Texas,TX,State House,8,general,Jeff Chavez,Democratic,15679.0,25.35,False,False
-2026,Texas,TX,State House,9,general,Rocky Thigpen,Republican,49997.0,73.83,True,False
-2026,Texas,TX,State House,9,general,Shelly Tatum,Democratic,17725.0,26.17,False,False
-2026,Texas,TX,State House,10,general,Brian Harrison,Republican,46583.0,54.33,True,True
-2026,Texas,TX,State House,10,general,Michael Myers,Democratic,39150.0,45.67,False,False
-2026,Texas,TX,State House,11,general,Joanne Shofner,Republican,44050.0,70.76,True,True
-2026,Texas,TX,State House,11,general,Roxanne Lathan,Democratic,18207.0,29.24,False,False
-2026,Texas,TX,State House,12,general,Trey Wharton,Republican,51160.0,70.23,True,True
-2026,Texas,TX,State House,12,general,Andie Ho,Democratic,21691.0,29.77,False,False
-2026,Texas,TX,State House,13,general,Angelia Orr,Republican,40732.0,68.44,True,True
-2026,Texas,TX,State House,13,general,Albert Hunter,Democratic,18782.0,31.56,False,False
-2026,Texas,TX,State House,14,general,Janet Dudding,Democratic,30854.0,49.0,True,False
-2026,Texas,TX,State House,14,general,Paul Dyson,Republican,30545.0,48.51,False,True
-2026,Texas,TX,State House,14,general,Jeff Miller,Libertarian,1569.0,2.49,False,False
-2026,Texas,TX,State House,15,general,Brad Bailey,Republican,45562.0,56.84,True,False
-2026,Texas,TX,State House,15,general,Moniqua S. Scott,Democratic,32079.0,40.02,False,False
-2026,Texas,TX,State House,15,general,Jessi Cowart,Libertarian,2521.0,3.14,False,False
-2026,Texas,TX,State House,16,general,Will Metcalf,Republican,55799.0,71.33,True,True
-2026,Texas,TX,State House,16,general,Bobbie Clayton,Democratic,22427.0,28.67,False,False
-2026,Texas,TX,State House,17,general,Stan Gerdes,Republican,41530.0,56.02,True,True
-2026,Texas,TX,State House,17,general,Mary Elizabeth Klenz,Democratic,32609.0,43.98,False,False
-2026,Texas,TX,State House,18,general,Janis Holt,Republican,48464.0,72.17,True,True
-2026,Texas,TX,State House,18,general,Valorie Barton,Democratic,18684.0,27.83,False,False
-2026,Texas,TX,State House,19,general,Ellen Troxclair,Republican,75807.0,68.08,True,True
-2026,Texas,TX,State House,19,general,Tom Luck,Democratic,35541.0,31.92,False,False
-2026,Texas,TX,State House,20,general,Terry Wilson,Republican,51953.0,52.18,True,True
-2026,Texas,TX,State House,20,general,Matthias-Jonah Early,Democratic,47610.0,47.82,False,False
-2026,Texas,TX,State House,21,general,Ray Callas,Republican,46033.0,72.48,True,False
-2026,Texas,TX,State House,21,general,"Jacqueline ""Jacky"" Hernandez",Democratic,17474.0,27.52,False,False
-2026,Texas,TX,State House,22,general,Christian Manuel,Democratic,32318.0,100.0,True,True
-2026,Texas,TX,State House,23,general,Terri Leo-Wilson,Republican,38060.0,56.02,True,True
-2026,Texas,TX,State House,23,general,Cheryl Lynn Clark,Democratic,29879.0,43.98,False,False
-2026,Texas,TX,State House,24,general,Greg Bonnen,Republican,51488.0,61.54,True,True
-2026,Texas,TX,State House,24,general,Frank N. Carr,Democratic,32176.0,38.46,False,False
-2026,Texas,TX,State House,25,general,Cody Vasut,Republican,34714.0,50.83,True,True
-2026,Texas,TX,State House,25,general,Mike Meadors,Democratic,33581.0,49.17,False,False
-2026,Texas,TX,State House,26,general,Matt Morgan,Republican,36853.0,50.07,True,True
-2026,Texas,TX,State House,26,general,"Elizabeth ""Eliz"" Markowitz",Democratic,36743.0,49.93,False,False
-2026,Texas,TX,State House,27,general,Ron Reynolds,Democratic,60640.0,76.23,True,True
-2026,Texas,TX,State House,27,general,Max Alalibo,Republican,18906.0,23.77,False,False
-2026,Texas,TX,State House,28,general,Sandy Ibáñez,Democratic,45550.0,50.9,True,False
-2026,Texas,TX,State House,28,general,Gary Gates,Republican,43937.0,49.1,False,True
-2026,Texas,TX,State House,29,general,Jeff Barry,Republican,36507.0,50.86,True,True
-2026,Texas,TX,State House,29,general,Karen Reeder,Democratic,35270.0,49.14,False,False
-2026,Texas,TX,State House,30,general,AJ Louderback,Republican,44188.0,71.62,True,True
-2026,Texas,TX,State House,30,general,Crystal Sedillo,Democratic,17510.0,28.38,False,False
-2026,Texas,TX,State House,31,general,Ryan Guillen,Republican,33799.0,61.98,True,True
-2026,Texas,TX,State House,31,general,"Jennifer ""JJ"" Dominguez",Democratic,20730.0,38.02,False,False
-2026,Texas,TX,State House,32,general,Todd Hunter,Republican,40075.0,60.35,True,True
-2026,Texas,TX,State House,32,general,Gabriel Lazano Marroquin,Democratic,26330.0,39.65,False,False
-2026,Texas,TX,State House,33,general,Katrina Pierson,Republican,46630.0,55.33,True,True
-2026,Texas,TX,State House,33,general,Orlando Lopez,Democratic,37651.0,44.67,False,False
-2026,Texas,TX,State House,34,general,Stephanie Guerrero Sáenz,Democratic,23868.0,55.58,True,False
-2026,Texas,TX,State House,34,general,Denise Villalobos,Republican,19074.0,44.42,False,True
-2026,Texas,TX,State House,35,general,Oscar Longoria,Democratic,26214.0,75.0,True,True
-2026,Texas,TX,State House,35,general,Oscar Rosa,Republican,8736.0,25.0,False,False
-2026,Texas,TX,State House,36,general,Sergio Muñoz,Democratic,33326.0,100.0,True,True
-2026,Texas,TX,State House,37,general,Oziel Ochoa,Democratic,28296.0,57.99,True,False
-2026,Texas,TX,State House,37,general,Janie Lopez,Republican,20499.0,42.01,False,True
-2026,Texas,TX,State House,38,general,Erin Gamez,Democratic,30507.0,75.08,True,True
-2026,Texas,TX,State House,38,general,Laura E. Cisneros,Republican,10123.0,24.92,False,False
-2026,Texas,TX,State House,39,general,Armando Martinez,Democratic,36268.0,100.0,True,True
-2026,Texas,TX,State House,40,general,Terry Canales,Democratic,32213.0,74.62,True,True
-2026,Texas,TX,State House,40,general,Celeste Cabrera-Huff,Republican,10954.0,25.38,False,False
-2026,Texas,TX,State House,41,general,Julio Salinas,Democratic,36096.0,68.01,True,False
-2026,Texas,TX,State House,41,general,Gary Groves,Republican,16979.0,31.99,False,False
-2026,Texas,TX,State House,42,general,Richard Raymond,Democratic,30705.0,71.28,True,True
-2026,Texas,TX,State House,42,general,Teresa Johnson-Hernandez,Republican,12372.0,28.72,False,False
-2026,Texas,TX,State House,43,general,José Manuel Lozano,Republican,31686.0,58.86,True,True
-2026,Texas,TX,State House,43,general,Jeffrey T. Jackson,Democratic,22150.0,41.14,False,False
-2026,Texas,TX,State House,44,general,Alan Schoolcraft,Republican,42913.0,56.65,True,True
-2026,Texas,TX,State House,44,general,Eric Norman,Democratic,32840.0,43.35,False,False
-2026,Texas,TX,State House,45,general,Erin Zwiener,Democratic,62436.0,67.93,True,True
-2026,Texas,TX,State House,45,general,Tennyson G. Moreno,Republican,29482.0,32.07,False,False
-2026,Texas,TX,State House,46,general,Sheryl Cole,Democratic,69322.0,100.0,True,True
-2026,Texas,TX,State House,47,general,Pooja Sethi,Democratic,57714.0,63.38,True,False
-2026,Texas,TX,State House,47,general,Jennifer Mushtaler,Republican,33352.0,36.62,False,False
-2026,Texas,TX,State House,48,general,Donna Howard,Democratic,72516.0,75.93,True,True
-2026,Texas,TX,State House,48,general,Anthony Gupta,Republican,22983.0,24.07,False,False
-2026,Texas,TX,State House,49,general,Montserrat Garibay,Democratic,79000.0,89.94,True,False
-2026,Texas,TX,State House,49,general,Arshia Papari,Green,8835.0,10.06,False,False
-2026,Texas,TX,State House,50,general,Samantha Lopez Resendez,Democratic,48939.0,82.26,True,False
-2026,Texas,TX,State House,50,general,Howard Olsen,Republican,10556.0,17.74,False,False
-2026,Texas,TX,State House,51,general,Lulu Flores,Democratic,54980.0,85.5,True,True
-2026,Texas,TX,State House,51,general,Jessica Martinez,Republican,9322.0,14.5,False,False
-2026,Texas,TX,State House,52,general,Chris Jimenez,Democratic,56685.0,53.88,True,False
-2026,Texas,TX,State House,52,general,Caroline Harris Davila,Republican,48516.0,46.12,False,True
-2026,Texas,TX,State House,53,general,Wes Virdell,Republican,61663.0,72.97,True,True
-2026,Texas,TX,State House,53,general,Kathryn Hartmann,Democratic,22845.0,27.03,False,False
-2026,Texas,TX,State House,54,general,Brad Buckley,Republican,26213.0,53.84,True,True
-2026,Texas,TX,State House,54,general,Dawn Richardson,Democratic,22471.0,46.16,False,False
-2026,Texas,TX,State House,55,general,Amelia Rabroker,Democratic,30506.0,50.37,True,False
-2026,Texas,TX,State House,55,general,Hillary Hickland,Republican,30063.0,49.63,False,True
-2026,Texas,TX,State House,56,general,Pat Curry,Republican,42190.0,61.01,True,True
-2026,Texas,TX,State House,56,general,Ashley Bean Thornton,Democratic,26964.0,38.99,False,False
-2026,Texas,TX,State House,57,general,Richard Hayes,Republican,40357.0,50.62,True,True
-2026,Texas,TX,State House,57,general,Ray Stith,Democratic,37468.0,46.99,False,False
-2026,Texas,TX,State House,57,general,Darren Hamilton,Libertarian,1908.0,2.39,False,False
-2026,Texas,TX,State House,58,general,Helen Kerwin,Republican,49275.0,67.75,True,True
-2026,Texas,TX,State House,58,general,Chris Oldham,Democratic,23454.0,32.25,False,False
-2026,Texas,TX,State House,59,general,Shelby Slawson,Republican,49081.0,74.67,True,True
-2026,Texas,TX,State House,59,general,Andrew Turner,Democratic,16650.0,25.33,False,False
-2026,Texas,TX,State House,60,general,Mike Olcott,Republican,69534.0,78.77,True,True
-2026,Texas,TX,State House,60,general,Krissy Guess,Democratic,18745.0,21.23,False,False
-2026,Texas,TX,State House,61,general,Keresa Richardson,Republican,44936.0,49.07,True,True
-2026,Texas,TX,State House,61,general,Brittany Black,Democratic,44929.0,49.07,False,False
-2026,Texas,TX,State House,61,general,Anissa Chilmeran,Green,1704.0,1.86,False,False
-2026,Texas,TX,State House,62,general,Shelley Luther,Republican,52907.0,73.49,True,True
-2026,Texas,TX,State House,62,general,Catherine Thorne,Democratic,19083.0,26.51,False,False
-2026,Texas,TX,State House,63,general,Denise Wooten,Democratic,37477.0,51.08,True,False
-2026,Texas,TX,State House,63,general,Ben Bumgarner,Republican,35897.0,48.92,False,True
-2026,Texas,TX,State House,64,general,Andy Hopper,Republican,45677.0,54.49,True,True
-2026,Texas,TX,State House,64,general,Julie Evans,Democratic,38155.0,45.51,False,False
-2026,Texas,TX,State House,65,general,Mitch Little,Republican,47450.0,52.98,True,True
-2026,Texas,TX,State House,65,general,Detrick DeBurr,Democratic,42108.0,47.02,False,False
-2026,Texas,TX,State House,66,general,Matt Shaheen,Republican,47617.0,55.34,True,True
-2026,Texas,TX,State House,66,general,Sandeep Srivastava,Democratic,38425.0,44.66,False,False
-2026,Texas,TX,State House,67,general,Jeff Leach,Republican,42768.0,50.07,True,True
-2026,Texas,TX,State House,67,general,Jordan Wheatley,Democratic,42640.0,49.93,False,False
-2026,Texas,TX,State House,68,general,David Spiller,Republican,61871.0,82.78,True,True
-2026,Texas,TX,State House,68,general,Jasmine Henderson,Democratic,12871.0,17.22,False,False
-2026,Texas,TX,State House,69,general,James Frank,Republican,38831.0,71.75,True,True
-2026,Texas,TX,State House,69,general,Leilani Barnett,Democratic,15288.0,28.25,False,False
-2026,Texas,TX,State House,70,general,Mihaela Plesa,Democratic,38291.0,58.36,True,True
-2026,Texas,TX,State House,70,general,George Flint,Republican,27320.0,41.64,False,False
-2026,Texas,TX,State House,71,general,Jay Hardaway,Republican,41641.0,73.65,True,False
-2026,Texas,TX,State House,71,general,Diana Luna,Democratic,14897.0,26.35,False,False
-2026,Texas,TX,State House,72,general,Drew Darby,Republican,39035.0,73.09,True,True
-2026,Texas,TX,State House,72,general,Shiloh Salazar,Democratic,14374.0,26.91,False,False
-2026,Texas,TX,State House,73,general,Carrie Isaac,Republican,73830.0,65.08,True,True
-2026,Texas,TX,State House,73,general,Merrie Fox,Democratic,39620.0,34.92,False,False
-2026,Texas,TX,State House,74,general,Eddie Morales,Democratic,31299.0,64.64,True,True
-2026,Texas,TX,State House,74,general,Robert Garza,Republican,17121.0,35.36,False,False
-2026,Texas,TX,State House,75,general,Mary González,Democratic,36761.0,100.0,True,True
-2026,Texas,TX,State House,76,general,Suleman Lalani,Democratic,44433.0,66.21,True,True
-2026,Texas,TX,State House,76,general,Linda Howell,Republican,22681.0,33.79,False,False
-2026,Texas,TX,State House,77,general,Vincent Perez,Democratic,33969.0,79.38,True,True
-2026,Texas,TX,State House,77,general,Humberto Perez,Republican,8826.0,20.62,False,False
-2026,Texas,TX,State House,78,general,Joe Moody,Democratic,43250.0,100.0,True,True
-2026,Texas,TX,State House,79,general,Claudia Ordaz,Democratic,38325.0,71.72,True,True
-2026,Texas,TX,State House,79,general,Jesus Romero,Republican,15110.0,28.28,False,False
-2026,Texas,TX,State House,80,general,Cecilia Castellano,Democratic,24114.0,52.8,True,False
-2026,Texas,TX,State House,80,general,Don McLaughlin,Republican,21560.0,47.2,False,True
-2026,Texas,TX,State House,81,general,Brooks Landgraf,Republican,22397.0,67.5,True,True
-2026,Texas,TX,State House,81,general,Ceasar Sanchez,Democratic,10789.0,32.5,False,False
-2026,Texas,TX,State House,82,general,Tom Craddick,Republican,34615.0,73.37,True,True
-2026,Texas,TX,State House,82,general,Cathy Broadrick,Democratic,12563.0,26.63,False,False
-2026,Texas,TX,State House,83,general,Dustin Burrows,Republican,50471.0,73.48,True,True
-2026,Texas,TX,State House,83,general,Malik Williams,Democratic,18216.0,26.52,False,False
-2026,Texas,TX,State House,84,general,Carl Tepper,Republican,26152.0,53.2,True,True
-2026,Texas,TX,State House,84,general,Maggie Durham,Democratic,23010.0,46.8,False,False
-2026,Texas,TX,State House,85,general,"Dennis ""Goose"" Geesaman",Republican,51704.0,63.84,True,False
-2026,Texas,TX,State House,85,general,Lawrence Brandyburg,Democratic,29282.0,36.16,False,False
-2026,Texas,TX,State House,86,general,Holly Jeffreys,Republican,47187.0,75.74,True,False
-2026,Texas,TX,State House,86,general,Cullin Knutson,Democratic,15116.0,24.26,False,False
-2026,Texas,TX,State House,87,general,Caroline Fairly,Republican,30253.0,69.96,True,True
-2026,Texas,TX,State House,87,general,Diana Loya,Democratic,12991.0,30.04,False,False
-2026,Texas,TX,State House,88,general,Ken King,Republican,36530.0,78.04,True,True
-2026,Texas,TX,State House,88,general,Heather J. Wallace,Democratic,10282.0,21.96,False,False
-2026,Texas,TX,State House,89,general,Angie Carraway,Democratic,44406.0,50.83,True,False
-2026,Texas,TX,State House,89,general,Candy Noble,Republican,42953.0,49.17,False,True
-2026,Texas,TX,State House,90,general,Ramon Romero Jr.,Democratic,37556.0,100.0,True,True
-2026,Texas,TX,State House,91,general,David Lowe,Republican,33047.0,52.63,True,True
-2026,Texas,TX,State House,91,general,Yisak Worku,Democratic,29741.0,47.37,False,False
-2026,Texas,TX,State House,92,general,Salman Bhojani,Democratic,30583.0,66.96,True,True
-2026,Texas,TX,State House,92,general,J.P. Woodruff,Republican,15093.0,33.04,False,False
-2026,Texas,TX,State House,93,special general,Ericka Lomick (withdrawn),Democratic,39434.0,51.13,True,False
-2026,Texas,TX,State House,93,special general,Alan Blaylock,Republican,37684.0,48.87,False,False
-2026,Texas,TX,State House,93,general,Ericka Lomick (withdrawn),Democratic,39059.0,50.55,True,False
-2026,Texas,TX,State House,93,general,Alan Blaylock,Republican,38215.0,49.45,False,False
-2026,Texas,TX,State House,94,general,Katie O'Brien Duzan,Democratic,36799.0,52.49,True,False
-2026,Texas,TX,State House,94,general,Cheryl Bean,Republican,33309.0,47.51,False,False
-2026,Texas,TX,State House,95,general,Nicole Collier,Democratic,43569.0,100.0,True,True
-2026,Texas,TX,State House,96,general,Ebony M. Turner,Democratic,39599.0,52.74,True,False
-2026,Texas,TX,State House,96,general,Ellen Fleischmann,Republican,35486.0,47.26,False,False
-2026,Texas,TX,State House,97,general,Beth Llwellyn McLaughlin,Democratic,41097.0,50.91,True,False
-2026,Texas,TX,State House,97,general,John McQueeney,Republican,39635.0,49.09,False,True
-2026,Texas,TX,State House,98,general,Armin Mizani,Republican,51885.0,59.89,True,False
-2026,Texas,TX,State House,98,general,Cate Brennan,Democratic,34747.0,40.11,False,False
-2026,Texas,TX,State House,99,general,Charlie Geren,Republican,35175.0,52.9,True,True
-2026,Texas,TX,State House,99,general,Michelle Winder,Democratic,31313.0,47.1,False,False
-2026,Texas,TX,State House,100,general,Venton Jones,Democratic,34006.0,87.58,True,True
-2026,Texas,TX,State House,100,general,Jordan Scott Hoffnagle,Republican,4822.0,12.42,False,False
-2026,Texas,TX,State House,101,general,Junior Ezeonu,Democratic,46862.0,100.0,True,False
-2026,Texas,TX,State House,102,general,Ana-Maria Ramos,Democratic,31522.0,68.87,True,True
-2026,Texas,TX,State House,102,general,Bonnie Abadie,Republican,14250.0,31.13,False,False
-2026,Texas,TX,State House,103,general,Rafael Anchía,Democratic,37886.0,77.76,True,True
-2026,Texas,TX,State House,103,general,Melanie Medley-Thomas,Republican,10836.0,22.24,False,False
-2026,Texas,TX,State House,104,general,Jessica González,Democratic,35234.0,100.0,True,True
-2026,Texas,TX,State House,105,general,Terry Meza,Democratic,30307.0,100.0,True,True
-2026,Texas,TX,State House,106,general,Jared Patterson,Republican,47282.0,51.5,True,True
-2026,Texas,TX,State House,106,general,Joe Mayes,Democratic,44525.0,48.5,False,False
-2026,Texas,TX,State House,107,general,Linda Garcia,Democratic,31564.0,100.0,True,True
-2026,Texas,TX,State House,108,general,Morgan Meyer,Republican,51850.0,56.04,True,True
-2026,Texas,TX,State House,108,general,Allison Mitchell,Democratic,40668.0,43.96,False,False
-2026,Texas,TX,State House,109,general,Aicha Davis,Democratic,54172.0,83.93,True,True
-2026,Texas,TX,State House,109,general,Will Campbell,Republican,10375.0,16.07,False,False
-2026,Texas,TX,State House,110,general,Toni Rose,Democratic,32350.0,100.0,True,True
-2026,Texas,TX,State House,111,general,Yvonne Davis,Democratic,52018.0,100.0,True,True
-2026,Texas,TX,State House,112,general,Angie Chen Button,Republican,,,True,True
-2026,Texas,TX,State House,112,general,Zach Herbert,Democratic,,,False,False
-2026,Texas,TX,State House,113,general,Rhetta Bowers,Democratic,,,True,True
-2026,Texas,TX,State House,113,general,Stephen W. Stanley,Republican,,,False,False
-2026,Texas,TX,State House,114,general,John Bryant,Democratic,,,True,True
-2026,Texas,TX,State House,114,general,Tim McDonough,Republican,,,False,False
-2026,Texas,TX,State House,115,general,Cassandra Hernandez,Democratic,,,True,True
-2026,Texas,TX,State House,115,general,Danny Rosellini,Republican,,,False,False
-2026,Texas,TX,State House,116,general,Trey Martinez Fischer,Democratic,,,True,True
-2026,Texas,TX,State House,116,general,Rhett Rosenquest Smith,Republican,,,False,False
-2026,Texas,TX,State House,117,general,Philip Cortez,Democratic,,,True,True
-2026,Texas,TX,State House,117,general,Ben Mostyn,Republican,,,False,False
-2026,Texas,TX,State House,118,general,Jorge Borrego,Republican,,,True,False
-2026,Texas,TX,State House,118,general,Kristian Carranza,Democratic,,,False,False
-2026,Texas,TX,State House,119,general,Elizabeth Campos,Democratic,,,True,True
-2026,Texas,TX,State House,119,general,Melva Perez,Republican,,,False,False
-2026,Texas,TX,State House,120,general,Barbara Gervin-Hawkins,Democratic,,,True,True
-2026,Texas,TX,State House,121,general,Marc LaHood,Republican,,,True,True
-2026,Texas,TX,State House,121,general,Zack Dunn,Democratic,,,False,False
-2026,Texas,TX,State House,122,general,Mark Dorazio,Republican,,,True,True
-2026,Texas,TX,State House,122,general,Shelly Nickels,Democratic,,,False,False
-2026,Texas,TX,State House,123,general,Diego Bernal,Democratic,,,True,True
-2026,Texas,TX,State House,124,general,Josey Garcia,Democratic,,,True,True
-2026,Texas,TX,State House,124,general,Sylvia Soto,Republican,,,False,False
-2026,Texas,TX,State House,124,general,L.D. Howard,Write-in,,,False,False
-2026,Texas,TX,State House,125,general,Adrian Reyna,Democratic,,,True,False
-2026,Texas,TX,State House,125,general,Ricardo Martinez,Republican,,,False,False
-2026,Texas,TX,State House,126,general,Stan Stanart,Republican,,,True,False
-2026,Texas,TX,State House,126,general,Stephanie Bord,Democratic,,,False,False
-2026,Texas,TX,State House,127,general,Charles Cunningham,Republican,,,True,True
-2026,Texas,TX,State House,127,general,Michelle Williams,Democratic,,,False,False
-2026,Texas,TX,State House,128,general,Tom Butler,Republican,,,True,False
-2026,Texas,TX,State House,128,general,Desiree Klaus,Democratic,,,False,False
-2026,Texas,TX,State House,129,general,Scott Bowen,Republican,,,True,False
-2026,Texas,TX,State House,129,general,Albert Wittliff,Democratic,,,False,False
-2026,Texas,TX,State House,130,general,Tom Oliverson,Republican,,,True,True
-2026,Texas,TX,State House,130,general,Brett Robinson,Democratic,,,False,False
-2026,Texas,TX,State House,131,general,Staci Childs,Democratic,,,True,False
-2026,Texas,TX,State House,131,general,Scott Whitmarsh,Republican,,,False,False
-2026,Texas,TX,State House,132,general,Mike Schofield,Republican,39065.0,46.2,False,True
-2026,Texas,TX,State House,132,general,Sara McGee,Democratic,45498.0,53.8,True,False
-2026,Texas,TX,State House,133,general,Mano DeAyala,Republican,,,True,True
-2026,Texas,TX,State House,133,general,Josh Wallenstein,Democratic,,,False,False
-2026,Texas,TX,State House,134,general,Mike Michna,Republican,,,True,False
-2026,Texas,TX,State House,134,general,Ann Johnson,Democratic,,,False,True
-2026,Texas,TX,State House,135,general,Odus Evbagharu,Democratic,,,True,False
-2026,Texas,TX,State House,135,general,Liz Ramos,Republican,,,False,False
-2026,Texas,TX,State House,136,general,John Bucy III,Democratic,,,True,True
-2026,Texas,TX,State House,136,general,Theodore Schramm,Republican,,,False,False
-2026,Texas,TX,State House,137,general,Helen Zhou,Republican,,,True,False
-2026,Texas,TX,State House,137,general,Gene Wu,Democratic,,,False,True
-2026,Texas,TX,State House,138,general,Lacey Hull,Republican,,,True,True
-2026,Texas,TX,State House,138,general,Tyler Smith,Democratic,,,False,False
-2026,Texas,TX,State House,139,general,Charlene Ward Johnson,Democratic,,,True,True
-2026,Texas,TX,State House,139,general,Kyle Harding,Republican,,,False,False
-2026,Texas,TX,State House,140,general,Armando Walle,Democratic,,,True,True
-2026,Texas,TX,State House,140,general,Laura Garcia DeLeon,Republican,,,False,False
-2026,Texas,TX,State House,141,general,Senfronia Thompson,Democratic,,,True,True
-2026,Texas,TX,State House,141,general,Julie Hunt,Republican,,,False,False
-2026,Texas,TX,State House,142,general,Harold Dutton Jr.,Democratic,,,True,True
-2026,Texas,TX,State House,142,general,Heidi Hall,Republican,,,False,False
-2026,Texas,TX,State House,143,general,Ana Hernandez,Democratic,,,True,True
-2026,Texas,TX,State House,143,general,Frank Salazar,Republican,,,False,False
-2026,Texas,TX,State House,144,general,Mary Ann Perez,Democratic,,,True,True
-2026,Texas,TX,State House,144,general,David Flores,Republican,,,False,False
-2026,Texas,TX,State House,145,general,Christina Morales,Democratic,,,True,True
-2026,Texas,TX,State House,145,general,Inocensia Moreno,Republican,,,False,False
-2026,Texas,TX,State House,146,general,Lauren Ashley Simmons,Democratic,,,True,True
-2026,Texas,TX,State House,146,general,Alexandria Nicole Butler,Republican,,,False,False
-2026,Texas,TX,State House,147,general,Jolanda Jones,Democratic,,,True,True
-2026,Texas,TX,State House,147,general,Theodis Daniel,Republican,,,False,False
-2026,Texas,TX,State House,148,general,Penny Morales Shaw,Democratic,,,True,True
-2026,Texas,TX,State House,148,general,Amanda LaBrie,Republican,,,False,False
-2026,Texas,TX,State House,149,general,Darlene Breaux,Democratic,,,True,False
-2026,Texas,TX,State House,149,general,Dave Bennett,Republican,,,False,False
-2026,Texas,TX,State House,150,general,Valoree Swanson,Republican,,,True,True
-2026,Texas,TX,State House,150,general,A'Yonna Kellum,Democratic,,,False,False
+2026,Texas,TX,State House,1,general,Chris Spencer,Republican,44948,71.56,True,False
+2026,Texas,TX,State House,1,general,Sean Huffman,Democratic,17860,28.44,False,False
+2026,Texas,TX,State House,2,general,Brent Money,Republican,54383,75.57,True,True
+2026,Texas,TX,State House,2,general,Fatima La'Juan Muse,Democratic,17585,24.43,False,False
+2026,Texas,TX,State House,3,general,Kristen Plaisance,Republican,57057,67.08,True,False
+2026,Texas,TX,State House,3,general,Nicole King,Democratic,27998,32.92,False,False
+2026,Texas,TX,State House,4,general,Keith Bell,Republican,44595,57.51,True,True
+2026,Texas,TX,State House,4,general,Mark A. Moseley,Democratic,32950,42.49,False,False
+2026,Texas,TX,State House,5,general,Cole Hefner,Republican,54287,76.95,True,True
+2026,Texas,TX,State House,5,general,Hector Garza,Democratic,16259,23.05,False,False
+2026,Texas,TX,State House,6,general,Daniel Alders,Republican,44514,64.21,True,False
+2026,Texas,TX,State House,6,general,Lorenzo Johnson,Democratic,24816,35.79,False,False
+2026,Texas,TX,State House,7,general,Jay Dean,Republican,43889,67.31,True,True
+2026,Texas,TX,State House,7,general,Fantasha Allen,Democratic,21318,32.69,False,False
+2026,Texas,TX,State House,8,general,Cody Harris,Republican,46159,74.65,True,True
+2026,Texas,TX,State House,8,general,Jeff Chavez,Democratic,15679,25.35,False,False
+2026,Texas,TX,State House,9,general,Rocky Thigpen,Republican,49997,73.83,True,False
+2026,Texas,TX,State House,9,general,Shelly Tatum,Democratic,17725,26.17,False,False
+2026,Texas,TX,State House,10,general,Brian Harrison,Republican,46583,54.33,True,True
+2026,Texas,TX,State House,10,general,Michael Myers,Democratic,39150,45.67,False,False
+2026,Texas,TX,State House,11,general,Joanne Shofner,Republican,44050,70.76,True,True
+2026,Texas,TX,State House,11,general,Roxanne Lathan,Democratic,18207,29.24,False,False
+2026,Texas,TX,State House,12,general,Trey Wharton,Republican,51160,70.23,True,True
+2026,Texas,TX,State House,12,general,Andie Ho,Democratic,21691,29.77,False,False
+2026,Texas,TX,State House,13,general,Angelia Orr,Republican,40732,68.44,True,True
+2026,Texas,TX,State House,13,general,Albert Hunter,Democratic,18782,31.56,False,False
+2026,Texas,TX,State House,14,general,Janet Dudding,Democratic,30854,49.0,True,False
+2026,Texas,TX,State House,14,general,Paul Dyson,Republican,30545,48.51,False,True
+2026,Texas,TX,State House,14,general,Jeff Miller,Libertarian,1569,2.49,False,False
+2026,Texas,TX,State House,15,general,Brad Bailey,Republican,45562,56.84,True,False
+2026,Texas,TX,State House,15,general,Moniqua S. Scott,Democratic,32079,40.02,False,False
+2026,Texas,TX,State House,15,general,Jessi Cowart,Libertarian,2521,3.14,False,False
+2026,Texas,TX,State House,16,general,Will Metcalf,Republican,55799,71.33,True,True
+2026,Texas,TX,State House,16,general,Bobbie Clayton,Democratic,22427,28.67,False,False
+2026,Texas,TX,State House,17,general,Stan Gerdes,Republican,41530,56.02,True,True
+2026,Texas,TX,State House,17,general,Mary Elizabeth Klenz,Democratic,32609,43.98,False,False
+2026,Texas,TX,State House,18,general,Janis Holt,Republican,48464,72.17,True,True
+2026,Texas,TX,State House,18,general,Valorie Barton,Democratic,18684,27.83,False,False
+2026,Texas,TX,State House,19,general,Ellen Troxclair,Republican,75807,68.08,True,True
+2026,Texas,TX,State House,19,general,Tom Luck,Democratic,35541,31.92,False,False
+2026,Texas,TX,State House,20,general,Terry Wilson,Republican,51953,52.18,True,True
+2026,Texas,TX,State House,20,general,Matthias-Jonah Early,Democratic,47610,47.82,False,False
+2026,Texas,TX,State House,21,general,Ray Callas,Republican,46033,72.48,True,False
+2026,Texas,TX,State House,21,general,"Jacqueline ""Jacky"" Hernandez",Democratic,17474,27.52,False,False
+2026,Texas,TX,State House,22,general,Christian Manuel,Democratic,32318,100.0,True,True
+2026,Texas,TX,State House,23,general,Terri Leo-Wilson,Republican,38060,56.02,True,True
+2026,Texas,TX,State House,23,general,Cheryl Lynn Clark,Democratic,29879,43.98,False,False
+2026,Texas,TX,State House,24,general,Greg Bonnen,Republican,51488,61.54,True,True
+2026,Texas,TX,State House,24,general,Frank N. Carr,Democratic,32176,38.46,False,False
+2026,Texas,TX,State House,25,general,Cody Vasut,Republican,34714,50.83,True,True
+2026,Texas,TX,State House,25,general,Mike Meadors,Democratic,33581,49.17,False,False
+2026,Texas,TX,State House,26,general,Matt Morgan,Republican,36853,50.07,True,True
+2026,Texas,TX,State House,26,general,"Elizabeth ""Eliz"" Markowitz",Democratic,36743,49.93,False,False
+2026,Texas,TX,State House,27,general,Ron Reynolds,Democratic,60640,76.23,True,True
+2026,Texas,TX,State House,27,general,Max Alalibo,Republican,18906,23.77,False,False
+2026,Texas,TX,State House,28,general,Sandy Ibáñez,Democratic,45550,50.9,True,False
+2026,Texas,TX,State House,28,general,Gary Gates,Republican,43937,49.1,False,True
+2026,Texas,TX,State House,29,general,Jeff Barry,Republican,36507,50.86,True,True
+2026,Texas,TX,State House,29,general,Karen Reeder,Democratic,35270,49.14,False,False
+2026,Texas,TX,State House,30,general,AJ Louderback,Republican,44188,71.62,True,True
+2026,Texas,TX,State House,30,general,Crystal Sedillo,Democratic,17510,28.38,False,False
+2026,Texas,TX,State House,31,general,Ryan Guillen,Republican,33799,61.98,True,True
+2026,Texas,TX,State House,31,general,"Jennifer ""JJ"" Dominguez",Democratic,20730,38.02,False,False
+2026,Texas,TX,State House,32,general,Todd Hunter,Republican,40075,60.35,True,True
+2026,Texas,TX,State House,32,general,Gabriel Lazano Marroquin,Democratic,26330,39.65,False,False
+2026,Texas,TX,State House,33,general,Katrina Pierson,Republican,46630,55.33,True,True
+2026,Texas,TX,State House,33,general,Orlando Lopez,Democratic,37651,44.67,False,False
+2026,Texas,TX,State House,34,general,Stephanie Guerrero Sáenz,Democratic,23868,55.58,True,False
+2026,Texas,TX,State House,34,general,Denise Villalobos,Republican,19074,44.42,False,True
+2026,Texas,TX,State House,35,general,Oscar Longoria,Democratic,26214,75.0,True,True
+2026,Texas,TX,State House,35,general,Oscar Rosa,Republican,8736,25.0,False,False
+2026,Texas,TX,State House,36,general,Sergio Muñoz,Democratic,33326,100.0,True,True
+2026,Texas,TX,State House,37,general,Oziel Ochoa,Democratic,28296,57.99,True,False
+2026,Texas,TX,State House,37,general,Janie Lopez,Republican,20499,42.01,False,True
+2026,Texas,TX,State House,38,general,Erin Gamez,Democratic,30507,75.08,True,True
+2026,Texas,TX,State House,38,general,Laura E. Cisneros,Republican,10123,24.92,False,False
+2026,Texas,TX,State House,39,general,Armando Martinez,Democratic,36268,100.0,True,True
+2026,Texas,TX,State House,40,general,Terry Canales,Democratic,32213,74.62,True,True
+2026,Texas,TX,State House,40,general,Celeste Cabrera-Huff,Republican,10954,25.38,False,False
+2026,Texas,TX,State House,41,general,Julio Salinas,Democratic,36096,68.01,True,False
+2026,Texas,TX,State House,41,general,Gary Groves,Republican,16979,31.99,False,False
+2026,Texas,TX,State House,42,general,Richard Raymond,Democratic,30705,71.28,True,True
+2026,Texas,TX,State House,42,general,Teresa Johnson-Hernandez,Republican,12372,28.72,False,False
+2026,Texas,TX,State House,43,general,José Manuel Lozano,Republican,31686,58.86,True,True
+2026,Texas,TX,State House,43,general,Jeffrey T. Jackson,Democratic,22150,41.14,False,False
+2026,Texas,TX,State House,44,general,Alan Schoolcraft,Republican,42913,56.65,True,True
+2026,Texas,TX,State House,44,general,Eric Norman,Democratic,32840,43.35,False,False
+2026,Texas,TX,State House,45,general,Erin Zwiener,Democratic,62436,67.93,True,True
+2026,Texas,TX,State House,45,general,Tennyson G. Moreno,Republican,29482,32.07,False,False
+2026,Texas,TX,State House,46,general,Sheryl Cole,Democratic,69322,100.0,True,True
+2026,Texas,TX,State House,47,general,Pooja Sethi,Democratic,57714,63.38,True,False
+2026,Texas,TX,State House,47,general,Jennifer Mushtaler,Republican,33352,36.62,False,False
+2026,Texas,TX,State House,48,general,Donna Howard,Democratic,72516,75.93,True,True
+2026,Texas,TX,State House,48,general,Anthony Gupta,Republican,22983,24.07,False,False
+2026,Texas,TX,State House,49,general,Montserrat Garibay,Democratic,79000,89.94,True,False
+2026,Texas,TX,State House,49,general,Arshia Papari,Green,8835,10.06,False,False
+2026,Texas,TX,State House,50,general,Samantha Lopez Resendez,Democratic,48939,82.26,True,False
+2026,Texas,TX,State House,50,general,Howard Olsen,Republican,10556,17.74,False,False
+2026,Texas,TX,State House,51,general,Lulu Flores,Democratic,54980,85.5,True,True
+2026,Texas,TX,State House,51,general,Jessica Martinez,Republican,9322,14.5,False,False
+2026,Texas,TX,State House,52,general,Chris Jimenez,Democratic,56685,53.88,True,False
+2026,Texas,TX,State House,52,general,Caroline Harris Davila,Republican,48516,46.12,False,True
+2026,Texas,TX,State House,53,general,Wes Virdell,Republican,61663,72.97,True,True
+2026,Texas,TX,State House,53,general,Kathryn Hartmann,Democratic,22845,27.03,False,False
+2026,Texas,TX,State House,54,general,Brad Buckley,Republican,26213,53.84,True,True
+2026,Texas,TX,State House,54,general,Dawn Richardson,Democratic,22471,46.16,False,False
+2026,Texas,TX,State House,55,general,Amelia Rabroker,Democratic,30506,50.37,True,False
+2026,Texas,TX,State House,55,general,Hillary Hickland,Republican,30063,49.63,False,True
+2026,Texas,TX,State House,56,general,Pat Curry,Republican,42190,61.01,True,True
+2026,Texas,TX,State House,56,general,Ashley Bean Thornton,Democratic,26964,38.99,False,False
+2026,Texas,TX,State House,57,general,Richard Hayes,Republican,40357,50.62,True,True
+2026,Texas,TX,State House,57,general,Ray Stith,Democratic,37468,46.99,False,False
+2026,Texas,TX,State House,57,general,Darren Hamilton,Libertarian,1908,2.39,False,False
+2026,Texas,TX,State House,58,general,Helen Kerwin,Republican,49275,67.75,True,True
+2026,Texas,TX,State House,58,general,Chris Oldham,Democratic,23454,32.25,False,False
+2026,Texas,TX,State House,59,general,Shelby Slawson,Republican,49081,74.67,True,True
+2026,Texas,TX,State House,59,general,Andrew Turner,Democratic,16650,25.33,False,False
+2026,Texas,TX,State House,60,general,Mike Olcott,Republican,69534,78.77,True,True
+2026,Texas,TX,State House,60,general,Krissy Guess,Democratic,18745,21.23,False,False
+2026,Texas,TX,State House,61,general,Keresa Richardson,Republican,44936,49.07,True,True
+2026,Texas,TX,State House,61,general,Brittany Black,Democratic,44929,49.07,False,False
+2026,Texas,TX,State House,61,general,Anissa Chilmeran,Green,1704,1.86,False,False
+2026,Texas,TX,State House,62,general,Shelley Luther,Republican,52907,73.49,True,True
+2026,Texas,TX,State House,62,general,Catherine Thorne,Democratic,19083,26.51,False,False
+2026,Texas,TX,State House,63,general,Denise Wooten,Democratic,37477,51.08,True,False
+2026,Texas,TX,State House,63,general,Ben Bumgarner,Republican,35897,48.92,False,True
+2026,Texas,TX,State House,64,general,Andy Hopper,Republican,45677,54.49,True,True
+2026,Texas,TX,State House,64,general,Julie Evans,Democratic,38155,45.51,False,False
+2026,Texas,TX,State House,65,general,Mitch Little,Republican,47450,52.98,True,True
+2026,Texas,TX,State House,65,general,Detrick DeBurr,Democratic,42108,47.02,False,False
+2026,Texas,TX,State House,66,general,Matt Shaheen,Republican,47617,55.34,True,True
+2026,Texas,TX,State House,66,general,Sandeep Srivastava,Democratic,38425,44.66,False,False
+2026,Texas,TX,State House,67,general,Jeff Leach,Republican,42768,50.07,True,True
+2026,Texas,TX,State House,67,general,Jordan Wheatley,Democratic,42640,49.93,False,False
+2026,Texas,TX,State House,68,general,David Spiller,Republican,61871,82.78,True,True
+2026,Texas,TX,State House,68,general,Jasmine Henderson,Democratic,12871,17.22,False,False
+2026,Texas,TX,State House,69,general,James Frank,Republican,38831,71.75,True,True
+2026,Texas,TX,State House,69,general,Leilani Barnett,Democratic,15288,28.25,False,False
+2026,Texas,TX,State House,70,general,Mihaela Plesa,Democratic,38291,58.36,True,True
+2026,Texas,TX,State House,70,general,George Flint,Republican,27320,41.64,False,False
+2026,Texas,TX,State House,71,general,Jay Hardaway,Republican,41641,73.65,True,False
+2026,Texas,TX,State House,71,general,Diana Luna,Democratic,14897,26.35,False,False
+2026,Texas,TX,State House,72,general,Drew Darby,Republican,39035,73.09,True,True
+2026,Texas,TX,State House,72,general,Shiloh Salazar,Democratic,14374,26.91,False,False
+2026,Texas,TX,State House,73,general,Carrie Isaac,Republican,73830,65.08,True,True
+2026,Texas,TX,State House,73,general,Merrie Fox,Democratic,39620,34.92,False,False
+2026,Texas,TX,State House,74,general,Eddie Morales,Democratic,31299,64.64,True,True
+2026,Texas,TX,State House,74,general,Robert Garza,Republican,17121,35.36,False,False
+2026,Texas,TX,State House,75,general,Mary González,Democratic,36761,100.0,True,True
+2026,Texas,TX,State House,76,general,Suleman Lalani,Democratic,44433,66.21,True,True
+2026,Texas,TX,State House,76,general,Linda Howell,Republican,22681,33.79,False,False
+2026,Texas,TX,State House,77,general,Vincent Perez,Democratic,33969,79.38,True,True
+2026,Texas,TX,State House,77,general,Humberto Perez,Republican,8826,20.62,False,False
+2026,Texas,TX,State House,78,general,Joe Moody,Democratic,43250,100.0,True,True
+2026,Texas,TX,State House,79,general,Claudia Ordaz,Democratic,38325,71.72,True,True
+2026,Texas,TX,State House,79,general,Jesus Romero,Republican,15110,28.28,False,False
+2026,Texas,TX,State House,80,general,Cecilia Castellano,Democratic,24114,52.8,True,False
+2026,Texas,TX,State House,80,general,Don McLaughlin,Republican,21560,47.2,False,True
+2026,Texas,TX,State House,81,general,Brooks Landgraf,Republican,22397,67.5,True,True
+2026,Texas,TX,State House,81,general,Ceasar Sanchez,Democratic,10789,32.5,False,False
+2026,Texas,TX,State House,82,general,Tom Craddick,Republican,34615,73.37,True,True
+2026,Texas,TX,State House,82,general,Cathy Broadrick,Democratic,12563,26.63,False,False
+2026,Texas,TX,State House,83,general,Dustin Burrows,Republican,50471,73.48,True,True
+2026,Texas,TX,State House,83,general,Malik Williams,Democratic,18216,26.52,False,False
+2026,Texas,TX,State House,84,general,Carl Tepper,Republican,26152,53.2,True,True
+2026,Texas,TX,State House,84,general,Maggie Durham,Democratic,23010,46.8,False,False
+2026,Texas,TX,State House,85,general,"Dennis ""Goose"" Geesaman",Republican,51704,63.84,True,False
+2026,Texas,TX,State House,85,general,Lawrence Brandyburg,Democratic,29282,36.16,False,False
+2026,Texas,TX,State House,86,general,Holly Jeffreys,Republican,47187,75.74,True,False
+2026,Texas,TX,State House,86,general,Cullin Knutson,Democratic,15116,24.26,False,False
+2026,Texas,TX,State House,87,general,Caroline Fairly,Republican,30253,69.96,True,True
+2026,Texas,TX,State House,87,general,Diana Loya,Democratic,12991,30.04,False,False
+2026,Texas,TX,State House,88,general,Ken King,Republican,36530,78.04,True,True
+2026,Texas,TX,State House,88,general,Heather J. Wallace,Democratic,10282,21.96,False,False
+2026,Texas,TX,State House,89,general,Angie Carraway,Democratic,44406,50.83,True,False
+2026,Texas,TX,State House,89,general,Candy Noble,Republican,42953,49.17,False,True
+2026,Texas,TX,State House,90,general,Ramon Romero Jr.,Democratic,37556,100.0,True,True
+2026,Texas,TX,State House,91,general,David Lowe,Republican,33047,52.63,True,True
+2026,Texas,TX,State House,91,general,Yisak Worku,Democratic,29741,47.37,False,False
+2026,Texas,TX,State House,92,general,Salman Bhojani,Democratic,30583,66.96,True,True
+2026,Texas,TX,State House,92,general,J.P. Woodruff,Republican,15093,33.04,False,False
+2026,Texas,TX,State House,93,special general,Ericka Lomick (withdrawn),Democratic,39434,51.13,True,False
+2026,Texas,TX,State House,93,special general,Alan Blaylock,Republican,37684,48.87,False,False
+2026,Texas,TX,State House,93,general,Ericka Lomick (withdrawn),Democratic,39059,50.55,True,False
+2026,Texas,TX,State House,93,general,Alan Blaylock,Republican,38215,49.45,False,False
+2026,Texas,TX,State House,94,general,Katie O'Brien Duzan,Democratic,36799,52.49,True,False
+2026,Texas,TX,State House,94,general,Cheryl Bean,Republican,33309,47.51,False,False
+2026,Texas,TX,State House,95,general,Nicole Collier,Democratic,43569,100.0,True,True
+2026,Texas,TX,State House,96,general,Ebony M. Turner,Democratic,39599,52.74,True,False
+2026,Texas,TX,State House,96,general,Ellen Fleischmann,Republican,35486,47.26,False,False
+2026,Texas,TX,State House,97,general,Beth Llwellyn McLaughlin,Democratic,41097,50.91,True,False
+2026,Texas,TX,State House,97,general,John McQueeney,Republican,39635,49.09,False,True
+2026,Texas,TX,State House,98,general,Armin Mizani,Republican,51885,59.89,True,False
+2026,Texas,TX,State House,98,general,Cate Brennan,Democratic,34747,40.11,False,False
+2026,Texas,TX,State House,99,general,Charlie Geren,Republican,35175,52.9,True,True
+2026,Texas,TX,State House,99,general,Michelle Winder,Democratic,31313,47.1,False,False
+2026,Texas,TX,State House,100,general,Venton Jones,Democratic,34006,87.58,True,True
+2026,Texas,TX,State House,100,general,Jordan Scott Hoffnagle,Republican,4822,12.42,False,False
+2026,Texas,TX,State House,101,general,Junior Ezeonu,Democratic,46862,100.0,True,False
+2026,Texas,TX,State House,102,general,Ana-Maria Ramos,Democratic,31522,68.87,True,True
+2026,Texas,TX,State House,102,general,Bonnie Abadie,Republican,14250,31.13,False,False
+2026,Texas,TX,State House,103,general,Rafael Anchía,Democratic,37886,77.76,True,True
+2026,Texas,TX,State House,103,general,Melanie Medley-Thomas,Republican,10836,22.24,False,False
+2026,Texas,TX,State House,104,general,Jessica González,Democratic,35234,100.0,True,True
+2026,Texas,TX,State House,105,general,Terry Meza,Democratic,30307,100.0,True,True
+2026,Texas,TX,State House,106,general,Jared Patterson,Republican,47282,51.5,True,True
+2026,Texas,TX,State House,106,general,Joe Mayes,Democratic,44525,48.5,False,False
+2026,Texas,TX,State House,107,general,Linda Garcia,Democratic,31564,100.0,True,True
+2026,Texas,TX,State House,108,general,Morgan Meyer,Republican,51850,56.04,True,True
+2026,Texas,TX,State House,108,general,Allison Mitchell,Democratic,40668,43.96,False,False
+2026,Texas,TX,State House,109,general,Aicha Davis,Democratic,54172,83.93,True,True
+2026,Texas,TX,State House,109,general,Will Campbell,Republican,10375,16.07,False,False
+2026,Texas,TX,State House,110,general,Toni Rose,Democratic,32350,100.0,True,True
+2026,Texas,TX,State House,111,general,Yvonne Davis,Democratic,52018,100.0,True,True
+2026,Texas,TX,State House,112,general,Zach Herbert,Democratic,43308,53.57,True,False
+2026,Texas,TX,State House,112,general,Angie Chen Button,Republican,37535,46.43,False,True
+2026,Texas,TX,State House,113,general,Rhetta Bowers,Democratic,37645,67.32,True,True
+2026,Texas,TX,State House,113,general,Stephen W. Stanley,Republican,18275,32.68,False,False
+2026,Texas,TX,State House,114,general,John Bryant,Democratic,43987,70.25,True,True
+2026,Texas,TX,State House,114,general,Tim McDonough,Republican,18628,29.75,False,False
+2026,Texas,TX,State House,115,general,Cassandra Hernandez,Democratic,40368,64.51,True,True
+2026,Texas,TX,State House,115,general,Danny Rosellini,Republican,22207,35.49,False,False
+2026,Texas,TX,State House,116,general,Trey Martinez Fischer,Democratic,39687,75.82,True,True
+2026,Texas,TX,State House,116,general,Rhett Rosenquest Smith,Republican,12655,24.18,False,False
+2026,Texas,TX,State House,117,general,Philip Cortez,Democratic,44893,69.3,True,True
+2026,Texas,TX,State House,117,general,Ben Mostyn,Republican,19892,30.7,False,False
+2026,Texas,TX,State House,118,general,Kristian Carranza,Democratic,42984,61.68,True,False
+2026,Texas,TX,State House,118,general,Jorge Borrego,Republican,26705,38.32,False,False
+2026,Texas,TX,State House,119,general,Elizabeth Campos,Democratic,39427,72.13,True,True
+2026,Texas,TX,State House,119,general,Melva Perez,Republican,15233,27.87,False,False
+2026,Texas,TX,State House,120,general,Barbara Gervin-Hawkins,Democratic,37740,100.0,True,True
+2026,Texas,TX,State House,121,general,Zack Dunn,Democratic,46622,54.11,True,False
+2026,Texas,TX,State House,121,general,Marc LaHood,Republican,39547,45.89,False,True
+2026,Texas,TX,State House,122,general,Mark Dorazio,Republican,50654,50.88,True,True
+2026,Texas,TX,State House,122,general,Shelly Nickels,Democratic,48904,49.12,False,False
+2026,Texas,TX,State House,123,general,Diego Bernal,Democratic,44640,100.0,True,True
+2026,Texas,TX,State House,124,general,Josey Garcia,Democratic,32482,73.1,True,True
+2026,Texas,TX,State House,124,general,Sylvia Soto,Republican,11923,26.83,False,False
+2026,Texas,TX,State House,124,general,L.D. Howard,Write-in,28,0.06,False,False
+2026,Texas,TX,State House,125,general,Adrian Reyna,Democratic,45477,67.56,True,False
+2026,Texas,TX,State House,125,general,Ricardo Martinez,Republican,21839,32.44,False,False
+2026,Texas,TX,State House,126,general,Stephanie Bord,Democratic,34078,50.21,True,False
+2026,Texas,TX,State House,126,general,Stan Stanart,Republican,33788,49.79,False,False
+2026,Texas,TX,State House,127,general,Michelle Williams,Democratic,40743,51.18,True,False
+2026,Texas,TX,State House,127,general,Charles Cunningham,Republican,38871,48.82,False,True
+2026,Texas,TX,State House,128,general,Tom Butler,Republican,31294,57.19,True,False
+2026,Texas,TX,State House,128,general,Desiree Klaus,Democratic,23422,42.81,False,False
+2026,Texas,TX,State House,129,general,Scott Bowen,Republican,37594,50.55,True,False
+2026,Texas,TX,State House,129,general,Albert Wittliff,Democratic,36773,49.45,False,False
+2026,Texas,TX,State House,130,general,Tom Oliverson,Republican,46763,58.56,True,True
+2026,Texas,TX,State House,130,general,Brett Robinson,Democratic,33089,41.44,False,False
+2026,Texas,TX,State House,131,general,Staci Childs,Democratic,36339,85.39,True,False
+2026,Texas,TX,State House,131,general,Scott Whitmarsh,Republican,6217,14.61,False,False
+2026,Texas,TX,State House,132,general,Sara McGee,Democratic,45596,53.81,True,False
+2026,Texas,TX,State House,132,general,Mike Schofield,Republican,39145,46.19,False,True
+2026,Texas,TX,State House,133,general,Mano DeAyala,Republican,35637,53.08,True,True
+2026,Texas,TX,State House,133,general,Josh Wallenstein,Democratic,31502,46.92,False,False
+2026,Texas,TX,State House,134,general,Ann Johnson,Democratic,60078,66.84,True,True
+2026,Texas,TX,State House,134,general,Mike Michna,Republican,29799,33.16,False,False
+2026,Texas,TX,State House,135,general,Odus Evbagharu,Democratic,37778,67.36,True,False
+2026,Texas,TX,State House,135,general,Liz Ramos,Republican,18308,32.64,False,False
+2026,Texas,TX,State House,136,general,John Bucy III,Democratic,47322,70.09,True,True
+2026,Texas,TX,State House,136,general,Theodore Schramm,Republican,20198,29.91,False,False
+2026,Texas,TX,State House,137,general,Gene Wu,Democratic,18290,70.34,True,True
+2026,Texas,TX,State House,137,general,Helen Zhou,Republican,7711,29.66,False,False
+2026,Texas,TX,State House,138,general,Tyler Smith,Democratic,34353,51.93,True,False
+2026,Texas,TX,State House,138,general,Lacey Hull,Republican,31802,48.07,False,True
+2026,Texas,TX,State House,139,general,Charlene Ward Johnson,Democratic,43925,78.27,True,True
+2026,Texas,TX,State House,139,general,Kyle Harding,Republican,12193,21.73,False,False
+2026,Texas,TX,State House,140,general,Armando Walle,Democratic,24289,81.22,True,True
+2026,Texas,TX,State House,140,general,Laura Garcia DeLeon,Republican,5617,18.78,False,False
+2026,Texas,TX,State House,141,general,Senfronia Thompson,Democratic,31530,86.93,True,True
+2026,Texas,TX,State House,141,general,Julie Hunt,Republican,4739,13.07,False,False
+2026,Texas,TX,State House,142,general,Harold Dutton Jr.,Democratic,39806,80.91,True,True
+2026,Texas,TX,State House,142,general,Heidi Hall,Republican,9392,19.09,False,False
+2026,Texas,TX,State House,143,general,Ana Hernandez,Democratic,27157,77.78,True,True
+2026,Texas,TX,State House,143,general,Frank Salazar,Republican,7759,22.22,False,False
+2026,Texas,TX,State House,144,general,Mary Ann Perez,Democratic,26264,70.27,True,True
+2026,Texas,TX,State House,144,general,David Flores,Republican,11111,29.73,False,False
+2026,Texas,TX,State House,145,general,Christina Morales,Democratic,43453,77.57,True,True
+2026,Texas,TX,State House,145,general,Inocensia Moreno,Republican,12564,22.43,False,False
+2026,Texas,TX,State House,146,general,Lauren Ashley Simmons,Democratic,42922,83.07,True,True
+2026,Texas,TX,State House,146,general,Alexandria Nicole Butler,Republican,8749,16.93,False,False
+2026,Texas,TX,State House,147,general,Jolanda Jones,Democratic,50730,84.29,True,True
+2026,Texas,TX,State House,147,general,Theodis Daniel,Republican,9458,15.71,False,False
+2026,Texas,TX,State House,148,general,Penny Morales Shaw,Democratic,32266,67.71,True,True
+2026,Texas,TX,State House,148,general,Amanda LaBrie,Republican,15390,32.29,False,False
+2026,Texas,TX,State House,149,general,Darlene Breaux,Democratic,28874,68.52,True,False
+2026,Texas,TX,State House,149,general,Dave Bennett,Republican,13266,31.48,False,False
+2026,Texas,TX,State House,150,general,A'Yonna Kellum,Democratic,34854,50.61,True,False
+2026,Texas,TX,State House,150,general,Valoree Swanson,Republican,34010,49.39,False,True
 2026,Utah,UT,State House,,general,File:Utah House of Reps 2026.svg,,,,True,False
 2026,Utah,UT,State House,,general,Source: State of Utah,,,,False,False
 2026,Utah,UT,State House,1,general,Thomas Peterson,Republican,,,True,False

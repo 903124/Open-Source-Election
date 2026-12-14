@@ -5114,10 +5114,11 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Connecticut,CT,governor,2026 Connecticut gubernatorial election,Candidate,Ryan Fazio,Republican,496466,38.29,False,False,2026 Connecticut gubernatorial election
 2026,Connecticut,CT,governor,2026 Connecticut gubernatorial election,Write-in,,,65,0.01,False,False,2026 Connecticut gubernatorial election
 2026,Connecticut,CT,governor,2026 Connecticut gubernatorial election,Total,,,1296548,100.0,False,False,2026 Connecticut gubernatorial election
-2026,Delaware,DE,attorney general,2026 Delaware Attorney General general election,Winning,Kathy Jennings,Democratic,240626,63.63,True,True,2026 Delaware Attorney General election
-2026,Delaware,DE,attorney general,2026 Delaware Attorney General general election,Candidate,David C. Graham,Republican,137516,36.37,False,False,2026 Delaware Attorney General election
-2026,Delaware,DE,attorney general,2026 Delaware Attorney General general election,Total,,,378142,100.0,False,False,2026 Delaware Attorney General election
-2026,Delaware,DE,state auditor,2026 Delaware State Auditor election,Winning,Lydia York,Democratic,227685,60.39,True,True,2026 Delaware State Auditor election
+2026,Delaware,DE,attorney general,2026 Delaware Attorney General election,Winning,Kathy Jennings,Democratic,240626,63.62,True,True,2026 Delaware Attorney General election
+2026,Delaware,DE,attorney general,2026 Delaware Attorney General election,Candidate,David C. Graham,Republican,137516,36.36,False,False,2026 Delaware Attorney General election
+2026,Delaware,DE,attorney general,2026 Delaware Attorney General election,Write-in,,,57,0.02,False,False,2026 Delaware Attorney General election
+2026,Delaware,DE,attorney general,2026 Delaware Attorney General election,Total,,,378199,100.0,False,False,2026 Delaware Attorney General election
+2026,Delaware,DE,state auditor,2026 Delaware State Auditor election,Winning,Lydia York,Democratic,227685,60.4,True,True,2026 Delaware State Auditor election
 2026,Delaware,DE,state auditor,2026 Delaware State Auditor election,Candidate,April Callaway,Republican,130928,34.73,False,False,2026 Delaware State Auditor election
 2026,Delaware,DE,state auditor,2026 Delaware State Auditor election,Candidate,Austin Cassidy,Independent,18380,4.88,False,False,2026 Delaware State Auditor election
 2026,Delaware,DE,state auditor,2026 Delaware State Auditor election,Total,,,376993,100.0,False,False,2026 Delaware State Auditor election
@@ -5751,7 +5752,7 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,South Carolina,SC,state auditor,2026 South Carolina State Comptroller election,Winning,Mike Burkhold,Republican,1048871,52.05,True,False,2026 South Carolina State Comptroller election
 2026,South Carolina,SC,state auditor,2026 South Carolina State Comptroller election,Candidate,Tiffany Boozer,Democratic,965343,47.91,False,False,2026 South Carolina State Comptroller election
 2026,South Carolina,SC,state auditor,2026 South Carolina State Comptroller election,Write-in,,,730,0.04,False,False,2026 South Carolina State Comptroller election
-2026,South Carolina,SC,state auditor,2026 South Carolina State Comptroller election,Total,,,2014358,100.0,False,False,2026 South Carolina State Comptroller election
+2026,South Carolina,SC,state auditor,2026 South Carolina State Comptroller election,Total,,,2014944,100.0,False,False,2026 South Carolina State Comptroller election
 2026,South Carolina,SC,state treasurer,2026 South Carolina State Treasurer election,Winning,Curtis Loftis,Republican,1062986,52.52,True,True,2026 South Carolina State Treasurer election
 2026,South Carolina,SC,state treasurer,2026 South Carolina State Treasurer election,Candidate,Vincent Coe,Democratic,959809,47.42,False,False,2026 South Carolina State Treasurer election
 2026,South Carolina,SC,state treasurer,2026 South Carolina State Treasurer election,Write-in,,,1107,0.06,False,False,2026 South Carolina State Treasurer election

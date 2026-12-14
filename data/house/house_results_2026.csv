@@ -100,7 +100,7 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2026,house,California,CA,23,,Jay Obernolte,Republican,,50.7,True,False,False
 2026,house,California,CA,23,,Tessa Lynn Hodge,Democratic,,49.3,False,False,False
 2026,house,California,CA,24,,Salud Carbajal,Democratic,,66.6,True,False,False
-2026,house,California,CA,24,,Bob Smith,Republican,,34.4,False,False,False
+2026,house,California,CA,24,,Bob Smith,Republican,,33.4,False,False,False
 2026,house,California,CA,25,,Raul Ruiz,Democratic,,66.2,True,False,False
 2026,house,California,CA,25,,Joe Males,Republican,,33.8,False,False,False
 2026,house,California,CA,26,,Jacqui Irwin,Democratic,,63.5,True,False,True
@@ -203,8 +203,8 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2026,house,Connecticut,CT,4,240057,Benjamin Wesley,Independent Party of Connecticut,4593,1.9,False,False,False
 2026,house,Connecticut,CT,5,253102,Jahana Hayes,Democratic,146370,57.8,True,False,False
 2026,house,Connecticut,CT,5,253102,Chris Shea,Republican,106670,42.1,False,False,False
-2026,house,Delaware,DE,AL,378703,Sarah McBride,Democratic,243687,64.4,True,False,False
-2026,house,Delaware,DE,AL,378703,Joseph Arminio,Republican,135016,35.6,False,False,False
+2026,house,Delaware,DE,AL,378915,Sarah McBride,Democratic,243687,64.3,True,False,False
+2026,house,Delaware,DE,AL,378915,Joseph Arminio,Republican,135016,35.6,False,False,False
 2026,house,Florida,FL,1,291123,Jimmy Patronis,Republican,181972,62.5,True,False,False
 2026,house,Florida,FL,1,291123,Gay Valimont,Democratic,103812,35.7,False,False,False
 2026,house,Florida,FL,1,291123,Tyler Davis,Independent,5339,1.8,False,False,False
