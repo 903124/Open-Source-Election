@@ -1,80 +1,80 @@
 year,state,state_code,chamber,district,race,candidate,party,votes,percentage,winner,incumbent
 2026,Alabama,AL,State House,10,special general,Marilyn Lands,Democratic,3715.0,62.3,True,False
 2026,Alabama,AL,State House,10,special general,Teddy Powell,Republican,2236.0,37.5,False,False
-2026,Alabama,AL,State House,1,general,Maurice McCaney,Republican,,,True,False
-2026,Alabama,AL,State House,2,general,Ben Harrison,Republican,,,True,True
-2026,Alabama,AL,State House,2,general,Rick Pressnell,Democratic,,,False,False
-2026,Alabama,AL,State House,3,general,Kerry Underwood,Republican,,,True,True
-2026,Alabama,AL,State House,4,general,Parker Moore,Republican,,,True,True
-2026,Alabama,AL,State House,4,general,Hanu Karlapalem,Democratic,,,False,False
-2026,Alabama,AL,State House,5,general,Danny Crawford,Republican,,,True,True
-2026,Alabama,AL,State House,5,general,Jessie Barcala,Democratic,,,False,False
-2026,Alabama,AL,State House,6,general,Andy Whitt,Republican,,,True,True
-2026,Alabama,AL,State House,7,general,Ernie Yarbrough,Republican,,,True,True
-2026,Alabama,AL,State House,7,general,Trent Ford,Independent,,,False,False
-2026,Alabama,AL,State House,7,general,Doc Mancuso,Independent,,,False,False
-2026,Alabama,AL,State House,8,general,Patrick Johnson,Republican,,,True,False
-2026,Alabama,AL,State House,8,general,Bruce Sparkman,Democratic,,,False,False
-2026,Alabama,AL,State House,9,general,Scott Stadthagen,Republican,,,True,True
-2026,Alabama,AL,State House,10,general,Marilyn Lands,Democratic,,,True,True
-2026,Alabama,AL,State House,10,general,Aaron Thomas,Republican,,,False,False
-2026,Alabama,AL,State House,11,general,Heath Allbright,Republican,,,True,True
-2026,Alabama,AL,State House,12,general,Cindy Myrex,Republican,,,True,True
-2026,Alabama,AL,State House,13,general,Mike Elliott,Republican,,,True,False
-2026,Alabama,AL,State House,14,general,Tim Wadsworth,Republican,,,True,False
-2026,Alabama,AL,State House,15,general,Leigh Hulsey,Republican,,,True,True
-2026,Alabama,AL,State House,15,general,Nell Brown,Democratic,,,False,False
-2026,Alabama,AL,State House,16,general,Bryan Brinyark,Republican,,,True,False
-2026,Alabama,AL,State House,16,general,Christian Martin,Democratic,,,False,False
-2026,Alabama,AL,State House,17,general,Phil Segraves,Republican,,,True,False
-2026,Alabama,AL,State House,18,general,Jamie Kiel,Republican,,,True,True
-2026,Alabama,AL,State House,19,general,Laura Hall,Democratic,,,True,False
-2026,Alabama,AL,State House,19,general,Donald Barnes,Republican,,,False,False
-2026,Alabama,AL,State House,20,general,James Lomax,Republican,,,True,True
-2026,Alabama,AL,State House,20,general,James Linderholm,Democratic,,,False,False
-2026,Alabama,AL,State House,21,general,Rex Reynolds,Republican,,,True,True
-2026,Alabama,AL,State House,21,general,Forrest Satterfield,Democratic,,,False,False
-2026,Alabama,AL,State House,22,general,Ritchie Whorton,Republican,,,True,True
-2026,Alabama,AL,State House,23,general,Mike Kirkland,Republican,,,True,True
-2026,Alabama,AL,State House,24,general,Nathaniel Ledbetter,Republican,,,True,True
-2026,Alabama,AL,State House,25,general,Phillip Rigsby,Republican,,,True,True
-2026,Alabama,AL,State House,25,general,Allison Montgomery,Democratic,,,False,False
-2026,Alabama,AL,State House,26,general,Brock Colvin,Republican,,,True,True
-2026,Alabama,AL,State House,27,general,Jeana Ross,Republican,,,True,True
-2026,Alabama,AL,State House,28,general,Mack Butler,Republican,,,True,True
-2026,Alabama,AL,State House,28,general,Robert Hunter,Democratic,,,False,False
-2026,Alabama,AL,State House,29,general,Mark Gidley,Republican,,,True,True
-2026,Alabama,AL,State House,30,general,Craig Lipscomb,Republican,,,True,True
-2026,Alabama,AL,State House,31,general,Troy Stubbs,Republican,,,True,True
-2026,Alabama,AL,State House,32,general,Debra Foster,Democratic,,,True,False
-2026,Alabama,AL,State House,32,general,Joey Callahan,Republican,,,False,False
-2026,Alabama,AL,State House,33,general,Ben Robbins,Republican,,,True,False
-2026,Alabama,AL,State House,34,general,David Standridge,Republican,,,True,True
-2026,Alabama,AL,State House,35,general,Steve Hurst,Republican,,,True,False
-2026,Alabama,AL,State House,35,general,Joseph Cleveland,Independent,,,False,False
-2026,Alabama,AL,State House,36,general,Randy Wood,Republican,,,True,True
-2026,Alabama,AL,State House,37,general,John Jacobs,Republican,,,True,False
-2026,Alabama,AL,State House,37,general,Michelle French,Democratic,,,False,False
-2026,Alabama,AL,State House,38,general,Kristin Nelson,Republican,,,True,True
-2026,Alabama,AL,State House,38,general,Hazel Floyd,Democratic,,,False,False
-2026,Alabama,AL,State House,39,general,Ginny Shaver,Republican,,,True,True
-2026,Alabama,AL,State House,40,general,Chad Robertson,Republican,,,True,True
-2026,Alabama,AL,State House,40,general,Pam Howard,Democratic,,,False,False
-2026,Alabama,AL,State House,41,general,Corley Ellis,Republican,,,True,True
-2026,Alabama,AL,State House,41,general,David Morgan,Democratic,,,False,False
-2026,Alabama,AL,State House,42,general,Ivan Smith,Republican,,,True,True
-2026,Alabama,AL,State House,43,general,Arnold Mooney,Republican,,,True,True
-2026,Alabama,AL,State House,43,general,Taylor Cook,Democratic,,,False,False
-2026,Alabama,AL,State House,44,general,Danny Garrett,Republican,,,True,True
-2026,Alabama,AL,State House,45,general,Susan DuBose,Republican,,,True,True
-2026,Alabama,AL,State House,45,general,Tony Kornegay Vaughn,Democratic,,,False,False
-2026,Alabama,AL,State House,46,general,David Faulkner,Republican,,,True,True
-2026,Alabama,AL,State House,47,general,Mike Shaw,Republican,,,True,True
-2026,Alabama,AL,State House,47,general,Jim Toomey,Democratic,,,False,False
-2026,Alabama,AL,State House,48,general,Lloyd Peeples,Republican,,,True,False
-2026,Alabama,AL,State House,49,general,Russell Bedsole,Republican,,,True,True
-2026,Alabama,AL,State House,50,general,Bill Morris,Republican,,,True,False
-2026,Alabama,AL,State House,50,general,Alan Thomas,Democratic,,,False,False
+2026,Alabama,AL,State House,1,general,Maurice McCaney,Republican,10500.0,96.63,True,False
+2026,Alabama,AL,State House,2,general,Ben Harrison,Republican,12784.0,72.89,True,True
+2026,Alabama,AL,State House,2,general,Rick Pressnell,Democratic,4724.0,26.94,False,False
+2026,Alabama,AL,State House,3,general,Kerry Underwood,Republican,8546.0,95.52,True,True
+2026,Alabama,AL,State House,4,general,Parker Moore,Republican,11064.0,59.23,True,True
+2026,Alabama,AL,State House,4,general,Hanu Karlapalem,Democratic,7594.0,40.66,False,False
+2026,Alabama,AL,State House,5,general,Danny Crawford,Republican,12668.0,62.96,True,True
+2026,Alabama,AL,State House,5,general,Jessie Barcala,Democratic,7434.0,36.95,False,False
+2026,Alabama,AL,State House,6,general,Andy Whitt,Republican,12484.0,93.65,True,True
+2026,Alabama,AL,State House,7,general,Ernie Yarbrough,Republican,8283.0,68.35,True,True
+2026,Alabama,AL,State House,7,general,Doc Mancuso,Independent,2161.0,17.83,False,False
+2026,Alabama,AL,State House,7,general,Trent Ford,Independent,1648.0,13.6,False,False
+2026,Alabama,AL,State House,8,general,Patrick Johnson,Republican,6630.0,52.37,True,False
+2026,Alabama,AL,State House,8,general,Janine Maria Jordan,Democratic,6028.0,47.61,False,False
+2026,Alabama,AL,State House,9,general,Scott Stadthagen,Republican,11218.0,98.41,True,True
+2026,Alabama,AL,State House,10,general,Marilyn Lands,Democratic,12372.0,60.19,True,True
+2026,Alabama,AL,State House,10,general,Aaron Thomas,Republican,8165.0,39.72,False,False
+2026,Alabama,AL,State House,11,general,Heath Allbright,Republican,12429.0,98.89,True,True
+2026,Alabama,AL,State House,12,general,Cindy Myrex,Republican,12288.0,98.17,True,True
+2026,Alabama,AL,State House,13,general,Mike Elliott,Republican,11572.0,98.58,True,False
+2026,Alabama,AL,State House,14,general,Tim Wadsworth,Republican,12751.0,99.13,True,True
+2026,Alabama,AL,State House,15,general,Nell Brown,Democratic,11071.0,51.23,True,False
+2026,Alabama,AL,State House,15,general,Leigh Hulsey,Republican,10527.0,48.72,False,True
+2026,Alabama,AL,State House,16,general,Bryan Brinyark,Republican,12587.0,82.83,True,True
+2026,Alabama,AL,State House,16,general,Christian Martin,Democratic,2598.0,17.1,False,False
+2026,Alabama,AL,State House,17,general,Phil Segraves,Republican,12152.0,98.99,True,False
+2026,Alabama,AL,State House,18,general,Jamie Kiel,Republican,10217.0,98.28,True,True
+2026,Alabama,AL,State House,19,general,Laura Hall,Democratic,14530.0,77.85,True,True
+2026,Alabama,AL,State House,19,general,Donald Barnes,Republican,4126.0,22.1,False,False
+2026,Alabama,AL,State House,20,general,James Lomax,Republican,13433.0,56.75,True,True
+2026,Alabama,AL,State House,20,general,James Linderholm,Democratic,10201.0,43.09,False,False
+2026,Alabama,AL,State House,21,general,Rex Reynolds,Republican,12508.0,51.31,True,True
+2026,Alabama,AL,State House,21,general,Forrest Satterfield,Democratic,11854.0,48.63,False,False
+2026,Alabama,AL,State House,22,general,Ritchie Whorton,Republican,14891.0,96.1,True,True
+2026,Alabama,AL,State House,23,general,Mike Kirkland,Republican,10855.0,98.37,True,True
+2026,Alabama,AL,State House,24,general,Nathaniel Ledbetter,Republican,11042.0,96.81,True,True
+2026,Alabama,AL,State House,25,general,Allison Montgomery,Democratic,12505.0,53.28,True,False
+2026,Alabama,AL,State House,25,general,Phillip Rigsby,Republican,10949.0,46.65,False,True
+2026,Alabama,AL,State House,26,general,Brock Colvin,Republican,8366.0,97.67,True,True
+2026,Alabama,AL,State House,27,general,Jeana Ross,Republican,13499.0,98.38,True,True
+2026,Alabama,AL,State House,28,general,Mack Butler,Republican,6588.0,51.02,True,True
+2026,Alabama,AL,State House,28,general,Robert Hunter,Democratic,6301.0,48.8,False,False
+2026,Alabama,AL,State House,29,general,Mark Gidley,Republican,12386.0,98.34,True,True
+2026,Alabama,AL,State House,30,general,Craig Lipscomb,Republican,12553.0,98.39,True,True
+2026,Alabama,AL,State House,31,general,Troy Stubbs,Republican,11789.0,97.67,True,True
+2026,Alabama,AL,State House,32,general,Debra Foster,Democratic,8150.0,67.6,True,False
+2026,Alabama,AL,State House,32,general,Joey Callahan,Republican,3882.0,32.2,False,False
+2026,Alabama,AL,State House,33,general,Ben Robbins,Republican,9162.0,97.31,True,False
+2026,Alabama,AL,State House,34,general,David Standridge,Republican,12143.0,98.61,True,True
+2026,Alabama,AL,State House,35,general,Steve Hurst,Republican,9584.0,82.1,True,True
+2026,Alabama,AL,State House,35,general,Joseph Cleveland,Independent,2010.0,17.22,False,False
+2026,Alabama,AL,State House,36,general,Randy Wood,Republican,11908.0,97.57,True,True
+2026,Alabama,AL,State House,37,general,Jeff Monroe,Republican,12026.0,66.49,True,False
+2026,Alabama,AL,State House,37,general,Michelle French,Democratic,6046.0,33.43,False,False
+2026,Alabama,AL,State House,38,general,Kristin Nelson,Republican,9423.0,63.75,True,True
+2026,Alabama,AL,State House,38,general,Hazel Floyd,Democratic,5342.0,36.14,False,False
+2026,Alabama,AL,State House,39,general,Ginny Shaver,Republican,11301.0,98.12,True,True
+2026,Alabama,AL,State House,40,general,Chad Robertson,Republican,9669.0,71.66,True,True
+2026,Alabama,AL,State House,40,general,Pam Howard,Democratic,3811.0,28.24,False,False
+2026,Alabama,AL,State House,41,general,Corley Ellis,Republican,11665.0,62.12,True,True
+2026,Alabama,AL,State House,41,general,David Morgan,Democratic,7099.0,37.8,False,False
+2026,Alabama,AL,State House,42,general,Ivan Smith,Republican,12394.0,98.55,True,True
+2026,Alabama,AL,State House,43,general,Arnold Mooney,Republican,12551.0,62.62,True,True
+2026,Alabama,AL,State House,43,general,Taylor Cook,Democratic,7474.0,37.29,False,False
+2026,Alabama,AL,State House,44,general,Danny Garrett,Republican,11213.0,94.98,True,True
+2026,Alabama,AL,State House,45,general,Susan DuBose,Republican,11833.0,63.39,True,True
+2026,Alabama,AL,State House,45,general,Tony Kornegay Vaughn,Democratic,6823.0,36.55,False,False
+2026,Alabama,AL,State House,46,general,David Faulkner,Republican,12434.0,96.2,True,True
+2026,Alabama,AL,State House,47,general,Mike Shaw,Republican,8274.0,51.14,True,True
+2026,Alabama,AL,State House,47,general,Jim Toomey,Democratic,7901.0,48.83,False,False
+2026,Alabama,AL,State House,48,general,Lloyd Peeples,Republican,13443.0,96.86,True,False
+2026,Alabama,AL,State House,49,general,Russell Bedsole,Republican,10760.0,96.05,True,True
+2026,Alabama,AL,State House,50,general,Bill Morris,Republican,11814.0,69.2,True,False
+2026,Alabama,AL,State House,50,general,Alan Thomas,Democratic,5240.0,30.69,False,False
 2026,Alabama,AL,State House,51,general,Allen Treadaway,Republican,,,True,True
 2026,Alabama,AL,State House,52,general,GiGi Hayes,Democratic,,,True,False
 2026,Alabama,AL,State House,53,general,Anthony Daniels,Democratic,,,True,True
@@ -761,7 +761,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Connecticut,CT,State House,150,general,Jonathan Goldstein,Republican,,,False,False
 2026,Connecticut,CT,State House,151,general,Hector Arzeno,Democratic,,,True,True
 2026,Connecticut,CT,State House,151,general,Michael Mason,Republican,,,False,False
-2026,Delaware,DE,State House,2,general,Michelle H. Booker,Democratic,,,True,False
+2026,Delaware,DE,State House,2,general,Michelle Booker,Democratic,,,True,False
 2026,Delaware,DE,State House,3,general,Branden Fletcher-Dominguez,Democratic,,,True,False
 2026,Delaware,DE,State House,4,general,Gregg Lindner,Democratic,,,True,False
 2026,Delaware,DE,State House,6,general,Rae Krantz,Democratic,,,True,False
@@ -771,7 +771,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Delaware,DE,State House,28,general,Tyiesha Grier,Democratic,,,True,False
 2026,Delaware,DE,State House,33,general,Morgan Hudson,Republican,,,True,False
 2026,Delaware,DE,State House,34,general,Annie Norman,Democratic,,,True,False
-2026,Delaware,DE,State House,38,general,Cylie Carie,Republican,,,True,False
+2026,Delaware,DE,State House,38,general,Carlie Carey,Republican,,,True,False
 2026,Delaware,DE,State House,41,general,},Republican,,,True,False
 2026,Florida,FL,State House,3,special general,Nathan Boyles,Republican,8176.0,67.05,True,False
 2026,Florida,FL,State House,3,special general,Dondre Wise,Democratic,4017.0,32.95,False,False
@@ -4438,7 +4438,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Ohio,OH,State House,5,general,Eboney C. Eldridge (write-in),,20,0.05,False,False
 2026,Ohio,OH,State House,6,general,Christine Cockley,Democratic,23255,67.03,True,True
 2026,Ohio,OH,State House,6,general,Matthew Jackson,Republican,11437,32.97,False,False
-2026,Ohio,OH,State House,7,general,Ukeme Awakessian Jetter,Democratic,37155,70.13,True,False
+2026,Ohio,OH,State House,7,general,Ukeme Awakessien Jeter,Democratic,37155,70.13,True,False
 2026,Ohio,OH,State House,7,general,William Mercier,Republican,12779,24.12,False,False
 2026,Ohio,OH,State House,7,general,Cameron Koffel,,3043,5.74,False,False
 2026,Ohio,OH,State House,8,general,Anita Somani,Democratic,36279,71.0,True,True
@@ -4596,11 +4596,11 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Ohio,OH,State House,82,general,Roy Klopfenstein,Republican,32400,72.5,True,True
 2026,Ohio,OH,State House,82,general,Maddux McCray,Democratic,10541,23.59,False,False
 2026,Ohio,OH,State House,82,general,Christopher Elder,Libertarian,1746,3.91,False,False
-2026,Ohio,OH,State House,83,general,Ty Mathews,Republican,30909,69.0,True,False
+2026,Ohio,OH,State House,83,general,Ty Mathews,Republican,30909,69.0,True,True
 2026,Ohio,OH,State House,83,general,Sheila Coressel,Democratic,13886,31.0,False,False
-2026,Ohio,OH,State House,84,general,Angela King,Republican,37226,80.38,True,False
-2026,Ohio,OH,State House,84,general,Adrienne Childrey,Democratic,9088,19.62,False,False
-2026,Ohio,OH,State House,85,general,Tim Barhorst,Republican,34263,74.97,True,False
+2026,Ohio,OH,State House,84,general,Angela King,Republican,37226,80.38,True,True
+2026,Ohio,OH,State House,84,general,Arienne Childrey,Democratic,9088,19.62,False,False
+2026,Ohio,OH,State House,85,general,Tim Barhorst,Republican,34263,74.97,True,True
 2026,Ohio,OH,State House,85,general,Victoria Maddox,Democratic,11442,25.03,False,False
 2026,Ohio,OH,State House,86,general,Benjamin Weber,Republican,26744,59.17,True,False
 2026,Ohio,OH,State House,86,general,Kent Halloran,Democratic,18456,40.83,False,False
@@ -4613,7 +4613,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Ohio,OH,State House,89,general,Caleb Stidham,Republican,27823,56.16,True,False
 2026,Ohio,OH,State House,89,general,Easton Retzke,Democratic,21521,43.44,False,False
 2026,Ohio,OH,State House,89,general,Steve Kraus (write-in),,195,0.39,False,False
-2026,Ohio,OH,State House,90,general,Justin Pizzuli,Republican,25294,70.43,True,True
+2026,Ohio,OH,State House,90,general,Justin Pizzulli,Republican,25294,70.43,True,True
 2026,Ohio,OH,State House,90,general,Collin Docterman,Democratic,10622,29.57,False,False
 2026,Ohio,OH,State House,91,general,Bob Peterson,Republican,26466,72.11,True,True
 2026,Ohio,OH,State House,91,general,Amy Wright,Democratic,10238,27.89,False,False

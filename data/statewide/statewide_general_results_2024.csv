@@ -397,13 +397,15 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2024,Michigan,MI,judicial,2024 Michigan Supreme Court election (Term ending 1/1/2029),Total,,,4221027,100.0,False,False,2024 Michigan elections
 2024,North Dakota,ND,public service commission,Public Service Commissioner,Winning,Randy Christmann,Republican,242962,69.86,True,False,2024 North Dakota elections
 2024,North Dakota,ND,public service commission,Public Service Commissioner,Candidate,Tracey L. Wilkie,North Dakota Democratic–nonpartisan League,104133,29.94,False,False,2024 North Dakota elections
-2024,Ohio,OH,judicial,General election results,Winning,Megan E. Shanahan,Republican,3025884,55.61,True,False,2024 Ohio elections
-2024,Ohio,OH,judicial,General election results,Candidate,Michael P. Donnelly,Democratic,2415507,44.39,False,True,2024 Ohio elections
-2024,Ohio,OH,judicial,General election results,Total,,,5441391,100.0,False,False,2024 Ohio elections
-2024,Ohio,OH,judicial,General election results,Winning,Joe Deters,Republican,2997144,55.09,True,False,2024 Ohio elections
-2024,Ohio,OH,judicial,General election results,Candidate,Melody J. Stewart,Democratic,2443066,44.91,False,True,2024 Ohio elections
-2024,Ohio,OH,judicial,General election results,Winning,Dan Hawkins,Republican,2998592,54.97,True,False,2024 Ohio elections
-2024,Ohio,OH,judicial,General election results,Candidate,Lisa Forbes,Democratic,2456462,45.03,False,False,2024 Ohio elections
+2024,Ohio,OH,judicial,2024 Ohio Supreme Court election (Term commencing 01/01/2025),Winning,Megan E. Shanahan,Republican,3025884,55.61,True,False,2024 Ohio elections
+2024,Ohio,OH,judicial,2024 Ohio Supreme Court election (Term commencing 01/01/2025),Candidate,Michael P. Donnelly,Democratic,2415507,44.39,False,True,2024 Ohio elections
+2024,Ohio,OH,judicial,2024 Ohio Supreme Court election (Term commencing 01/01/2025),Total,,,5441391,100.0,False,False,2024 Ohio elections
+2024,Ohio,OH,judicial,2024 Ohio Supreme Court election (Term commencing 01/02/2025),Winning,Joe Deters,Republican,2997144,55.09,True,True,2024 Ohio elections
+2024,Ohio,OH,judicial,2024 Ohio Supreme Court election (Term commencing 01/02/2025),Candidate,Melody J. Stewart,Democratic,2443066,44.91,False,True,2024 Ohio elections
+2024,Ohio,OH,judicial,2024 Ohio Supreme Court election (Term commencing 01/02/2025),Total,,,5440210,100.0,False,False,2024 Ohio elections
+2024,Ohio,OH,judicial,2024 Ohio Supreme Court special election (Unexpired term ending 12/31/2026),Winning,Dan Hawkins,Republican,2998592,54.97,True,False,2024 Ohio elections
+2024,Ohio,OH,judicial,2024 Ohio Supreme Court special election (Unexpired term ending 12/31/2026),Candidate,Lisa Forbes,Democratic,2456462,45.03,False,False,2024 Ohio elections
+2024,Ohio,OH,judicial,2024 Ohio Supreme Court special election (Unexpired term ending 12/31/2026),Total,,,5455054,100.0,False,False,2024 Ohio elections
 2024,Oklahoma,OK,corporation commission,2024 Oklahoma Corporation Commissioner election,Winning,Brian Bingman,Republican,979802,63.7,True,False,2024 Oklahoma elections
 2024,Oklahoma,OK,corporation commission,2024 Oklahoma Corporation Commissioner election,Candidate,Harold D. Spradling,Democratic,444736,28.9,False,False,2024 Oklahoma elections
 2024,Oklahoma,OK,corporation commission,2024 Oklahoma Corporation Commissioner election,Candidate,Chad Williams,Libertarian,114257,7.4,False,False,2024 Oklahoma elections

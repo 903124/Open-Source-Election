@@ -8949,8 +8949,8 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Ohio,OH,attorney general,Democratic primary results,Winning,John Kulewicz,Democratic,445336.0,63.1,True,False,2026 Ohio Attorney General election
 2026,Ohio,OH,attorney general,Democratic primary results,Candidate,Elliot Forhan,Democratic,260407.0,36.9,False,False,2026 Ohio Attorney General election
 2026,Ohio,OH,attorney general,Democratic primary results,Total,,,705743.0,100.0,False,False,2026 Ohio Attorney General election
-2026,Ohio,OH,secretary of state,Republican primary,Winning,Robert Sprague,Republican,543551.0,70.2,True,False,2026 Ohio Secretary of State election
-2026,Ohio,OH,secretary of state,Republican primary,Candidate,Marcell Strbich,Republican,230584.0,29.8,False,False,2026 Ohio Secretary of State election
+2026,Ohio,OH,secretary of state,Republican primary,Winning,Robert Sprague,Republican,543551.0,70.21,True,False,2026 Ohio Secretary of State election
+2026,Ohio,OH,secretary of state,Republican primary,Candidate,Marcell Strbich,Republican,230584.0,29.79,False,False,2026 Ohio Secretary of State election
 2026,Ohio,OH,secretary of state,Republican primary,Total,,,774135.0,100.0,False,False,2026 Ohio Secretary of State election
 2026,Ohio,OH,secretary of state,Democratic primary results,Winning,Allison Russo,Democratic,487313.0,67.4,True,False,2026 Ohio Secretary of State election
 2026,Ohio,OH,secretary of state,Democratic primary results,Candidate,Bryan Hambley,Democratic,235668.0,32.6,False,False,2026 Ohio Secretary of State election
@@ -8963,29 +8963,27 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Ohio,OH,state auditor,Democratic primary results,Total,,,687318.0,100.0,False,False,2026 Ohio State Auditor election
 2026,Ohio,OH,state auditor,Libertarian primary results,Candidate,Aidan Jeffery (write-in),Libertarian,441.0,100.0,False,False,2026 Ohio State Auditor election
 2026,Ohio,OH,state auditor,Libertarian primary results,Total,,,441.0,100.0,False,False,2026 Ohio State Auditor election
-2026,Ohio,OH,state treasurer,Republican primary results,Winning,Jay Edwards,Republican,412114.0,53.1,True,False,2026 Ohio State Treasurer election
-2026,Ohio,OH,state treasurer,Republican primary results,Candidate,Kristina Roegner,Republican,364556.0,46.9,False,False,2026 Ohio State Treasurer election
+2026,Ohio,OH,state treasurer,Republican primary results,Winning,Jay Edwards,Republican,412114.0,53.06,True,False,2026 Ohio State Treasurer election
+2026,Ohio,OH,state treasurer,Republican primary results,Candidate,Kristina Roegner,Republican,364556.0,46.94,False,False,2026 Ohio State Treasurer election
 2026,Ohio,OH,state treasurer,Republican primary results,Total,,,776670.0,100.0,False,False,2026 Ohio State Treasurer election
 2026,Ohio,OH,state treasurer,Democratic primary results,Winning,Seth Walsh,Democratic,677424.0,100.0,True,False,2026 Ohio State Treasurer election
 2026,Ohio,OH,state treasurer,Democratic primary results,Total,,,677424.0,100.0,False,False,2026 Ohio State Treasurer election
-2026,Ohio,OH,judicial,Jennifer Brunner's seat – Democratic primary,Winning,Jennifer Brunner,Democratic,687294.0,100.0,True,True,2026 Ohio Supreme Court election
-2026,Ohio,OH,judicial,Jennifer Brunner's seat – Democratic primary,Total,,,687294.0,100.0,False,False,2026 Ohio Supreme Court election
-2026,Ohio,OH,judicial,Jennifer Brunner's seat – Republican primary,Winning,Colleen O'Donnell,Republican,237040.0,32.14,True,False,2026 Ohio Supreme Court election
-2026,Ohio,OH,judicial,Jennifer Brunner's seat – Republican primary,Candidate,Andrew King,Republican,219277.0,29.73,False,False,2026 Ohio Supreme Court election
-2026,Ohio,OH,judicial,Jennifer Brunner's seat – Republican primary,Candidate,Jill Flagg Lanzinger,Republican,147771.0,20.04,False,False,2026 Ohio Supreme Court election
-2026,Ohio,OH,judicial,Jennifer Brunner's seat – Republican primary,Candidate,Ronald Lewis,Republican,133430.0,18.09,False,False,2026 Ohio Supreme Court election
-2026,Ohio,OH,judicial,Jennifer Brunner's seat – Republican primary,Total,,,737518.0,100.0,False,False,2026 Ohio Supreme Court election
 2026,Ohio,OH,judicial,Republican primary,Winning,Dan Hawkins,Republican,674078.0,100.0,True,True,2026 Ohio Supreme Court election
 2026,Ohio,OH,judicial,Republican primary,Total,,,674078.0,100.0,False,False,2026 Ohio Supreme Court election
 2026,Ohio,OH,judicial,Democratic primary,Winning,Marilyn Zayas,Democratic,671293.0,100.0,True,False,2026 Ohio Supreme Court election
 2026,Ohio,OH,judicial,Democratic primary,Total,,,671293.0,100.0,False,False,2026 Ohio Supreme Court election
-2026,Ohio,OH,governor,Republican primary,Winning,Vivek Ramaswamy,Republican,676562.0,82.4,True,False,2026 Ohio gubernatorial election
-2026,Ohio,OH,governor,Republican primary,Candidate,Casey Putsch,Republican,144184.0,17.6,False,False,2026 Ohio gubernatorial election
+2026,Ohio,OH,judicial,Democratic primary,Winning,Jennifer Brunner,Democratic,687294.0,100.0,True,True,2026 Ohio Supreme Court election
+2026,Ohio,OH,judicial,Republican primary,Winning,Colleen O'Donnell,Republican,237040.0,32.14,True,False,2026 Ohio Supreme Court election
+2026,Ohio,OH,judicial,Republican primary,Candidate,Andrew King,Republican,219277.0,29.73,False,False,2026 Ohio Supreme Court election
+2026,Ohio,OH,judicial,Republican primary,Candidate,Jill Flagg Lanzinger,Republican,147771.0,20.04,False,False,2026 Ohio Supreme Court election
+2026,Ohio,OH,judicial,Republican primary,Candidate,Ronald Lewis,Republican,133430.0,18.09,False,False,2026 Ohio Supreme Court election
+2026,Ohio,OH,governor,Republican primary,Winning,Vivek Ramaswamy,Republican,676562.0,82.43,True,False,2026 Ohio gubernatorial election
+2026,Ohio,OH,governor,Republican primary,Candidate,Casey Putsch,Republican,144184.0,17.57,False,False,2026 Ohio gubernatorial election
 2026,Ohio,OH,governor,Republican primary,Total,,,820746.0,100.0,False,False,2026 Ohio gubernatorial election
 2026,Ohio,OH,governor,Democratic primary,Winning,Amy Acton,Democratic,767360.0,100.0,True,False,2026 Ohio gubernatorial election
 2026,Ohio,OH,governor,Democratic primary,Total,,,767360.0,100.0,False,False,2026 Ohio gubernatorial election
-2026,Ohio,OH,governor,Libertarian primary,Winning,Don Kissick,Libertarian,8705.0,97.8,True,False,2026 Ohio gubernatorial election
-2026,Ohio,OH,governor,Libertarian primary,Candidate,Travis Jon Vought,Libertarian,180.0,2.2,False,False,2026 Ohio gubernatorial election
+2026,Ohio,OH,governor,Libertarian primary,Winning,Don Kissick,Libertarian,8705.0,97.97,True,False,2026 Ohio gubernatorial election
+2026,Ohio,OH,governor,Libertarian primary,Candidate,Travis Jon Vought (write-in),Libertarian,180.0,2.03,False,False,2026 Ohio gubernatorial election
 2026,Ohio,OH,governor,Libertarian primary,Total,,,8885.0,100.0,False,False,2026 Ohio gubernatorial election
 2026,Oklahoma,OK,attorney general,Republican primary results,Winning,Jon Echols,Republican,207832.0,55.0,True,False,2026 Oklahoma Attorney General election
 2026,Oklahoma,OK,attorney general,Republican primary results,Candidate,Jeff Starling,Republican,170061.0,45.0,False,False,2026 Oklahoma Attorney General election

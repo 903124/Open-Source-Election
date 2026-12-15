@@ -660,15 +660,15 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2022,Georgia,GA,superintendent of public instruction,2022 Georgia State School Superintendent election,Winning,Richard Woods,Republican,2115728.0,54.19,True,True,2022 Georgia state elections
 2022,Georgia,GA,superintendent of public instruction,2022 Georgia State School Superintendent election,Candidate,Alisha Thomas Searcy,Democratic,1788671.0,45.81,False,False,2022 Georgia state elections
 2022,Georgia,GA,superintendent of public instruction,2022 Georgia State School Superintendent election,Total,,,3904399.0,100.0,False,False,2022 Georgia state elections
-2022,Ohio,OH,judicial,"Ohio Chief Justice election, 2022",Winning,Sharon Kennedy,Republican,2307415.0,56.08,True,False,2022 Ohio elections
-2022,Ohio,OH,judicial,"Ohio Chief Justice election, 2022",Candidate,Jennifer Brunner,Democratic,1807133.0,43.92,False,False,2022 Ohio elections
-2022,Ohio,OH,judicial,"Ohio Chief Justice election, 2022",Total,,,4114548.0,100.0,False,False,2022 Ohio elections
-2022,Ohio,OH,judicial,2022 Ohio Supreme Court Associate Justice (term commencing 1/01/2023) election,Winning,Patrick F. Fischer,Republican,2330575.0,56.91,True,True,2022 Ohio elections
-2022,Ohio,OH,judicial,2022 Ohio Supreme Court Associate Justice (term commencing 1/01/2023) election,Candidate,Terri Jamison,Democratic,1764845.0,43.09,False,False,2022 Ohio elections
-2022,Ohio,OH,judicial,2022 Ohio Supreme Court Associate Justice (term commencing 1/01/2023) election,Total,,,4095420.0,100.0,False,False,2022 Ohio elections
-2022,Ohio,OH,judicial,2022 Ohio Supreme Court Associate Justice (term commencing 1/02/2023) election,Winning,Pat DeWine,Republican,2306428.0,56.31,True,True,2022 Ohio elections
-2022,Ohio,OH,judicial,2022 Ohio Supreme Court Associate Justice (term commencing 1/02/2023) election,Candidate,Marilyn Zayas,Democratic,1789384.0,43.69,False,False,2022 Ohio elections
-2022,Ohio,OH,judicial,2022 Ohio Supreme Court Associate Justice (term commencing 1/02/2023) election,Total,,,4095812.0,100.0,False,False,2022 Ohio elections
+2022,Ohio,OH,judicial,2022 Ohio Supreme Court Chief Justice election,Winning,Sharon Kennedy,Republican,2307415.0,56.08,True,False,2022 Ohio elections
+2022,Ohio,OH,judicial,2022 Ohio Supreme Court Chief Justice election,Candidate,Jennifer Brunner,Democratic,1807133.0,43.92,False,False,2022 Ohio elections
+2022,Ohio,OH,judicial,2022 Ohio Supreme Court Chief Justice election,Total,,,4114548.0,100.0,False,False,2022 Ohio elections
+2022,Ohio,OH,judicial,2022 Ohio Supreme Court Justice (Term commencing 1/01/2023) election,Winning,Patrick F. Fischer,Republican,2330575.0,56.91,True,True,2022 Ohio elections
+2022,Ohio,OH,judicial,2022 Ohio Supreme Court Justice (Term commencing 1/01/2023) election,Candidate,Terri Jamison,Democratic,1764845.0,43.09,False,False,2022 Ohio elections
+2022,Ohio,OH,judicial,2022 Ohio Supreme Court Justice (Term commencing 1/01/2023) election,Total,,,4095420.0,100.0,False,False,2022 Ohio elections
+2022,Ohio,OH,judicial,2022 Ohio Supreme Court Justice (Term commencing 1/02/2023) election,Winning,Pat DeWine,Republican,2306428.0,56.31,True,True,2022 Ohio elections
+2022,Ohio,OH,judicial,2022 Ohio Supreme Court Justice (Term commencing 1/02/2023) election,Candidate,Marilyn Zayas,Democratic,1789384.0,43.69,False,False,2022 Ohio elections
+2022,Ohio,OH,judicial,2022 Ohio Supreme Court Justice (Term commencing 1/02/2023) election,Total,,,4095812.0,100.0,False,False,2022 Ohio elections
 2022,Oklahoma,OK,corporation commission,2022 Oklahoma corporation commissioner election,Winning,Kim David,Republican,722074.0,63.5,True,False,2022 Oklahoma elections
 2022,Oklahoma,OK,corporation commission,2022 Oklahoma corporation commissioner election,Candidate,Margaret Bowman,Democratic,351239.0,30.89,False,False,2022 Oklahoma elections
 2022,Oklahoma,OK,corporation commission,2022 Oklahoma corporation commissioner election,Candidate,Don Underwood,Independent,63894.0,5.62,False,False,2022 Oklahoma elections

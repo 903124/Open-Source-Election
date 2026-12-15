@@ -3693,7 +3693,7 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2021,California,CA,governor,2021 California gubernatorial recall election (question 2),Candidate,Dennis Richter,No party preference,10468,0.14,False,False,2021 California gubernatorial recall election
 2021,California,CA,governor,2021 California gubernatorial recall election (question 2),Candidate,Major Williams (write-in),Republican,8965,0.12,False,False,2021 California gubernatorial recall election
 2021,California,CA,governor,2021 California gubernatorial recall election (question 2),Candidate,Denis Lucey,No party preference,8182,0.11,False,False,2021 California gubernatorial recall election
-2021,California,CA,governor,2021 California gubernatorial recall election (question 2),Candidate,James G. Hanink,No party preference,7193,0.1,False,False,2021 California gubernatorial recall election
+2021,California,CA,governor,2021 California gubernatorial recall election (question 2),Candidate,James G. Hanink }},No party preference,7193,0.1,False,False,2021 California gubernatorial recall election
 2021,California,CA,governor,2021 California gubernatorial recall election (question 2),Candidate,Daniel Mercuri,Republican,7110,0.1,False,False,2021 California gubernatorial recall election
 2021,California,CA,governor,2021 California gubernatorial recall election (question 2),Candidate,"Chauncey ""Slim"" Killens",Republican,6879,0.09,False,False,2021 California gubernatorial recall election
 2021,California,CA,governor,2021 California gubernatorial recall election (question 2),Candidate,Leo S. Zacky,Republican,6099,0.08,False,False,2021 California gubernatorial recall election
@@ -4383,15 +4383,15 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2022,Georgia,GA,superintendent of public instruction,2022 Georgia State School Superintendent election,Winning,Richard Woods,Republican,2115728.0,54.19,True,True,2022 Georgia state elections
 2022,Georgia,GA,superintendent of public instruction,2022 Georgia State School Superintendent election,Candidate,Alisha Thomas Searcy,Democratic,1788671.0,45.81,False,False,2022 Georgia state elections
 2022,Georgia,GA,superintendent of public instruction,2022 Georgia State School Superintendent election,Total,,,3904399.0,100.0,False,False,2022 Georgia state elections
-2022,Ohio,OH,judicial,"Ohio Chief Justice election, 2022",Winning,Sharon Kennedy,Republican,2307415.0,56.08,True,False,2022 Ohio elections
-2022,Ohio,OH,judicial,"Ohio Chief Justice election, 2022",Candidate,Jennifer Brunner,Democratic,1807133.0,43.92,False,False,2022 Ohio elections
-2022,Ohio,OH,judicial,"Ohio Chief Justice election, 2022",Total,,,4114548.0,100.0,False,False,2022 Ohio elections
-2022,Ohio,OH,judicial,2022 Ohio Supreme Court Associate Justice (term commencing 1/01/2023) election,Winning,Patrick F. Fischer,Republican,2330575.0,56.91,True,True,2022 Ohio elections
-2022,Ohio,OH,judicial,2022 Ohio Supreme Court Associate Justice (term commencing 1/01/2023) election,Candidate,Terri Jamison,Democratic,1764845.0,43.09,False,False,2022 Ohio elections
-2022,Ohio,OH,judicial,2022 Ohio Supreme Court Associate Justice (term commencing 1/01/2023) election,Total,,,4095420.0,100.0,False,False,2022 Ohio elections
-2022,Ohio,OH,judicial,2022 Ohio Supreme Court Associate Justice (term commencing 1/02/2023) election,Winning,Pat DeWine,Republican,2306428.0,56.31,True,True,2022 Ohio elections
-2022,Ohio,OH,judicial,2022 Ohio Supreme Court Associate Justice (term commencing 1/02/2023) election,Candidate,Marilyn Zayas,Democratic,1789384.0,43.69,False,False,2022 Ohio elections
-2022,Ohio,OH,judicial,2022 Ohio Supreme Court Associate Justice (term commencing 1/02/2023) election,Total,,,4095812.0,100.0,False,False,2022 Ohio elections
+2022,Ohio,OH,judicial,2022 Ohio Supreme Court Chief Justice election,Winning,Sharon Kennedy,Republican,2307415.0,56.08,True,False,2022 Ohio elections
+2022,Ohio,OH,judicial,2022 Ohio Supreme Court Chief Justice election,Candidate,Jennifer Brunner,Democratic,1807133.0,43.92,False,False,2022 Ohio elections
+2022,Ohio,OH,judicial,2022 Ohio Supreme Court Chief Justice election,Total,,,4114548.0,100.0,False,False,2022 Ohio elections
+2022,Ohio,OH,judicial,2022 Ohio Supreme Court Justice (Term commencing 1/01/2023) election,Winning,Patrick F. Fischer,Republican,2330575.0,56.91,True,True,2022 Ohio elections
+2022,Ohio,OH,judicial,2022 Ohio Supreme Court Justice (Term commencing 1/01/2023) election,Candidate,Terri Jamison,Democratic,1764845.0,43.09,False,False,2022 Ohio elections
+2022,Ohio,OH,judicial,2022 Ohio Supreme Court Justice (Term commencing 1/01/2023) election,Total,,,4095420.0,100.0,False,False,2022 Ohio elections
+2022,Ohio,OH,judicial,2022 Ohio Supreme Court Justice (Term commencing 1/02/2023) election,Winning,Pat DeWine,Republican,2306428.0,56.31,True,True,2022 Ohio elections
+2022,Ohio,OH,judicial,2022 Ohio Supreme Court Justice (Term commencing 1/02/2023) election,Candidate,Marilyn Zayas,Democratic,1789384.0,43.69,False,False,2022 Ohio elections
+2022,Ohio,OH,judicial,2022 Ohio Supreme Court Justice (Term commencing 1/02/2023) election,Total,,,4095812.0,100.0,False,False,2022 Ohio elections
 2022,Oklahoma,OK,corporation commission,2022 Oklahoma corporation commissioner election,Winning,Kim David,Republican,722074.0,63.5,True,False,2022 Oklahoma elections
 2022,Oklahoma,OK,corporation commission,2022 Oklahoma corporation commissioner election,Candidate,Margaret Bowman,Democratic,351239.0,30.89,False,False,2022 Oklahoma elections
 2022,Oklahoma,OK,corporation commission,2022 Oklahoma corporation commissioner election,Candidate,Don Underwood,Independent,63894.0,5.62,False,False,2022 Oklahoma elections
@@ -4873,13 +4873,15 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2024,Michigan,MI,judicial,2024 Michigan Supreme Court election (Term ending 1/1/2029),Total,,,4221027,100.0,False,False,2024 Michigan elections
 2024,North Dakota,ND,public service commission,Public Service Commissioner,Winning,Randy Christmann,Republican,242962,69.86,True,False,2024 North Dakota elections
 2024,North Dakota,ND,public service commission,Public Service Commissioner,Candidate,Tracey L. Wilkie,North Dakota Democratic–nonpartisan League,104133,29.94,False,False,2024 North Dakota elections
-2024,Ohio,OH,judicial,General election results,Winning,Megan E. Shanahan,Republican,3025884,55.61,True,False,2024 Ohio elections
-2024,Ohio,OH,judicial,General election results,Candidate,Michael P. Donnelly,Democratic,2415507,44.39,False,True,2024 Ohio elections
-2024,Ohio,OH,judicial,General election results,Total,,,5441391,100.0,False,False,2024 Ohio elections
-2024,Ohio,OH,judicial,General election results,Winning,Joe Deters,Republican,2997144,55.09,True,False,2024 Ohio elections
-2024,Ohio,OH,judicial,General election results,Candidate,Melody J. Stewart,Democratic,2443066,44.91,False,True,2024 Ohio elections
-2024,Ohio,OH,judicial,General election results,Winning,Dan Hawkins,Republican,2998592,54.97,True,False,2024 Ohio elections
-2024,Ohio,OH,judicial,General election results,Candidate,Lisa Forbes,Democratic,2456462,45.03,False,False,2024 Ohio elections
+2024,Ohio,OH,judicial,2024 Ohio Supreme Court election (Term commencing 01/01/2025),Winning,Megan E. Shanahan,Republican,3025884,55.61,True,False,2024 Ohio elections
+2024,Ohio,OH,judicial,2024 Ohio Supreme Court election (Term commencing 01/01/2025),Candidate,Michael P. Donnelly,Democratic,2415507,44.39,False,True,2024 Ohio elections
+2024,Ohio,OH,judicial,2024 Ohio Supreme Court election (Term commencing 01/01/2025),Total,,,5441391,100.0,False,False,2024 Ohio elections
+2024,Ohio,OH,judicial,2024 Ohio Supreme Court election (Term commencing 01/02/2025),Winning,Joe Deters,Republican,2997144,55.09,True,True,2024 Ohio elections
+2024,Ohio,OH,judicial,2024 Ohio Supreme Court election (Term commencing 01/02/2025),Candidate,Melody J. Stewart,Democratic,2443066,44.91,False,True,2024 Ohio elections
+2024,Ohio,OH,judicial,2024 Ohio Supreme Court election (Term commencing 01/02/2025),Total,,,5440210,100.0,False,False,2024 Ohio elections
+2024,Ohio,OH,judicial,2024 Ohio Supreme Court special election (Unexpired term ending 12/31/2026),Winning,Dan Hawkins,Republican,2998592,54.97,True,False,2024 Ohio elections
+2024,Ohio,OH,judicial,2024 Ohio Supreme Court special election (Unexpired term ending 12/31/2026),Candidate,Lisa Forbes,Democratic,2456462,45.03,False,False,2024 Ohio elections
+2024,Ohio,OH,judicial,2024 Ohio Supreme Court special election (Unexpired term ending 12/31/2026),Total,,,5455054,100.0,False,False,2024 Ohio elections
 2024,Oklahoma,OK,corporation commission,2024 Oklahoma Corporation Commissioner election,Winning,Brian Bingman,Republican,979802,63.7,True,False,2024 Oklahoma elections
 2024,Oklahoma,OK,corporation commission,2024 Oklahoma Corporation Commissioner election,Candidate,Harold D. Spradling,Democratic,444736,28.9,False,False,2024 Oklahoma elections
 2024,Oklahoma,OK,corporation commission,2024 Oklahoma Corporation Commissioner election,Candidate,Chad Williams,Libertarian,114257,7.4,False,False,2024 Oklahoma elections
@@ -5666,18 +5668,18 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Ohio,OH,secretary of state,2026 Ohio Secretary of State election,Candidate,Robert Sprague,Republican,2155980,46.52,False,False,2026 Ohio Secretary of State election
 2026,Ohio,OH,secretary of state,2026 Ohio Secretary of State election,Candidate,Tom Pruss,Libertarian,137206,2.96,False,False,2026 Ohio Secretary of State election
 2026,Ohio,OH,secretary of state,2026 Ohio Secretary of State election,Total,,,4634170,100.0,False,False,2026 Ohio Secretary of State election
-2026,Ohio,OH,state auditor,2026 Ohio state auditor election,Winning,Frank LaRose,Republican,2339850,50.52,True,False,2026 Ohio State Auditor election
-2026,Ohio,OH,state auditor,2026 Ohio state auditor election,Candidate,Annette Blackwell,Democratic,2291590,49.48,False,False,2026 Ohio State Auditor election
-2026,Ohio,OH,state auditor,2026 Ohio state auditor election,Total,,,4631440,100.0,False,False,2026 Ohio State Auditor election
+2026,Ohio,OH,state auditor,2026 Ohio State Auditor election,Winning,Frank LaRose,Republican,2339850,50.52,True,False,2026 Ohio State Auditor election
+2026,Ohio,OH,state auditor,2026 Ohio State Auditor election,Candidate,Annette Blackwell,Democratic,2291590,49.48,False,False,2026 Ohio State Auditor election
+2026,Ohio,OH,state auditor,2026 Ohio State Auditor election,Total,,,4631440,100.0,False,False,2026 Ohio State Auditor election
 2026,Ohio,OH,state treasurer,2026 Ohio State Treasurer election,Winning,Seth Walsh,Democratic,2336832,50.82,True,False,2026 Ohio State Treasurer election
 2026,Ohio,OH,state treasurer,2026 Ohio State Treasurer election,Candidate,Jay Edwards,Republican,2261509,49.18,False,False,2026 Ohio State Treasurer election
 2026,Ohio,OH,state treasurer,2026 Ohio State Treasurer election,Total,,,4598341,100.0,False,False,2026 Ohio State Treasurer election
-2026,Ohio,OH,judicial,"Jennifer Brunner's seat – 2026 Ohio Supreme Court election, Jennifer Brunner's seat",Winning,Jennifer Brunner,Democratic,2379053,51.64,True,True,2026 Ohio Supreme Court election
-2026,Ohio,OH,judicial,"Jennifer Brunner's seat – 2026 Ohio Supreme Court election, Jennifer Brunner's seat",Candidate,Colleen O'Donnell,Republican,2228289,48.36,False,False,2026 Ohio Supreme Court election
-2026,Ohio,OH,judicial,"Jennifer Brunner's seat – 2026 Ohio Supreme Court election, Jennifer Brunner's seat",Total,,,4607342,100.0,False,False,2026 Ohio Supreme Court election
-2026,Ohio,OH,judicial,"2026 Ohio Supreme Court election, Dan Hawkins' seat",Winning,Marilyn Zayas,Democratic,2362069,51.28,True,False,2026 Ohio Supreme Court election
-2026,Ohio,OH,judicial,"2026 Ohio Supreme Court election, Dan Hawkins' seat",Candidate,Dan Hawkins,Republican,2244252,48.72,False,True,2026 Ohio Supreme Court election
-2026,Ohio,OH,judicial,"2026 Ohio Supreme Court election, Dan Hawkins' seat",Total,,,4606321,100.0,False,False,2026 Ohio Supreme Court election
+2026,Ohio,OH,judicial,2026 Ohio Supreme Court election (Term commencing 01/01/2027),Winning,Marilyn Zayas,Democratic,2362069,51.28,True,False,2026 Ohio Supreme Court election
+2026,Ohio,OH,judicial,2026 Ohio Supreme Court election (Term commencing 01/01/2027),Candidate,Dan Hawkins,Republican,2244252,48.72,False,True,2026 Ohio Supreme Court election
+2026,Ohio,OH,judicial,2026 Ohio Supreme Court election (Term commencing 01/01/2027),Total,,,4606321,100.0,False,False,2026 Ohio Supreme Court election
+2026,Ohio,OH,judicial,2026 Ohio Supreme Court election (Term commencing 01/02/2027),Winning,Jennifer Brunner,Democratic,2379053,51.64,True,True,2026 Ohio Supreme Court election
+2026,Ohio,OH,judicial,2026 Ohio Supreme Court election (Term commencing 01/02/2027),Candidate,Colleen O'Donnell,Republican,2228289,48.36,False,False,2026 Ohio Supreme Court election
+2026,Ohio,OH,judicial,2026 Ohio Supreme Court election (Term commencing 01/02/2027),Total,,,4607342,100.0,False,False,2026 Ohio Supreme Court election
 2026,Ohio,OH,governor,2026 Ohio gubernatorial election,Winning,Amy Acton,Democratic,2460474,52.56,True,False,2026 Ohio gubernatorial election
 2026,Ohio,OH,governor,2026 Ohio gubernatorial election,Candidate,Vivek Ramaswamy,Republican,2065047,44.11,False,False,2026 Ohio gubernatorial election
 2026,Ohio,OH,governor,2026 Ohio gubernatorial election,Candidate,Don Kissick,Libertarian,154560,3.3,False,False,2026 Ohio gubernatorial election
