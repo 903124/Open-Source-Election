@@ -638,7 +638,7 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2026,house,Nebraska,NE,3,245833,David Else,Legal Marijuana Now,7161,2.9,False,False,False
 2026,house,Nebraska,NE,3,245833,Macey Budke,Nebraska Working People,6894,2.8,False,False,False
 2026,house,Nevada,NV,1,239488,Dina Titus,Democratic,142035,59.3,True,False,False
-2026,house,Nevada,NV,1,239488,Carrie Buck,Republican,,37.6,False,False,False
+2026,house,Nevada,NV,1,239488,Carrie Buck,Republican,90024,37.6,False,False,False
 2026,house,Nevada,NV,1,239488,Steven St. John,Independent,,1.7,False,False,False
 2026,house,Nevada,NV,1,239488,Bobby Khan,Independent,,1.4,False,False,False
 2026,house,Nevada,NV,2,324866,Teresa Benitez-Thompson,Democratic,163773,50.4,True,False,True
@@ -904,9 +904,9 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2026,house,South Carolina,SC,1,326423,Nancy Lacore,Democratic,162103,49.7,True,False,True
 2026,house,South Carolina,SC,1,326423,Jenny Costa Honeycutt,Republican,158751,48.6,False,False,True
 2026,house,South Carolina,SC,1,326423,Bill Reeside,Libertarian,,1.6,False,False,True
-2026,house,South Carolina,SC,2,296664,Joe Wilson,Republican,147791,49.8,True,False,False
-2026,house,South Carolina,SC,2,296664,Zyon Khalifa,Democratic,144865,48.8,False,False,False
-2026,house,South Carolina,SC,2,296664,Dayna Alane Smith,South Carolina Workers,3674,1.2,False,False,False
+2026,house,South Carolina,SC,2,296664,Joe Wilson,Republican,147785,49.8,True,False,False
+2026,house,South Carolina,SC,2,296664,Zyon Khalifa,Democratic,144945,48.8,False,False,False
+2026,house,South Carolina,SC,2,296664,Dayna Alane Smith,South Carolina Workers,3673,1.2,False,False,False
 2026,house,South Carolina,SC,3,273168,Sheri Biggs,Republican,173960,63.7,True,False,False
 2026,house,South Carolina,SC,3,273168,Eunice Lehmacher,Democratic,93955,34.4,False,False,False
 2026,house,South Carolina,SC,3,273168,Brian Corriea,Libertarian,5103,1.9,False,False,False
