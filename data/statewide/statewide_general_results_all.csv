@@ -5267,18 +5267,18 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Iowa,IA,agriculture commissioner,2026 Iowa Secretary of Agriculture election,Candidate,Chris Jones,Democratic,631260,47.28,False,False,2026 Iowa Secretary of Agriculture election
 2026,Iowa,IA,agriculture commissioner,2026 Iowa Secretary of Agriculture election,Write-in,,,1144,0.09,False,False,2026 Iowa Secretary of Agriculture election
 2026,Iowa,IA,agriculture commissioner,2026 Iowa Secretary of Agriculture election,Total,,,1331132,100.0,False,False,2026 Iowa Secretary of Agriculture election
-2026,Iowa,IA,secretary of state,2026 Iowa Secretary of State election results,Winning,Paul Pate,Republican,712522,53.11,True,True,2026 Iowa Secretary of State election
-2026,Iowa,IA,secretary of state,2026 Iowa Secretary of State election results,Candidate,Ryan Peterman,Democratic,627868,46.8,False,False,2026 Iowa Secretary of State election
-2026,Iowa,IA,secretary of state,2026 Iowa Secretary of State election results,Write-in,,,1218,0.09,False,False,2026 Iowa Secretary of State election
-2026,Iowa,IA,secretary of state,2026 Iowa Secretary of State election results,Total,,,1341608,100.0,False,False,2026 Iowa Secretary of State election
-2026,Iowa,IA,state auditor,2026 Iowa State Auditor election results,Winning,Taylor Wettach,Democratic,668698,50.25,True,False,2026 Iowa State Auditor election
-2026,Iowa,IA,state auditor,2026 Iowa State Auditor election results,Candidate,Chris Cournoyer,Republican,660829,49.65,False,False,2026 Iowa State Auditor election
-2026,Iowa,IA,state auditor,2026 Iowa State Auditor election results,Write-in,,,1342,0.1,False,False,2026 Iowa State Auditor election
-2026,Iowa,IA,state auditor,2026 Iowa State Auditor election results,Total,,,1330869,100.0,False,False,2026 Iowa State Auditor election
-2026,Iowa,IA,state treasurer,2026 Iowa State Treasurer election results,Winning,Roby Smith,Republican,665629,50.25,True,True,2026 Iowa State Treasurer election
-2026,Iowa,IA,state treasurer,2026 Iowa State Treasurer election results,Candidate,John Norwood,Democratic,657807,49.66,False,False,2026 Iowa State Treasurer election
-2026,Iowa,IA,state treasurer,2026 Iowa State Treasurer election results,Write-in,,,1286,0.1,False,False,2026 Iowa State Treasurer election
-2026,Iowa,IA,state treasurer,2026 Iowa State Treasurer election results,Total,,,1324722,100.0,False,False,2026 Iowa State Treasurer election
+2026,Iowa,IA,secretary of state,2026 Iowa Secretary of State election,Winning,Paul Pate,Republican,712522,53.11,True,True,2026 Iowa Secretary of State election
+2026,Iowa,IA,secretary of state,2026 Iowa Secretary of State election,Candidate,Ryan Peterman,Democratic,627868,46.8,False,False,2026 Iowa Secretary of State election
+2026,Iowa,IA,secretary of state,2026 Iowa Secretary of State election,Write-in,,,1218,0.09,False,False,2026 Iowa Secretary of State election
+2026,Iowa,IA,secretary of state,2026 Iowa Secretary of State election,Total,,,1341608,100.0,False,False,2026 Iowa Secretary of State election
+2026,Iowa,IA,state auditor,2026 Iowa State Auditor election,Winning,Taylor Wettach,Democratic,668698,50.25,True,False,2026 Iowa State Auditor election
+2026,Iowa,IA,state auditor,2026 Iowa State Auditor election,Candidate,Chris Cournoyer,Republican,660829,49.65,False,False,2026 Iowa State Auditor election
+2026,Iowa,IA,state auditor,2026 Iowa State Auditor election,Write-in,,,1342,0.1,False,False,2026 Iowa State Auditor election
+2026,Iowa,IA,state auditor,2026 Iowa State Auditor election,Total,,,1330869,100.0,False,False,2026 Iowa State Auditor election
+2026,Iowa,IA,state treasurer,2026 Iowa State Treasurer election,Winning,Roby Smith,Republican,665629,50.25,True,True,2026 Iowa State Treasurer election
+2026,Iowa,IA,state treasurer,2026 Iowa State Treasurer election,Candidate,John Norwood,Democratic,657807,49.66,False,False,2026 Iowa State Treasurer election
+2026,Iowa,IA,state treasurer,2026 Iowa State Treasurer election,Write-in,,,1286,0.1,False,False,2026 Iowa State Treasurer election
+2026,Iowa,IA,state treasurer,2026 Iowa State Treasurer election,Total,,,1324722,100.0,False,False,2026 Iowa State Treasurer election
 2026,Iowa,IA,governor,2026 Iowa gubernatorial election,Winning,Rob Sand,Democratic,759570,55.47,True,False,2026 Iowa gubernatorial election
 2026,Iowa,IA,governor,2026 Iowa gubernatorial election,Candidate,Zach Lahn,Republican,608025,44.4,False,False,2026 Iowa gubernatorial election
 2026,Iowa,IA,governor,2026 Iowa gubernatorial election,Write-in,,,1756,0.13,False,False,2026 Iowa gubernatorial election
@@ -5606,7 +5606,7 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,New York,NY,state auditor,2026 New York State Comptroller election,Candidate,Joseph Hernandez,New York Republican State Committee,1925971,31.09,False,False,2026 New York State Comptroller election
 2026,New York,NY,state auditor,2026 New York State Comptroller election,Write-in,,,5580,0.09,False,False,2026 New York State Comptroller election
 2026,New York,NY,state auditor,2026 New York State Comptroller election,Total,,,6193913,100.0,False,False,2026 New York State Comptroller election
-2026,New York,NY,governor,2026 New York gubernatorial election,Winning,Kathy Hochul,Total,3795641,60.16,True,True,2026 New York gubernatorial election
+2026,New York,NY,governor,2026 New York gubernatorial election,Winning,Kathy Hochul,Total,3795641,60.17,True,True,2026 New York gubernatorial election
 2026,New York,NY,governor,2026 New York gubernatorial election,Candidate,Kathy Hochul,New York State Democratic Committee,3403171,53.94,False,False,2026 New York gubernatorial election
 2026,New York,NY,governor,2026 New York gubernatorial election,Candidate,Bruce Blakeman,New York Republican State Committee,2216076,35.13,False,False,2026 New York gubernatorial election
 2026,New York,NY,governor,2026 New York gubernatorial election,Write-in,,,13257,0.21,False,False,2026 New York gubernatorial election
@@ -5639,10 +5639,10 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,North Dakota,ND,secretary of state,2026 North Dakota Secretary of State election,Candidate,Ryan Braunberger,North Dakota Democratic–nonpartisan League,88161,37.88,False,False,2026 North Dakota Secretary of State election
 2026,North Dakota,ND,secretary of state,2026 North Dakota Secretary of State election,Write-in,,,340,0.15,False,False,2026 North Dakota Secretary of State election
 2026,North Dakota,ND,secretary of state,2026 North Dakota Secretary of State election,Total,,,232708,100.0,False,False,2026 North Dakota Secretary of State election
-2026,North Dakota,ND,superintendent of public instruction,2026 North Dakota Superintendent of Public Instruction special election results,Winning,Levi Bachmeier,,128085,62.73,True,True,2026 North Dakota Superintendent of Public Instruction special election
-2026,North Dakota,ND,superintendent of public instruction,2026 North Dakota Superintendent of Public Instruction special election results,Candidate,Tracy Layne Foss,,74974,36.72,False,False,2026 North Dakota Superintendent of Public Instruction special election
-2026,North Dakota,ND,superintendent of public instruction,2026 North Dakota Superintendent of Public Instruction special election results,Write-in,,,1135,0.56,False,False,2026 North Dakota Superintendent of Public Instruction special election
-2026,North Dakota,ND,superintendent of public instruction,2026 North Dakota Superintendent of Public Instruction special election results,Total,,,204194,100.0,False,False,2026 North Dakota Superintendent of Public Instruction special election
+2026,North Dakota,ND,superintendent of public instruction,2026 North Dakota Superintendent of Public Instruction special election,Winning,Levi Bachmeier,,128085,62.73,True,True,2026 North Dakota Superintendent of Public Instruction special election
+2026,North Dakota,ND,superintendent of public instruction,2026 North Dakota Superintendent of Public Instruction special election,Candidate,Tracy Layne Foss,,74974,36.72,False,False,2026 North Dakota Superintendent of Public Instruction special election
+2026,North Dakota,ND,superintendent of public instruction,2026 North Dakota Superintendent of Public Instruction special election,Write-in,,,1135,0.56,False,False,2026 North Dakota Superintendent of Public Instruction special election
+2026,North Dakota,ND,superintendent of public instruction,2026 North Dakota Superintendent of Public Instruction special election,Total,,,204194,100.0,False,False,2026 North Dakota Superintendent of Public Instruction special election
 2026,North Dakota,ND,tax commissioner,2026 North Dakota Tax Commissioner election,Winning,Brian Kroshus,Republican,145806,63.75,True,True,2026 North Dakota Tax Commissioner election
 2026,North Dakota,ND,tax commissioner,2026 North Dakota Tax Commissioner election,Candidate,Mark Nelson,North Dakota Democratic–nonpartisan League,82619,36.12,False,False,2026 North Dakota Tax Commissioner election
 2026,North Dakota,ND,tax commissioner,2026 North Dakota Tax Commissioner election,Write-in,,,294,0.13,False,False,2026 North Dakota Tax Commissioner election
