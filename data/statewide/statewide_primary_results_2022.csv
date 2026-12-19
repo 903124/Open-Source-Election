@@ -929,15 +929,18 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2022,Wisconsin,WI,secretary of state,Republican primary results,Total,,,571977,100.0,False,False,2022 Wisconsin Secretary of State election
 2022,Wisconsin,WI,secretary of state,Libertarian primary results,Winning,Neil Harmon,Libertarian,769,100.0,True,False,2022 Wisconsin Secretary of State election
 2022,Wisconsin,WI,secretary of state,Libertarian primary results,Total,,,769,100.0,False,False,2022 Wisconsin Secretary of State election
-2022,Wisconsin,WI,state treasurer,Democratic primary results,Winning,Aaron Richardson,Democratic,168905,38.4,True,False,2022 Wisconsin State Treasurer election
-2022,Wisconsin,WI,state treasurer,Democratic primary results,Candidate,Gillian Battino,Democratic,159902,36.36,False,False,2022 Wisconsin State Treasurer election
-2022,Wisconsin,WI,state treasurer,Democratic primary results,Candidate,Angelito Tenorio,Democratic,111012,25.24,False,False,2022 Wisconsin State Treasurer election
-2022,Wisconsin,WI,state treasurer,Democratic primary results,Total,,,439819,100.0,False,False,2022 Wisconsin State Treasurer election
-2022,Wisconsin,WI,state treasurer,Republican primary results,Winning,John Leiber,Republican,357384,65.76,True,False,2022 Wisconsin State Treasurer election
-2022,Wisconsin,WI,state treasurer,Republican primary results,Candidate,Orlando Owens,Republican,186084,34.24,False,False,2022 Wisconsin State Treasurer election
-2022,Wisconsin,WI,state treasurer,Republican primary results,Total,,,543468,100.0,False,False,2022 Wisconsin State Treasurer election
-2022,Wisconsin,WI,state treasurer,Constitution Party primary results,Winning,Andrew Zuelke,Constitution,230,100.0,True,False,2022 Wisconsin State Treasurer election
-2022,Wisconsin,WI,state treasurer,Constitution Party primary results,Total,,,230,100.0,False,False,2022 Wisconsin State Treasurer election
+2022,Wisconsin,WI,state treasurer,Democratic primary results,Winning,Aaron Richardson,Democratic,168905,38.34,True,False,2022 Wisconsin State Treasurer election
+2022,Wisconsin,WI,state treasurer,Democratic primary results,Candidate,Gillian Battino,Democratic,159902,36.3,False,False,2022 Wisconsin State Treasurer election
+2022,Wisconsin,WI,state treasurer,Democratic primary results,Candidate,Angelito Tenorio,Democratic,111012,25.2,False,False,2022 Wisconsin State Treasurer election
+2022,Wisconsin,WI,state treasurer,Democratic primary results,Write-in,,,706,0.16,False,False,2022 Wisconsin State Treasurer election
+2022,Wisconsin,WI,state treasurer,Democratic primary results,Total,,,440525,100.0,False,False,2022 Wisconsin State Treasurer election
+2022,Wisconsin,WI,state treasurer,Republican primary results,Winning,John Leiber,Republican,357384,65.58,True,False,2022 Wisconsin State Treasurer election
+2022,Wisconsin,WI,state treasurer,Republican primary results,Candidate,Orlando Owens,Republican,186084,34.15,False,False,2022 Wisconsin State Treasurer election
+2022,Wisconsin,WI,state treasurer,Republican primary results,Write-in,,,1455,0.27,False,False,2022 Wisconsin State Treasurer election
+2022,Wisconsin,WI,state treasurer,Republican primary results,Total,,,544923,100.0,False,False,2022 Wisconsin State Treasurer election
+2022,Wisconsin,WI,state treasurer,Constitution Party primary results,Winning,Andrew Zuelke,Constitution,230,92.37,True,False,2022 Wisconsin State Treasurer election
+2022,Wisconsin,WI,state treasurer,Constitution Party primary results,Write-in,,,19,7.63,False,False,2022 Wisconsin State Treasurer election
+2022,Wisconsin,WI,state treasurer,Constitution Party primary results,Total,,,249,100.0,False,False,2022 Wisconsin State Treasurer election
 2022,Wisconsin,WI,governor,Democratic primary results,Winning,Tony Evers,Democratic,491656,100.0,True,True,2022 Wisconsin gubernatorial election
 2022,Wisconsin,WI,governor,Democratic primary results,Total,,,491656,100.0,False,False,2022 Wisconsin gubernatorial election
 2022,Wisconsin,WI,governor,Lieutenant gubernatorial Democratic primary results,Winning,Sara Rodriguez,Democratic,354260,76.5,True,False,2022 Wisconsin gubernatorial election

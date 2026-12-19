@@ -39,7 +39,7 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2026,house,Arizona,AZ,6,358898,Gary Swing,Green,3264,0.9,False,False,False
 2026,house,Arizona,AZ,7,205889,Adelita Grijalva,Democratic,148177,72.0,True,False,False
 2026,house,Arizona,AZ,7,205889,Daniel Butierez,Republican,57712,28.0,False,False,False
-2026,house,Arizona,AZ,8,287226,Abraham Hamadeh,Republican,147023,51.2,True,False,False
+2026,house,Arizona,AZ,8,287226,Abe Hamadeh,Republican,,51.2,True,False,False
 2026,house,Arizona,AZ,8,287226,Bernadette Greene-Placentia,Democratic,140203,48.8,False,False,False
 2026,house,Arizona,AZ,9,289671,Paul Gosar,Republican,166469,57.5,True,False,False
 2026,house,Arizona,AZ,9,289671,Dani Sterbinsky,Democratic,,42.5,False,False,False
@@ -393,7 +393,7 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2026,house,Kansas,KS,1,257704,Tracey Mann,Republican,152521,59.2,True,False,False
 2026,house,Kansas,KS,1,257704,Lauren Reinhold,Democratic,98159,38.1,False,False,False
 2026,house,Kansas,KS,1,257704,Steven Jacob,Libertarian,7024,2.7,False,False,False
-2026,house,Kansas,KS,2,249084,Derek Schmidt,Republican,127189,51.1,True,False,False
+2026,house,Kansas,KS,2,249084,Derek Schmidt,Republican,127189,51.0,True,False,False
 2026,house,Kansas,KS,2,249084,Don Coover,Democratic,112472,45.2,False,False,False
 2026,house,Kansas,KS,2,249084,John Hauer,Libertarian,9423,3.8,False,False,False
 2026,house,Kansas,KS,3,343269,Sharice Davids,Democratic,204691,59.6,True,False,False

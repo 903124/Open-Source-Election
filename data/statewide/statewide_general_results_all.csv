@@ -4974,21 +4974,21 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Alabama,AL,state treasurer,2026 Alabama State Treasurer election,Candidate,Rosilyn Houston,Democratic,750398,44.95,False,False,2026 Alabama State Treasurer election
 2026,Alabama,AL,state treasurer,2026 Alabama State Treasurer election,Write-in,,,1096,0.07,False,False,2026 Alabama State Treasurer election
 2026,Alabama,AL,state treasurer,2026 Alabama State Treasurer election,Total,,,1669006,100.0,False,False,2026 Alabama State Treasurer election
-2026,Alabama,AL,judicial,"Place 7 – 2026 Alabama Supreme Court election, place 7",Winning,Brad Mendheim,Republican,998547,95.94,True,True,2026 Alabama Supreme Court election
-2026,Alabama,AL,judicial,"Place 7 – 2026 Alabama Supreme Court election, place 7",Write-in,,,42209,4.06,False,False,2026 Alabama Supreme Court election
-2026,Alabama,AL,judicial,"Place 7 – 2026 Alabama Supreme Court election, place 7",Total,,,1040756,100.0,False,False,2026 Alabama Supreme Court election
-2026,Alabama,AL,judicial,"2026 Alabama Court of Civil Appeals election, place 4",Winning,Ben Bowden,Republican,78807,96.12,True,True,2026 Alabama appellate court elections
-2026,Alabama,AL,judicial,"2026 Alabama Court of Civil Appeals election, place 4",Write-in,,,3184,3.88,False,False,2026 Alabama appellate court elections
-2026,Alabama,AL,judicial,"2026 Alabama Court of Civil Appeals election, place 4",Total,,,81991,100.0,False,False,2026 Alabama appellate court elections
-2026,Alabama,AL,judicial,"2026 Alabama Court of Civil Appeals election, place 5",Winning,Matt Fridy,Republican,78881,96.23,True,True,2026 Alabama appellate court elections
-2026,Alabama,AL,judicial,"2026 Alabama Court of Civil Appeals election, place 5",Write-in,,,3087,3.77,False,False,2026 Alabama appellate court elections
-2026,Alabama,AL,judicial,"2026 Alabama Court of Civil Appeals election, place 5",Total,,,81968,100.0,False,False,2026 Alabama appellate court elections
-2026,Alabama,AL,judicial,"2026 Alabama Court of Criminal Appeals election, place 4",Winning,Mary Windom,Republican,78755,96.28,True,True,2026 Alabama appellate court elections
-2026,Alabama,AL,judicial,"2026 Alabama Court of Criminal Appeals election, place 4",Write-in,,,3041,3.72,False,False,2026 Alabama appellate court elections
-2026,Alabama,AL,judicial,"2026 Alabama Court of Criminal Appeals election, place 4",Total,,,81796,100.0,False,False,2026 Alabama appellate court elections
-2026,Alabama,AL,judicial,"2026 Alabama Court of Criminal Appeals election, place 5",Winning,Riggs Walker,Republican,78551,96.3,True,False,2026 Alabama appellate court elections
-2026,Alabama,AL,judicial,"2026 Alabama Court of Criminal Appeals election, place 5",Write-in,,,3016,3.7,False,False,2026 Alabama appellate court elections
-2026,Alabama,AL,judicial,"2026 Alabama Court of Criminal Appeals election, place 5",Total,,,81567,100.0,False,False,2026 Alabama appellate court elections
+2026,Alabama,AL,judicial,"Place 7 – 2026 Alabama Supreme Court election, place 7",Winning,Brad Mendheim,Republican,999029,95.94,True,True,2026 Alabama Supreme Court election
+2026,Alabama,AL,judicial,"Place 7 – 2026 Alabama Supreme Court election, place 7",Write-in,,,42239,4.06,False,False,2026 Alabama Supreme Court election
+2026,Alabama,AL,judicial,"Place 7 – 2026 Alabama Supreme Court election, place 7",Total,,,1041268,100.0,False,False,2026 Alabama Supreme Court election
+2026,Alabama,AL,judicial,"2026 Alabama Court of Civil Appeals election, place 4",Winning,Ben Bowden,Republican,997825,96.05,True,True,2026 Alabama appellate court elections
+2026,Alabama,AL,judicial,"2026 Alabama Court of Civil Appeals election, place 4",Write-in,,,41032,3.95,False,False,2026 Alabama appellate court elections
+2026,Alabama,AL,judicial,"2026 Alabama Court of Civil Appeals election, place 4",Total,,,1038857,100.0,False,False,2026 Alabama appellate court elections
+2026,Alabama,AL,judicial,"2026 Alabama Court of Civil Appeals election, place 5",Winning,Matt Fridy,Republican,994477,96.09,True,True,2026 Alabama appellate court elections
+2026,Alabama,AL,judicial,"2026 Alabama Court of Civil Appeals election, place 5",Write-in,,,40446,3.91,False,False,2026 Alabama appellate court elections
+2026,Alabama,AL,judicial,"2026 Alabama Court of Civil Appeals election, place 5",Total,,,1034923,100.0,False,False,2026 Alabama appellate court elections
+2026,Alabama,AL,judicial,"2026 Alabama Court of Criminal Appeals election, place 4",Winning,Mary Windom,Republican,995115,96.2,True,True,2026 Alabama appellate court elections
+2026,Alabama,AL,judicial,"2026 Alabama Court of Criminal Appeals election, place 4",Write-in,,,39338,3.8,False,False,2026 Alabama appellate court elections
+2026,Alabama,AL,judicial,"2026 Alabama Court of Criminal Appeals election, place 4",Total,,,1034453,100.0,False,False,2026 Alabama appellate court elections
+2026,Alabama,AL,judicial,"2026 Alabama Court of Criminal Appeals election, place 5",Winning,Riggs Walker,Republican,992132,96.23,True,False,2026 Alabama appellate court elections
+2026,Alabama,AL,judicial,"2026 Alabama Court of Criminal Appeals election, place 5",Write-in,,,38820,3.77,False,False,2026 Alabama appellate court elections
+2026,Alabama,AL,judicial,"2026 Alabama Court of Criminal Appeals election, place 5",Total,,,1030952,100.0,False,False,2026 Alabama appellate court elections
 2026,Alabama,AL,governor,2026 Alabama gubernatorial election,Winning,Tommy Tuberville,Republican,872910,51.78,True,False,2026 Alabama gubernatorial election
 2026,Alabama,AL,governor,2026 Alabama gubernatorial election,Candidate,Doug Jones,Democratic,806868,47.87,False,False,2026 Alabama gubernatorial election
 2026,Alabama,AL,governor,2026 Alabama gubernatorial election,Write-in,,,5924,0.35,False,False,2026 Alabama gubernatorial election
@@ -5473,9 +5473,9 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Montana,MT,public service commission,"District 5 – 2026 Montana Public Service Commission election, district 5",Winning,Ann Bukacek,Republican,51561,52.71,True,True,2026 Montana Public Service Commission election
 2026,Montana,MT,public service commission,"District 5 – 2026 Montana Public Service Commission election, district 5",Candidate,Kevin Hamm,Democratic,46264,47.29,False,False,2026 Montana Public Service Commission election
 2026,Montana,MT,public service commission,"District 5 – 2026 Montana Public Service Commission election, district 5",Total,,,97825,100.0,False,False,2026 Montana Public Service Commission election
-2026,Montana,MT,judicial,2026 Montana Supreme Court election,Candidate,Amy Eddy,,,,False,False,2026 Montana Supreme Court election
-2026,Montana,MT,judicial,2026 Montana Supreme Court election,Candidate,Dan Wilson,,,,False,False,2026 Montana Supreme Court election
-2026,Montana,MT,judicial,2026 Montana Supreme Court election,Total,,,,100.0,False,False,2026 Montana Supreme Court election
+2026,Montana,MT,judicial,2026 Montana Supreme Court election,Winning,Amy Eddy,,275735,59.39,True,False,2026 Montana Supreme Court election
+2026,Montana,MT,judicial,2026 Montana Supreme Court election,Candidate,Dan Wilson,,188516,40.61,False,False,2026 Montana Supreme Court election
+2026,Montana,MT,judicial,2026 Montana Supreme Court election,Total,,,464251,100.0,False,False,2026 Montana Supreme Court election
 2026,Nebraska,NE,attorney general,2026 Nebraska Attorney General election,Winning,Mike Hilgers,Republican,416670,55.73,True,True,2026 Nebraska Attorney General election
 2026,Nebraska,NE,attorney general,2026 Nebraska Attorney General election,Candidate,Jocelyn Brasher,Democratic,330924,44.27,False,False,2026 Nebraska Attorney General election
 2026,Nebraska,NE,attorney general,2026 Nebraska Attorney General election,Total,,,747594,100.0,False,False,2026 Nebraska Attorney General election
@@ -5611,18 +5611,18 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,New York,NY,governor,2026 New York gubernatorial election,Candidate,Bruce Blakeman,New York Republican State Committee,2216076,35.13,False,False,2026 New York gubernatorial election
 2026,New York,NY,governor,2026 New York gubernatorial election,Write-in,,,13257,0.21,False,False,2026 New York gubernatorial election
 2026,New York,NY,governor,2026 New York gubernatorial election,Total,,,6308619,100.0,False,False,2026 New York gubernatorial election
-2026,North Carolina,NC,judicial,2026 North Carolina Supreme Court Associate Justice Seat 1 election,Winning,Anita Earls,Democratic,2469448,58.9,True,True,2026 North Carolina judicial elections
-2026,North Carolina,NC,judicial,2026 North Carolina Supreme Court Associate Justice Seat 1 election,Candidate,Sarah Stevens,Republican,1723270,41.1,False,False,2026 North Carolina judicial elections
-2026,North Carolina,NC,judicial,2026 North Carolina Supreme Court Associate Justice Seat 1 election,Total,,,2469448,100.0,False,False,2026 North Carolina judicial elections
-2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 1 election,Winning,John Arrowood,Democratic,2362168,56.77,True,True,2026 North Carolina judicial elections
-2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 1 election,Candidate,Michael Byrne,Republican,1798829,43.23,False,False,2026 North Carolina judicial elections
-2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 1 election,Total,,,2362168,100.0,False,False,2026 North Carolina judicial elections
-2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 2 election,Winning,Toby Hampson,Democratic,2360509,56.79,True,True,2026 North Carolina judicial elections
-2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 2 election,Candidate,George Bell,Republican,1796406,43.21,False,False,2026 North Carolina judicial elections
-2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 2 election,Total,,,2360509,100.0,False,False,2026 North Carolina judicial elections
-2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 3 election,Winning,Christine Walczyk,Democratic,2372422,57.12,True,False,2026 North Carolina judicial elections
-2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 3 election,Candidate,Craig Collins,Republican,1780905,42.88,False,False,2026 North Carolina judicial elections
-2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 3 election,Total,,,2372422,100.0,False,False,2026 North Carolina judicial elections
+2026,North Carolina,NC,judicial,2026 North Carolina Supreme Court Associate Justice Seat 1 election,Winning,Anita Earls,Democratic,2469449,58.9,True,True,2026 North Carolina judicial elections
+2026,North Carolina,NC,judicial,2026 North Carolina Supreme Court Associate Justice Seat 1 election,Candidate,Sarah Stevens,Republican,1723272,41.1,False,False,2026 North Carolina judicial elections
+2026,North Carolina,NC,judicial,2026 North Carolina Supreme Court Associate Justice Seat 1 election,Total,,,2469449,100.0,False,False,2026 North Carolina judicial elections
+2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 1 election,Winning,John Arrowood,Democratic,2374499,56.81,True,True,2026 North Carolina judicial elections
+2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 1 election,Candidate,Michael Byrne,Republican,1805250,43.19,False,False,2026 North Carolina judicial elections
+2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 1 election,Total,,,2374499,100.0,False,False,2026 North Carolina judicial elections
+2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 2 election,Winning,Toby Hampson,Democratic,2372772,56.82,True,True,2026 North Carolina judicial elections
+2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 2 election,Candidate,George Bell,Republican,1802862,43.18,False,False,2026 North Carolina judicial elections
+2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 2 election,Total,,,2372772,100.0,False,False,2026 North Carolina judicial elections
+2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 3 election,Winning,Christine Walczyk,Democratic,2384774,57.16,True,False,2026 North Carolina judicial elections
+2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 3 election,Candidate,Craig Collins,Republican,1787251,42.84,False,False,2026 North Carolina judicial elections
+2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 3 election,Total,,,2384774,100.0,False,False,2026 North Carolina judicial elections
 2026,North Dakota,ND,agriculture commissioner,2026 North Dakota Agriculture Commissioner election,Winning,Doug Goehring,Republican,146547,62.71,True,True,2026 North Dakota Agriculture Commissioner election
 2026,North Dakota,ND,agriculture commissioner,2026 North Dakota Agriculture Commissioner election,Candidate,Vern Thompson,North Dakota Democratic–nonpartisan League,86810,37.15,False,False,2026 North Dakota Agriculture Commissioner election
 2026,North Dakota,ND,agriculture commissioner,2026 North Dakota Agriculture Commissioner election,Write-in,,,317,0.14,False,False,2026 North Dakota Agriculture Commissioner election
@@ -5643,6 +5643,9 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,North Dakota,ND,superintendent of public instruction,2026 North Dakota Superintendent of Public Instruction special election,Candidate,Tracy Layne Foss,,74974,36.72,False,False,2026 North Dakota Superintendent of Public Instruction special election
 2026,North Dakota,ND,superintendent of public instruction,2026 North Dakota Superintendent of Public Instruction special election,Write-in,,,1135,0.56,False,False,2026 North Dakota Superintendent of Public Instruction special election
 2026,North Dakota,ND,superintendent of public instruction,2026 North Dakota Superintendent of Public Instruction special election,Total,,,204194,100.0,False,False,2026 North Dakota Superintendent of Public Instruction special election
+2026,North Dakota,ND,judicial,"General election, November 3, 2026",Winning,Douglas Bahr,Nonpartisan Politician,183187,98.95,True,True,2026 North Dakota Supreme Court election
+2026,North Dakota,ND,judicial,"General election, November 3, 2026",Write-in,,,1951,1.05,False,False,2026 North Dakota Supreme Court election
+2026,North Dakota,ND,judicial,"General election, November 3, 2026",Total,,,185138,100.0,False,False,2026 North Dakota Supreme Court election
 2026,North Dakota,ND,tax commissioner,2026 North Dakota Tax Commissioner election,Winning,Brian Kroshus,Republican,145806,63.75,True,True,2026 North Dakota Tax Commissioner election
 2026,North Dakota,ND,tax commissioner,2026 North Dakota Tax Commissioner election,Candidate,Mark Nelson,North Dakota Democratic–nonpartisan League,82619,36.12,False,False,2026 North Dakota Tax Commissioner election
 2026,North Dakota,ND,tax commissioner,2026 North Dakota Tax Commissioner election,Write-in,,,294,0.13,False,False,2026 North Dakota Tax Commissioner election
@@ -5869,15 +5872,15 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Texas,TX,governor,2026 Texas gubernatorial election,Candidate,Pat Dixon,Libertarian,148618,1.49,False,False,2026 Texas gubernatorial election
 2026,Texas,TX,governor,2026 Texas gubernatorial election,Write-in,,,4593,0.05,False,False,2026 Texas gubernatorial election
 2026,Texas,TX,governor,2026 Texas gubernatorial election,Total,,,9946696,100.0,False,False,2026 Texas gubernatorial election
-2026,Texas,TX,judicial,2026 Fifteenth Court of Appeals of Texas Court Chief Justice election,Winning,Jerry Zimmerer,Democratic,4985001,51.8,True,False,2026 Texas's 15th Court of Appeals district election
-2026,Texas,TX,judicial,2026 Fifteenth Court of Appeals of Texas Court Chief Justice election,Candidate,Scott Brister,Republican,4636992,48.2,False,True,2026 Texas's 15th Court of Appeals district election
-2026,Texas,TX,judicial,2026 Fifteenth Court of Appeals of Texas Court Chief Justice election,Total,,,9621993,100.0,False,False,2026 Texas's 15th Court of Appeals district election
-2026,Texas,TX,judicial,Place 2 – 2026 Fifteenth Court of Appeals of Texas Place 2 election,Winning,Tom Baker,Democratic,4998619,52.0,True,False,2026 Texas's 15th Court of Appeals district election
-2026,Texas,TX,judicial,Place 2 – 2026 Fifteenth Court of Appeals of Texas Place 2 election,Candidate,Scott Field,Republican,4618116,48.0,False,True,2026 Texas's 15th Court of Appeals district election
-2026,Texas,TX,judicial,Place 2 – 2026 Fifteenth Court of Appeals of Texas Place 2 election,Total,,,9616735,100.0,False,False,2026 Texas's 15th Court of Appeals district election
-2026,Texas,TX,judicial,Place 3 – 2026 Fifteenth Court of Appeals of Texas Place 3 election,Winning,Marc Meyer,Democratic,4950446,51.5,True,False,2026 Texas's 15th Court of Appeals district election
-2026,Texas,TX,judicial,Place 3 – 2026 Fifteenth Court of Appeals of Texas Place 3 election,Candidate,April Farris,Republican,4654820,48.5,False,True,2026 Texas's 15th Court of Appeals district election
-2026,Texas,TX,judicial,Place 3 – 2026 Fifteenth Court of Appeals of Texas Place 3 election,Total,,,9605266,100.0,False,False,2026 Texas's 15th Court of Appeals district election
+2026,Texas,TX,judicial,2026 Fifteenth Court of Appeals of Texas Court Chief Justice election,Winning,Jerry Zimmerer,Democratic,5007394,51.83,True,False,2026 Texas's 15th Court of Appeals district election
+2026,Texas,TX,judicial,2026 Fifteenth Court of Appeals of Texas Court Chief Justice election,Candidate,Scott Brister,Republican,4653779,48.17,False,True,2026 Texas's 15th Court of Appeals district election
+2026,Texas,TX,judicial,2026 Fifteenth Court of Appeals of Texas Court Chief Justice election,Total,,,9661173,100.0,False,False,2026 Texas's 15th Court of Appeals district election
+2026,Texas,TX,judicial,Place 2 – 2026 Fifteenth Court of Appeals of Texas Place 2 election,Winning,Tom Baker,Democratic,5017428,52.03,True,False,2026 Texas's 15th Court of Appeals district election
+2026,Texas,TX,judicial,Place 2 – 2026 Fifteenth Court of Appeals of Texas Place 2 election,Candidate,Scott Field,Republican,4625432,47.97,False,True,2026 Texas's 15th Court of Appeals district election
+2026,Texas,TX,judicial,Place 2 – 2026 Fifteenth Court of Appeals of Texas Place 2 election,Total,,,9642860,100.0,False,False,2026 Texas's 15th Court of Appeals district election
+2026,Texas,TX,judicial,Place 3 – 2026 Fifteenth Court of Appeals of Texas Place 3 election,Winning,Marc Meyer,Democratic,4971190,51.56,True,False,2026 Texas's 15th Court of Appeals district election
+2026,Texas,TX,judicial,Place 3 – 2026 Fifteenth Court of Appeals of Texas Place 3 election,Candidate,April Farris,Republican,4670877,48.44,False,True,2026 Texas's 15th Court of Appeals district election
+2026,Texas,TX,judicial,Place 3 – 2026 Fifteenth Court of Appeals of Texas Place 3 election,Total,,,9642067,100.0,False,False,2026 Texas's 15th Court of Appeals district election
 2026,United States Virgin Islands,VI,governor,2026 United States Virgin Islands gubernatorial election,Winning,Stacey Plaskett,Democratic,12427,62.97,True,False,2026 United States Virgin Islands gubernatorial election
 2026,United States Virgin Islands,VI,governor,2026 United States Virgin Islands gubernatorial election,Candidate,Adlah Donastorg Jr.,Independent,2574,13.04,False,False,2026 United States Virgin Islands gubernatorial election
 2026,United States Virgin Islands,VI,governor,2026 United States Virgin Islands gubernatorial election,Candidate,Oakland Benta,Independent,2368,12.0,False,False,2026 United States Virgin Islands gubernatorial election
@@ -6017,12 +6020,12 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Wyoming,WY,governor,2026 Wyoming gubernatorial election,Candidate,Kenneth Casner,Democratic,27472,14.56,False,False,2026 Wyoming gubernatorial election
 2026,Wyoming,WY,governor,2026 Wyoming gubernatorial election,Write-in,,,1212,0.64,False,False,2026 Wyoming gubernatorial election
 2026,Wyoming,WY,governor,2026 Wyoming gubernatorial election,Total,,,188624,100.0,False,False,2026 Wyoming gubernatorial election
-2026,Minnesota,MN,judicial,2026 Minnesota Supreme Place 1 Justice election,Candidate,Sarah Hennesy,Nonpartisan Politician,1639649,98.94,False,False,2026 Minnesota elections
-2026,Minnesota,MN,judicial,2026 Minnesota Supreme Place 1 Justice election,Write-in,,,17640,1.06,False,False,2026 Minnesota elections
-2026,Minnesota,MN,judicial,2026 Minnesota Supreme Place 1 Justice election,Total,,,1657289,100.0,False,False,2026 Minnesota elections
-2026,Minnesota,MN,judicial,2026 Minnesota Supreme Place 4 Justice election,Candidate,Paul Thissen,Nonpartisan Politician,1620663,99.0,False,False,2026 Minnesota elections
-2026,Minnesota,MN,judicial,2026 Minnesota Supreme Place 4 Justice election,Write-in,,,16395,1.0,False,False,2026 Minnesota elections
-2026,Minnesota,MN,judicial,2026 Minnesota Supreme Place 4 Justice election,Total,,,1637058,100.0,False,False,2026 Minnesota elections
+2026,Minnesota,MN,judicial,2026 Minnesota Supreme Place 1 Justice election,Winning,Sarah Hennesy,Nonpartisan Politician,1640269,98.94,True,False,2026 Minnesota elections
+2026,Minnesota,MN,judicial,2026 Minnesota Supreme Place 1 Justice election,Write-in,,,17650,1.06,False,False,2026 Minnesota elections
+2026,Minnesota,MN,judicial,2026 Minnesota Supreme Place 1 Justice election,Total,,,1657919,100.0,False,False,2026 Minnesota elections
+2026,Minnesota,MN,judicial,2026 Minnesota Supreme Place 4 Justice election,Winning,Paul Thissen,Nonpartisan Politician,1621253,99.0,True,False,2026 Minnesota elections
+2026,Minnesota,MN,judicial,2026 Minnesota Supreme Place 4 Justice election,Write-in,,,16403,1.0,False,False,2026 Minnesota elections
+2026,Minnesota,MN,judicial,2026 Minnesota Supreme Place 4 Justice election,Total,,,1637656,100.0,False,False,2026 Minnesota elections
 2026,Texas,TX,judicial,Place 3 – Republican primary runoff,Winning,Thomas Smith,Republican,721321,58.09,True,False,2026 Texas elections
 2026,Texas,TX,judicial,Place 3 – Republican primary runoff,Candidate,Alison Fox,Republican,520431,41.91,False,False,2026 Texas elections
 2026,Texas,TX,judicial,Place 3 – Republican primary runoff,Total,,,1241752,100.0,False,False,2026 Texas elections
@@ -6031,7 +6034,7 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Texas,TX,judicial,2026 Texas Court of Criminal Appeals Place 3 election,Winning,Okey Anyiam,Democratic,4859828,50.05,True,False,2026 Texas elections
 2026,Texas,TX,judicial,2026 Texas Court of Criminal Appeals Place 3 election,Candidate,Thomas Smith,Republican,4617674,47.56,False,False,2026 Texas elections
 2026,Texas,TX,judicial,2026 Texas Court of Criminal Appeals Place 3 election,Candidate,Mark Ash,Libertarian,231915,2.39,False,False,2026 Texas elections
-2026,Texas,TX,judicial,2026 Texas Court of Criminal Appeals Place 3 election,Total,,,9672156,100.0,False,False,2026 Texas elections
+2026,Texas,TX,judicial,2026 Texas Court of Criminal Appeals Place 3 election,Total,,,9709417,100.0,False,False,2026 Texas elections
 2026,Texas,TX,judicial,Democratic primary,Winning,Audra Riley,Democratic,1887204,100.0,True,False,2026 Texas elections
 2026,Texas,TX,judicial,2026 Texas Court of Criminal Appeals Place 4 election,Winning,Audra Riley,Democratic,5017540,51.76,True,False,2026 Texas elections
 2026,Texas,TX,judicial,2026 Texas Court of Criminal Appeals Place 4 election,Candidate,Kevin Yeary,Republican,4675428,48.24,False,True,2026 Texas elections
