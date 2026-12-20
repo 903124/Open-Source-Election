@@ -4909,9 +4909,9 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2024,West Virginia,WV,judicial,"May 14, 2024 West Virginia Supreme Court of Appeals election - Division 1",Total,,,246109,100.0,False,False,2024 West Virginia elections
 2024,West Virginia,WV,judicial,"May 14, 2024 West Virginia Supreme Court of Appeals election - Division 2",Winning,Charles S. Trump,Non-partisan Democracy,230877,100.0,True,False,2024 West Virginia elections
 2024,West Virginia,WV,judicial,"May 14, 2024 West Virginia Supreme Court of Appeals election - Division 2",Total,,,230877,100.0,False,False,2024 West Virginia elections
-2025,Georgia,GA,public service commission,"District 2 – 2025 Georgia Public Service Commission special election, district 2",Winning,Alicia Johnson,Democratic,980471,62.74,True,False,2025 Georgia Public Service Commission election
-2025,Georgia,GA,public service commission,"District 2 – 2025 Georgia Public Service Commission special election, district 2",Candidate,Tim Echols,Republican,582402,37.26,False,True,2025 Georgia Public Service Commission election
-2025,Georgia,GA,public service commission,"District 2 – 2025 Georgia Public Service Commission special election, district 2",Total,,,1562873,100.0,False,False,2025 Georgia Public Service Commission election
+2025,Georgia,GA,public service commission,District 2 – 2025 Georgia Public Service Commission District 2 special election,Winning,Alicia Johnson,Democratic,980471,62.74,True,False,2025 Georgia Public Service Commission election
+2025,Georgia,GA,public service commission,District 2 – 2025 Georgia Public Service Commission District 2 special election,Candidate,Tim Echols,Republican,582402,37.26,False,True,2025 Georgia Public Service Commission election
+2025,Georgia,GA,public service commission,District 2 – 2025 Georgia Public Service Commission District 2 special election,Total,,,1562873,100.0,False,False,2025 Georgia Public Service Commission election
 2025,Georgia,GA,public service commission,District 3 – Democratic primary runoff,Winning,Peter Hubbard,Democratic,66141,58.18,True,False,2025 Georgia Public Service Commission election
 2025,Georgia,GA,public service commission,District 3 – Democratic primary runoff,Candidate,Keisha Waites,Democratic,47551,41.82,False,False,2025 Georgia Public Service Commission election
 2025,Georgia,GA,public service commission,District 3 – Democratic primary runoff,Total,,,113692,100.0,False,False,2025 Georgia Public Service Commission election
@@ -5169,15 +5169,15 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Georgia,GA,labor commissioner,2026 Georgia Labor Commissioner election,Winning,Nikki Porcher,Democratic,2271896,54.64,True,False,2026 Georgia Labor Commissioner election
 2026,Georgia,GA,labor commissioner,2026 Georgia Labor Commissioner election,Candidate,Bárbara Rivera Holmes,Republican,1885766,45.36,False,True,2026 Georgia Labor Commissioner election
 2026,Georgia,GA,labor commissioner,2026 Georgia Labor Commissioner election,Total,,,4157662,100.0,False,False,2026 Georgia Labor Commissioner election
-2026,Georgia,GA,public service commission,District 5 – Republican primary runoff,Winning,Josh Tolbert,Republican,371567,59.8,True,False,2026 Georgia Public Service Commission election
-2026,Georgia,GA,public service commission,District 5 – Republican primary runoff,Candidate,Bobby Mehan,Republican,250229,40.2,False,False,2026 Georgia Public Service Commission election
+2026,Georgia,GA,public service commission,District 5 – Republican primary runoff,Winning,Josh Tolbert,Republican,371567,59.76,True,False,2026 Georgia Public Service Commission election
+2026,Georgia,GA,public service commission,District 5 – Republican primary runoff,Candidate,Bobby Mehan,Republican,250229,40.24,False,False,2026 Georgia Public Service Commission election
 2026,Georgia,GA,public service commission,District 5 – Republican primary runoff,Total,,,621796,100.0,False,False,2026 Georgia Public Service Commission election
-2026,Georgia,GA,public service commission,"District 5 – 2026 Georgia Public Service Commission election, district 5",Winning,Shelia Edwards,Democratic,2299962,55.33,True,False,2026 Georgia Public Service Commission election
-2026,Georgia,GA,public service commission,"District 5 – 2026 Georgia Public Service Commission election, district 5",Candidate,Josh Tolbert,Republican,1856574,44.67,False,False,2026 Georgia Public Service Commission election
-2026,Georgia,GA,public service commission,"District 5 – 2026 Georgia Public Service Commission election, district 5",Total,,,4156536,100.0,False,False,2026 Georgia Public Service Commission election
-2026,Georgia,GA,superintendent of public instruction,2026 Georgia State Superintendent of Schools election results,Winning,Lydia Powell,Democratic,2278023,54.63,True,False,2026 Georgia State Superintendent of Schools election
-2026,Georgia,GA,superintendent of public instruction,2026 Georgia State Superintendent of Schools election results,Candidate,Richard Woods,Republican,1891982,45.37,False,True,2026 Georgia State Superintendent of Schools election
-2026,Georgia,GA,superintendent of public instruction,2026 Georgia State Superintendent of Schools election results,Total,,,4170005,100.0,False,False,2026 Georgia State Superintendent of Schools election
+2026,Georgia,GA,public service commission,District 5 – 2026 Georgia Public Service Commission District 5 election,Winning,Shelia Edwards,Democratic,2299962,55.33,True,False,2026 Georgia Public Service Commission election
+2026,Georgia,GA,public service commission,District 5 – 2026 Georgia Public Service Commission District 5 election,Candidate,Josh Tolbert,Republican,1856574,44.67,False,False,2026 Georgia Public Service Commission election
+2026,Georgia,GA,public service commission,District 5 – 2026 Georgia Public Service Commission District 5 election,Total,,,4156536,100.0,False,False,2026 Georgia Public Service Commission election
+2026,Georgia,GA,superintendent of public instruction,2026 Georgia State Superintendent of Schools election,Winning,Lydia Powell,Democratic,2278023,54.63,True,False,2026 Georgia State Superintendent of Schools election
+2026,Georgia,GA,superintendent of public instruction,2026 Georgia State Superintendent of Schools election,Candidate,Richard Woods,Republican,1891982,45.37,False,True,2026 Georgia State Superintendent of Schools election
+2026,Georgia,GA,superintendent of public instruction,2026 Georgia State Superintendent of Schools election,Total,,,4170005,100.0,False,False,2026 Georgia State Superintendent of Schools election
 2026,Georgia,GA,judicial,Charlie Bethel's seat,Winning,Charlie Bethel,,990743,51.11,True,True,2026 Georgia Supreme Court election
 2026,Georgia,GA,judicial,Charlie Bethel's seat,Candidate,Miracle Rankin,,947697,48.89,False,False,2026 Georgia Supreme Court election
 2026,Georgia,GA,judicial,Charlie Bethel's seat,Total,,,1938440,100.0,False,False,2026 Georgia Supreme Court election
@@ -5186,7 +5186,7 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Georgia,GA,judicial,Sarah Warren's seat,Total,,,1922073,100.0,False,False,2026 Georgia Supreme Court election
 2026,Georgia,GA,judicial,Ben Land's seat,Winning,Ben Land,,1717722,100.0,True,True,2026 Georgia Supreme Court election
 2026,Georgia,GA,judicial,Ben Land's seat,Total,,,1717722,100.0,False,False,2026 Georgia Supreme Court election
-2026,Georgia,GA,governor,2026 Georgia gubernatorial election,Winning,Keisha Lance Bottoms,Democratic,2273918,54.33,True,False,2026 Georgia gubernatorial election
+2026,Georgia,GA,governor,2026 Georgia gubernatorial election,Winning,Keisha Lance Bottoms,Democratic,2273918,54.34,True,False,2026 Georgia gubernatorial election
 2026,Georgia,GA,governor,2026 Georgia gubernatorial election,Candidate,Rick Jackson,Republican,1910926,45.65,False,False,2026 Georgia gubernatorial election
 2026,Georgia,GA,governor,2026 Georgia gubernatorial election,Write-in,,,810,0.02,False,False,2026 Georgia gubernatorial election
 2026,Georgia,GA,governor,2026 Georgia gubernatorial election,Total,,,4185654,100.0,False,False,2026 Georgia gubernatorial election

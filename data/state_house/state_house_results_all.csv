@@ -44686,45 +44686,77 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Florida,FL,State House,78,general,Susan Frantz,Republican,35571.0,54.1,True,False
 2026,Florida,FL,State House,78,general,Cindy Banyai,Democratic,30126.0,45.9,False,False
 2026,Florida,FL,State House,79,general,Mike Giallombardo,Republican,,,True,True
-2026,Florida,FL,State House,80,general,Adam Botana,Republican,,,True,False
-2026,Florida,FL,State House,81,general,Yvette Benarroch,Republican,,,True,False
-2026,Florida,FL,State House,82,general,Liesa Priddy,Republican,,,True,False
-2026,Florida,FL,State House,83,general,Kaylee Tuck,Republican,,,True,False
-2026,Florida,FL,State House,84,general,Dana Trabulsy,Republican,,,True,False
-2026,Florida,FL,State House,85,general,Anthony Bonna,Republican,,,True,False
-2026,Florida,FL,State House,86,general,John Snyder,Republican,,,True,False
-2026,Florida,FL,State House,88,general,Jervonte Edmonds,Democratic,,,True,False
-2026,Florida,FL,State House,89,general,Debra Tendrich,Democratic,,,True,False
-2026,Florida,FL,State House,91,general,Peggy Gossett-Seidman,Republican,,,True,False
-2026,Florida,FL,State House,92,general,Kelly Skidmore,Democratic,,,True,False
-2026,Florida,FL,State House,93,general,August Mangeney,Democratic,,,True,False
-2026,Florida,FL,State House,94,general,Elizabeth Holmes,Democratic,,,True,False
-2026,Florida,FL,State House,95,general,Christine Hunschofsky,Democratic,,,True,False
-2026,Florida,FL,State House,96,general,Dan Daley,Democratic,,,True,False
-2026,Florida,FL,State House,97,general,Lisa Dunkley,Democratic,,,True,False
-2026,Florida,FL,State House,98,general,Mitch Rosenwald,Democratic,,,True,False
-2026,Florida,FL,State House,99,general,Daryl Campbell,Democratic,,,True,False
-2026,Florida,FL,State House,100,general,Michael Ferguson,Democratic,,,True,False
-2026,Florida,FL,State House,101,general,Todd Delmay,Democratic,,,True,False
-2026,Florida,FL,State House,102,general,Michael Friend,Democratic,,,True,False
-2026,Florida,FL,State House,103,general,Robin Bartleman,Democratic,,,True,False
-2026,Florida,FL,State House,104,general,Felicia Robinson,Democratic,,,True,False
-2026,Florida,FL,State House,105,general,Marie Woodson,Democratic,,,True,False
-2026,Florida,FL,State House,106,general,Lucia Baez-Geller,Democratic,,,True,False
-2026,Florida,FL,State House,107,general,Wallace Aristide,Democratic,,,True,False
-2026,Florida,FL,State House,108,general,Daphne Campbell,Democratic,,,True,False
-2026,Florida,FL,State House,109,general,James Bush III,Democratic,,,True,False
-2026,Florida,FL,State House,110,general,Tom Fabricio,Republican,,,True,False
-2026,Florida,FL,State House,111,general,David Borrero,Republican,,,True,False
-2026,Florida,FL,State House,112,general,Alex Rizo,Republican,,,True,False
-2026,Florida,FL,State House,113,general,Gloria Romero Roses,Democratic,,,True,False
-2026,Florida,FL,State House,114,general,Demi Busatta,Republican,,,True,False
-2026,Florida,FL,State House,115,general,Omar Blanco,Republican,,,True,False
-2026,Florida,FL,State House,116,general,Ashley Perez-Biliskov,Republican,,,True,False
-2026,Florida,FL,State House,117,general,Kevin Chambliss,Democratic,,,True,False
-2026,Florida,FL,State House,118,general,Mike Redondo,Republican,,,True,False
-2026,Florida,FL,State House,119,general,Juan Carlos Porras,Republican,,,True,False
-2026,Florida,FL,State House,120,general,},Republican,,,True,False
+2026,Florida,FL,State House,80,general,Adam Botana,Republican,59801.0,65.3,True,True
+2026,Florida,FL,State House,80,general,William Moskal,Democratic,31786.0,34.7,False,False
+2026,Florida,FL,State House,81,general,Yvette Benarroch,Republican,56996.0,64.6,True,True
+2026,Florida,FL,State House,81,general,Kim Finer,Democratic,31264.0,35.4,False,False
+2026,Florida,FL,State House,82,general,Liesa Priddy,Republican,39147.0,60.6,True,False
+2026,Florida,FL,State House,82,general,Arthur Boyer,Democratic,25421.0,39.4,False,False
+2026,Florida,FL,State House,83,general,Kaylee Tuck,Republican,41310.0,68.7,True,True
+2026,Florida,FL,State House,83,general,Leigh Estes,Democratic,18837.0,31.3,False,False
+2026,Florida,FL,State House,84,general,Dana Trabulsy,Republican,35844.0,50.7,True,True
+2026,Florida,FL,State House,84,general,Jennifer Massey,Democratic,34825.0,49.3,False,False
+2026,Florida,FL,State House,85,general,Anthony Bonna,Republican,43124.0,50.2,True,False
+2026,Florida,FL,State House,85,general,Wayne Richter,Democratic,42472.0,49.4,False,False
+2026,Florida,FL,State House,85,general,Amr Metwally,Men Going Their Own Way,355.0,0.4,False,False
+2026,Florida,FL,State House,85,general,Hunter Stone,Write-in,14.0,0.0,False,False
+2026,Florida,FL,State House,86,general,John Snyder,Republican,50982.0,62.1,True,True
+2026,Florida,FL,State House,86,general,Elizabeth Pandich,Democratic,31054.0,37.9,False,False
+2026,Florida,FL,State House,87,general,Jon Maples,Republican,38714.0,50.7,True,False
+2026,Florida,FL,State House,87,general,Emily Gregory,Democratic,37688.0,49.3,False,True
+2026,Florida,FL,State House,88,general,Jervonte Edmonds,Democratic,34680.0,79.9,True,True
+2026,Florida,FL,State House,88,general,William Joseph,Republican,8745.0,20.1,False,False
+2026,Florida,FL,State House,89,general,Debra Tendrich,Democratic,25710.0,65.0,True,True
+2026,Florida,FL,State House,89,general,Cathy Higgins,Republican,13864.0,35.0,False,False
+2026,Florida,FL,State House,90,general,Rob Long,Democratic,42177.0,63.0,True,True
+2026,Florida,FL,State House,90,general,Ionel Roiban,Republican,24823.0,37.0,False,False
+2026,Florida,FL,State House,91,general,Luis Garcia,Democratic,35541.0,47.1,True,False
+2026,Florida,FL,State House,92,general,Kelly Skidmore,Democratic,51848.0,57.9,True,True
+2026,Florida,FL,State House,92,general,Steve Byers,Republican,37629.0,42.1,False,False
+2026,Florida,FL,State House,93,general,August Mangeney,Democratic,40695.0,56.2,True,False
+2026,Florida,FL,State House,93,general,Anne Gerwig,Republican,31699.0,43.8,False,True
+2026,Florida,FL,State House,94,general,Elizabeth Holmes,Democratic,38414.0,50.4,True,False
+2026,Florida,FL,State House,94,general,Meg Weinberger,Republican,36582.0,48.0,False,True
+2026,Florida,FL,State House,94,general,Doug Barrow,Independent,1282.0,1.7,False,False
+2026,Florida,FL,State House,95,general,Christine Hunschofsky,Democratic,,,True,True
+2026,Florida,FL,State House,96,general,Dan Daley,Democratic,,,True,True
+2026,Florida,FL,State House,97,general,Lisa Dunkley,Democratic,,,True,True
+2026,Florida,FL,State House,98,general,Mitch Rosenwald,Democratic,,,True,True
+2026,Florida,FL,State House,99,general,Daryl Campbell,Democratic,,,True,True
+2026,Florida,FL,State House,100,general,Michael Ferguson,Democratic,37761.0,52.0,True,False
+2026,Florida,FL,State House,100,general,Yoni Anijar,Republican,34825.0,48.0,False,False
+2026,Florida,FL,State House,101,general,Todd Delmay,Democratic,28362.0,56.0,True,False
+2026,Florida,FL,State House,101,general,Hillary Cassel,Republican,22287.0,44.0,False,True
+2026,Florida,FL,State House,102,general,Michael Friend,Democratic,42937.0,59.9,True,False
+2026,Florida,FL,State House,102,general,Mery Lopez-Palma,Republican,28770.0,40.1,False,False
+2026,Florida,FL,State House,103,general,Robin Bartleman,Democratic,47351.0,69.3,True,True
+2026,Florida,FL,State House,103,general,Imtiaz Mohammad,Republican,20932.0,30.7,False,False
+2026,Florida,FL,State House,104,general,Felicia Robinson,Democratic,,,True,True
+2026,Florida,FL,State House,105,general,Marie Woodson,Democratic,,,True,True
+2026,Florida,FL,State House,106,general,Lucia Báez-Geller,Democratic,30932.0,54.0,True,False
+2026,Florida,FL,State House,106,general,Fabián Basabe,Republican,26381.0,46.0,False,True
+2026,Florida,FL,State House,107,general,Wallace Aristide,Democratic,,,True,True
+2026,Florida,FL,State House,108,general,Daphne Campbell,Democratic,39278.0,80.9,True,False
+2026,Florida,FL,State House,108,general,Wancito Francius,Republican,9287.0,19.1,False,False
+2026,Florida,FL,State House,109,general,James Bush,Democratic,,,True,False
+2026,Florida,FL,State House,110,general,Tom Fabricio,Republican,,,True,True
+2026,Florida,FL,State House,111,general,David Borrero,Republican,,,True,True
+2026,Florida,FL,State House,112,general,Alex Rizo,Republican,,,True,True
+2026,Florida,FL,State House,113,general,Gloria Romero Roses,Democratic,24778.0,54.7,True,False
+2026,Florida,FL,State House,113,general,Bruno Barreiro,Republican,20556.0,45.3,False,False
+2026,Florida,FL,State House,113,general,Paola Vázquez del Mercado,Write-in,4.0,0.0,False,False
+2026,Florida,FL,State House,114,general,Demi Busatta,Republican,,,True,True
+2026,Florida,FL,State House,115,general,Omar Blanco,Republican,37724.0,53.0,True,True
+2026,Florida,FL,State House,115,general,Marcos Reyes,Democratic,33397.0,47.0,False,False
+2026,Florida,FL,State House,116,general,Ashley Perez-Biliskov,Republican,33536.0,59.2,True,False
+2026,Florida,FL,State House,116,general,Nicolas Ramos,Democratic,23111.0,40.8,False,False
+2026,Florida,FL,State House,117,general,Kevin Chambliss,Democratic,29319.0,64.2,True,True
+2026,Florida,FL,State House,117,general,Miguel Granda,Republican,16316.0,35.8,False,False
+2026,Florida,FL,State House,118,general,Mike Redondo,Republican,36165.0,58.3,True,True
+2026,Florida,FL,State House,118,general,Armando Castillo,Democratic,25851.0,41.7,False,False
+2026,Florida,FL,State House,119,general,Juan Carlos Porras,Republican,34206.0,55.8,True,True
+2026,Florida,FL,State House,119,general,Rey Sordo,Democratic,27077.0,44.2,False,False
+2026,Florida,FL,State House,120,general,Jim Mooney,Republican,,,True,True
 2026,Georgia,GA,State House,HOUSE DISTRICT 106,special general,Marqus A. Cole,Democratic,3965.0,38.96,True,False
 2026,Georgia,GA,State House,HOUSE DISTRICT 106,special general,Muhammad Akbar Ali,Democratic,3562.0,32.1,True,False
 2026,Georgia,GA,State House,HOUSE DISTRICT 106,special general,Jamie Parker,Republican,2355.0,28.94,False,False
@@ -49753,38 +49785,38 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Utah,UT,State House,75,general,Walt Brooks,Republican,,,True,False
 2026,Utah,UT,State House,75,general,Rebecca Winsor,Democratic,,,False,False
 2026,Utah,UT,State House,75,general,Sources: State of Utah and The New York Times,,,,False,False
-2026,Vermont,VT,State House,ADDISON-1,general,Robin Scheu,Democratic,,,True,True
-2026,Vermont,VT,State House,ADDISON-1,general,Mike Roy,Democratic,,,False,False
-2026,Vermont,VT,State House,ADDISON-2,general,Tanya Byker,Democratic,,,True,False
-2026,Vermont,VT,State House,ADDISON-2,general,Annie Wilson,Republican,,,False,False
-2026,Vermont,VT,State House,ADDISON-3,general,Rob North,Republican,,,True,True
-2026,Vermont,VT,State House,ADDISON-3,general,John Stroup,Democratic,,,False,False
-2026,Vermont,VT,State House,ADDISON-3,general,Ariel Bolles,Democratic,,,False,False
-2026,Vermont,VT,State House,ADDISON-3,general,Joe Baker,Republican,,,False,False
-2026,Vermont,VT,State House,ADDISON-4,general,Karen Lueders,Democratic,,,True,True
-2026,Vermont,VT,State House,ADDISON-4,general,Jeanne Albert,Democratic,,,False,False
-2026,Vermont,VT,State House,ADDISON-4,general,Linn Dike,Republican,,,False,False
-2026,Vermont,VT,State House,ADDISON-4,general,Chanin Hill,Republican,,,False,False
-2026,Vermont,VT,State House,ADDISON-5,general,Jubilee McGill,Democratic,,,True,True
-2026,Vermont,VT,State House,ADDISON-5,general,Del Thompson,Republican,,,False,False
-2026,Vermont,VT,State House,ADDISON-5,general,Jim Casey,Republican,,,False,True
-2026,Vermont,VT,State House,ADDISON-5,general,Jonathan Hescock,Democratic,,,False,False
-2026,Vermont,VT,State House,BENNINGTON-1,general,Jonathan Cooper,Democratic,,,True,True
-2026,Vermont,VT,State House,BENNINGTON-1,general,Charles Jewett,Republican,,,False,False
-2026,Vermont,VT,State House,BENNINGTON-2,general,Timothy Corcoran II,Democratic,,,True,True
-2026,Vermont,VT,State House,BENNINGTON-2,general,Will Greer,Democratic,,,False,True
-2026,Vermont,VT,State House,BENNINGTON-2,general,Anthony Cook,Republican,,,False,False
-2026,Vermont,VT,State House,BENNINGTON-3,general,David Durfee,Democratic,,,True,True
-2026,Vermont,VT,State House,BENNINGTON-3,general,Victor Harwood Jr.,Republican,,,False,False
-2026,Vermont,VT,State House,BENNINGTON-4,general,Rob Hunter,Democratic,,,True,True
-2026,Vermont,VT,State House,BENNINGTON-4,general,Thomas West,Democratic,,,False,False
-2026,Vermont,VT,State House,BENNINGTON-4,general,Al Clayton,Republican,,,False,False
-2026,Vermont,VT,State House,BENNINGTON-4,general,Michael Fernandez,Independent,,,False,False
-2026,Vermont,VT,State House,BENNINGTON-5,general,Mary Morrissey,Republican,,,True,True
-2026,Vermont,VT,State House,BENNINGTON-5,general,Michael Nigro,Democratic,,,False,True
-2026,Vermont,VT,State House,BENNINGTON-5,general,Tom Blakely,Democratic,,,False,False
-2026,Vermont,VT,State House,BENNINGTON-5,general,Sandy Pinsonault,Republican,,,False,True
-2026,Vermont,VT,State House,BENNINGTON-5,general,Mike Rice,Democratic,,,False,False
+2026,Vermont,VT,State House,ADDISON-1,general,Mike Roy,Democratic,2726.0,39.1,True,False
+2026,Vermont,VT,State House,ADDISON-1,general,Robin Scheu,Democratic,2659.0,38.14,True,True
+2026,Vermont,VT,State House,ADDISON-2,general,Tanya Byker,Democratic,1497.0,62.98,True,False
+2026,Vermont,VT,State House,ADDISON-2,general,Annie Wilson,Republican,818.0,34.41,False,False
+2026,Vermont,VT,State House,ADDISON-3,general,John Stroup,Democratic,2665.0,28.44,True,False
+2026,Vermont,VT,State House,ADDISON-3,general,Ariel Bolles,Democratic,2291.0,24.45,True,False
+2026,Vermont,VT,State House,ADDISON-3,general,Rob North,Republican,1953.0,20.84,False,True
+2026,Vermont,VT,State House,ADDISON-3,general,Joe Baker,Republican,1670.0,17.82,False,False
+2026,Vermont,VT,State House,ADDISON-4,general,Jeanne Albert,Democratic,2981.0,28.77,True,False
+2026,Vermont,VT,State House,ADDISON-4,general,Karen Lueders,Democratic,2973.0,28.7,True,True
+2026,Vermont,VT,State House,ADDISON-4,general,Lynn Dike,Republican,1797.0,17.35,False,False
+2026,Vermont,VT,State House,ADDISON-4,general,Chanin Hill,Republican,1764.0,17.03,False,False
+2026,Vermont,VT,State House,ADDISON-5,general,Jubilee McGill,Democratic,1416.0,60.38,True,True
+2026,Vermont,VT,State House,ADDISON-5,general,Del Thompson,Republican,853.0,36.38,False,False
+2026,Vermont,VT,State House,ADDISON-5,general,Jonathan Hescock,Democratic,1220.0,55.99,True,False
+2026,Vermont,VT,State House,ADDISON-5,general,Jim Casey,Republican,917.0,42.08,False,True
+2026,Vermont,VT,State House,BENNINGTON-1,general,Jonathan Cooper,Democratic,1072.0,55.12,True,True
+2026,Vermont,VT,State House,BENNINGTON-1,general,Charles Jewett,Republican,834.0,42.88,False,False
+2026,Vermont,VT,State House,BENNINGTON-2,general,Timothy Corcoran II,Democratic,1936.0,31.34,True,True
+2026,Vermont,VT,State House,BENNINGTON-2,general,Will Greer,Democratic,1737.0,28.12,True,True
+2026,Vermont,VT,State House,BENNINGTON-2,general,Anthony Cook,Republican,922.0,14.92,False,False
+2026,Vermont,VT,State House,BENNINGTON-3,general,David Durfee,Democratic,1293.0,62.22,True,True
+2026,Vermont,VT,State House,BENNINGTON-3,general,Victor Harwood Jr.,Republican,733.0,35.27,False,False
+2026,Vermont,VT,State House,BENNINGTON-4,general,Rob Hunter,Democratic,2479.0,30.0,True,True
+2026,Vermont,VT,State House,BENNINGTON-4,general,Thomas West,Democratic,2412.0,29.19,True,False
+2026,Vermont,VT,State House,BENNINGTON-4,general,Al Clayton,Republican,1262.0,15.27,False,False
+2026,Vermont,VT,State House,BENNINGTON-4,general,Michael Fernandez,Independent,938.0,11.35,False,False
+2026,Vermont,VT,State House,BENNINGTON-5,general,Michael Nigro,Democratic,1684.0,27.2,True,True
+2026,Vermont,VT,State House,BENNINGTON-5,general,Tom Blakely,Democratic,1644.0,26.55,True,False
+2026,Vermont,VT,State House,BENNINGTON-5,general,Mary Morrissey,Republican,1470.0,23.75,False,True
+2026,Vermont,VT,State House,BENNINGTON-5,general,Mike Rice,Democratic,1201.0,52.33,True,False
+2026,Vermont,VT,State House,BENNINGTON-5,general,Sandy Pinsonault,Republican,1053.0,45.88,False,True
 2026,Vermont,VT,State House,CALEDONIA-1,general,Debra Powers,Republican,,,True,True
 2026,Vermont,VT,State House,CALEDONIA-1,general,David Tucker,Democratic,,,False,False
 2026,Vermont,VT,State House,CALEDONIA-2,general,Mike Southworth,Republican,,,True,True
@@ -49990,8 +50022,8 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Vermont,VT,State House,WINDSOR-6,general,Lauren Rhim,Democratic,,,False,False
 2026,Vermont,VT,State House,WINDSOR-6,general,Thomas Charlton,Republican,,,False,True
 2026,Vermont,VT,State House,WINDSOR-6,general,Will Hoser,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,Davina Duerr,Democratic,,,True,True
-2026,Washington,WA,State House,POSITION 1,general,Maggie Wang,Republican,,,False,False
+2026,Washington,WA,State House,POSITION 1,general,Davina Duerr,Democratic,51959.0,73.0,True,True
+2026,Washington,WA,State House,POSITION 1,general,Maggie Wang,Republican,19092.0,26.8,False,False
 2026,Washington,WA,State House,POSITION 2,general,Shelley Kloba,Democratic,,,True,True
 2026,Washington,WA,State House,POSITION 2,general,Cliff Moon,Republican,,,False,False
 2026,Washington,WA,State House,POSITION 1,general,Andrew Barkis,Republican,,,False,True
