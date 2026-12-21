@@ -205,36 +205,108 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Alaska,AK,State House,24,general,',Republican,,,True,False
 2026,Alaska,AK,State House,30,general,Doug Massie,Republican,,,True,False
 2026,Alaska,AK,State House,37,general,†,Democratic,,,True,False
-2026,Arizona,AZ,State House,1,general,Selina Bliss,Republican,,,True,False
-2026,Arizona,AZ,State House,2,general,Stephanie Simacek,Democratic,,,True,False
-2026,Arizona,AZ,State House,3,general,George Khalaf,Republican,,,True,False
-2026,Arizona,AZ,State House,4,general,Tammy Caputi,Democratic,,,True,False
-2026,Arizona,AZ,State House,5,general,Sarah Liguori,Democratic,,,True,False
-2026,Arizona,AZ,State House,6,general,Mae Peshlakai,Democratic,,,True,False
-2026,Arizona,AZ,State House,7,general,Walt Blackman,Republican,,,True,False
-2026,Arizona,AZ,State House,8,general,Janeen Connolly,Democratic,,,True,False
-2026,Arizona,AZ,State House,9,general,Lorena Austin,Democratic,,,True,False
-2026,Arizona,AZ,State House,10,general,Justin Olson,Republican,,,True,False
-2026,Arizona,AZ,State House,11,general,Oscar De Los Santos,Democratic,,,True,False
-2026,Arizona,AZ,State House,12,general,Armando Montero,Democratic,,,True,False
-2026,Arizona,AZ,State House,13,general,Racquel Armstrong,Democratic,,,True,False
-2026,Arizona,AZ,State House,14,general,Tyler Farnsworth,Republican,,,True,False
-2026,Arizona,AZ,State House,15,general,Michael Way,Republican,,,True,False
-2026,Arizona,AZ,State House,16,general,Teresa Martinez,Republican,,,True,False
-2026,Arizona,AZ,State House,17,general,Holly Lyon,Democratic,,,True,False
-2026,Arizona,AZ,State House,18,general,Nancy Gutierrez,Democratic,,,True,False
-2026,Arizona,AZ,State House,19,general,David Gowan,Republican,,,True,False
-2026,Arizona,AZ,State House,20,general,Betty Villegas,Democratic,,,True,False
-2026,Arizona,AZ,State House,21,general,Consuelo Hernandez,Democratic,,,True,False
-2026,Arizona,AZ,State House,22,general,Betsy Munoz,Democratic,,,True,False
-2026,Arizona,AZ,State House,23,general,Mariana Sandoval,Democratic,,,True,False
-2026,Arizona,AZ,State House,24,general,Lisbeth Arescurenaga,Democratic,,,True,False
-2026,Arizona,AZ,State House,25,general,Nick Kupper,Republican,,,True,False
-2026,Arizona,AZ,State House,26,general,Cesar Aguilar,Democratic,,,True,False
-2026,Arizona,AZ,State House,27,general,Lisa Fink,Republican,,,True,False
-2026,Arizona,AZ,State House,28,general,Beverly Pingerelli,Republican,,,True,False
-2026,Arizona,AZ,State House,29,general,Steve Montenegro,Republican,,,True,False
-2026,Arizona,AZ,State House,30,general,Mike Gannuscio,Republican,,,True,False
+2026,Arizona,AZ,State House,1,general,Selina Bliss,Republican,69444,38.9,True,True
+2026,Arizona,AZ,State House,1,general,Quang Nguyen,Republican,66134,37.05,True,True
+2026,Arizona,AZ,State House,1,general,Sandy Zalecki,Democratic,42795,23.97,False,False
+2026,Arizona,AZ,State House,1,general,"Charles ""Charlie"" Eakins (write-in)",Libertarian,126,0.07,False,False
+2026,Arizona,AZ,State House,2,general,Stephanie Simacek,Democratic,44418,41.59,True,True
+2026,Arizona,AZ,State House,2,general,Justin Wilmeth,Republican,32442,30.38,True,True
+2026,Arizona,AZ,State House,2,general,Paul Carver,Republican,29930,28.03,False,False
+2026,Arizona,AZ,State House,3,general,Cody Reim,Republican,72895,29.87,True,True
+2026,Arizona,AZ,State House,3,general,George Khalaf,Republican,70918,29.06,True,False
+2026,Arizona,AZ,State House,3,general,Julie Gable,Democratic,51744,21.2,False,False
+2026,Arizona,AZ,State House,3,general,Rick Spargo,Democratic,46788,19.17,False,False
+2026,Arizona,AZ,State House,3,general,John Skirbst,Labels,1729,0.71,False,False
+2026,Arizona,AZ,State House,4,general,Tammy Caputi,Democratic,58505,26.31,True,False
+2026,Arizona,AZ,State House,4,general,Karen Gresham,Democratic,58246,26.19,True,False
+2026,Arizona,AZ,State House,4,general,Matt Gress,Republican,54995,24.73,False,True
+2026,Arizona,AZ,State House,4,general,Pamela Carter,Republican,50631,22.77,False,True
+2026,Arizona,AZ,State House,5,general,Sarah Liguori,Democratic,54479,51.31,True,True
+2026,Arizona,AZ,State House,5,general,Aaron Márquez,Democratic,51702,48.69,True,True
+2026,Arizona,AZ,State House,6,general,Mae Peshlakai,Democratic,48289,46.5,True,True
+2026,Arizona,AZ,State House,6,general,Ian Teller,Democratic,44673,43.02,True,False
+2026,Arizona,AZ,State House,6,general,Brendan Trachsel,Green,10161,9.79,False,False
+2026,Arizona,AZ,State House,6,general,"Royce ""Rj"" Mark Jenkins (write-in)",Republican,714,0.69,False,False
+2026,Arizona,AZ,State House,7,general,Walter Blackman,Republican,56666,34.91,True,True
+2026,Arizona,AZ,State House,7,general,David Cook Sr.,Republican,54213,33.4,True,False
+2026,Arizona,AZ,State House,7,general,Samuel Martin,Democratic,37995,23.41,False,False
+2026,Arizona,AZ,State House,7,general,Richard Grayson,Green,13447,8.28,False,False
+2026,Arizona,AZ,State House,8,general,Janeen Connolly,Democratic,41836,40.67,True,True
+2026,Arizona,AZ,State House,8,general,Brian Garcia,Democratic,41418,40.27,True,True
+2026,Arizona,AZ,State House,8,general,Donald Hawker,Republican,19605,19.06,False,False
+2026,Arizona,AZ,State House,9,general,Lorena Austin,Democratic,34330,37.08,True,True
+2026,Arizona,AZ,State House,9,general,Jacob Martinez,Democratic,34244,36.99,True,False
+2026,Arizona,AZ,State House,9,general,Bradley Bettencourt,Republican,24006,25.93,False,False
+2026,Arizona,AZ,State House,10,general,Justin Olson,Republican,45009,27.32,True,True
+2026,Arizona,AZ,State House,10,general,James Rogers,Republican,43988,26.7,True,False
+2026,Arizona,AZ,State House,10,general,Helen Hunter,Democratic,37390,22.69,False,False
+2026,Arizona,AZ,State House,10,general,Brian Calaway,Democratic,35402,21.49,False,False
+2026,Arizona,AZ,State House,10,general,David Scott,Labels,2976,1.81,False,False
+2026,Arizona,AZ,State House,11,general,Oscar De Los Santos,Democratic,42293,41.28,True,True
+2026,Arizona,AZ,State House,11,general,Junelle Cavero,Democratic,40735,39.76,True,True
+2026,Arizona,AZ,State House,11,general,Joseph Charles Dailey,Republican,9790,9.56,False,False
+2026,Arizona,AZ,State House,11,general,Cesar Aleman,Republican,9640,9.41,False,False
+2026,Arizona,AZ,State House,12,general,Stacey Travers,Democratic,56756,38.59,True,True
+2026,Arizona,AZ,State House,12,general,Armando Montero,Democratic,55727,37.89,True,False
+2026,Arizona,AZ,State House,12,general,David Richardson,Republican,34596,23.52,False,False
+2026,Arizona,AZ,State House,13,general,Racquel Armstrong,Democratic,47265,27.35,True,False
+2026,Arizona,AZ,State House,13,general,Jacob Weinberg,Democratic,46700,27.02,True,False
+2026,Arizona,AZ,State House,13,general,Kevin Hartke,Republican,40950,23.7,False,False
+2026,Arizona,AZ,State House,13,general,Janet Weninger,Republican,37905,21.93,False,False
+2026,Arizona,AZ,State House,14,general,Mary Rose,Democratic,46659,34.33,True,False
+2026,Arizona,AZ,State House,14,general,Tyler Farnsworth,Republican,45436,33.43,True,False
+2026,Arizona,AZ,State House,14,general,Laurin Hendrix,Republican,43822,32.24,False,True
+2026,Arizona,AZ,State House,15,general,Neal Carter,Republican,58586,51.31,True,True
+2026,Arizona,AZ,State House,15,general,Michael Way,Republican,55594,48.69,True,True
+2026,Arizona,AZ,State House,16,general,Julia Gusse,Democratic,42928,37.18,True,False
+2026,Arizona,AZ,State House,16,general,Teresa Martinez,Republican,37259,32.27,True,True
+2026,Arizona,AZ,State House,16,general,Chris Lopez,Republican,35276,30.55,False,True
+2026,Arizona,AZ,State House,17,general,Kevin Volk,Democratic,65533,26.98,True,True
+2026,Arizona,AZ,State House,17,general,Hollace Lyon,Democratic,65219,26.85,True,False
+2026,Arizona,AZ,State House,17,general,John Winchester,Republican,57320,23.6,False,False
+2026,Arizona,AZ,State House,17,general,Rachel Keshel,Republican,54851,22.58,False,True
+2026,Arizona,AZ,State House,18,general,Nancy Gutierrez,Democratic,66530,40.55,True,True
+2026,Arizona,AZ,State House,18,general,Chris Mathis,Democratic,62073,37.83,True,True
+2026,Arizona,AZ,State House,18,general,Bob Dohse,Republican,35485,21.63,False,False
+2026,Arizona,AZ,State House,19,general,David Gowan,Republican,49502,29.83,True,False
+2026,Arizona,AZ,State House,19,general,Lupe Diaz,Republican,45615,27.49,True,True
+2026,Arizona,AZ,State House,19,general,Jackie Anderson,Democratic,36375,21.92,False,False
+2026,Arizona,AZ,State House,19,general,Aiden Swallow,Democratic,34468,20.77,False,False
+2026,Arizona,AZ,State House,20,general,Sally Ann Gonzales,Democratic,43170,50.39,True,False
+2026,Arizona,AZ,State House,20,general,Betty Villegas,Democratic,42510,49.61,True,True
+2026,Arizona,AZ,State House,21,general,Miranda Lopez,Democratic,40391,40.41,True,False
+2026,Arizona,AZ,State House,21,general,Consuelo Hernandez,Democratic,38708,38.72,True,True
+2026,Arizona,AZ,State House,21,general,Christopher Kibbey,Republican,20863,20.87,False,False
+2026,Arizona,AZ,State House,22,general,Betsy Munoz,Democratic,34432,50.55,True,False
+2026,Arizona,AZ,State House,22,general,Elda Luna-Nájera,Democratic,33683,49.45,True,True
+2026,Arizona,AZ,State House,23,general,Emilia Cortez,Democratic,34186,32.09,True,False
+2026,Arizona,AZ,State House,23,general,Mariana Sandoval,Democratic,34172,32.08,True,True
+2026,Arizona,AZ,State House,23,general,Michele Peña,Republican,20012,18.78,False,True
+2026,Arizona,AZ,State House,23,general,Gary Snyder,Republican,18165,17.05,False,False
+2026,Arizona,AZ,State House,24,general,Alberto Flores,Democratic,26343,42.62,True,False
+2026,Arizona,AZ,State House,24,general,Lisbeth Arescurenaga,Democratic,25413,41.12,True,False
+2026,Arizona,AZ,State House,24,general,Delores McLaughlin,Republican,10050,16.26,False,False
+2026,Arizona,AZ,State House,25,general,Michael Carbone,Republican,45548,35.4,True,True
+2026,Arizona,AZ,State House,25,general,Nick Kupper,Republican,42827,33.29,True,True
+2026,Arizona,AZ,State House,25,general,Tiffany Byrne,Democratic,40281,31.31,False,False
+2026,Arizona,AZ,State House,26,general,Cesar Aguilar,Democratic,26608,39.92,True,True
+2026,Arizona,AZ,State House,26,general,Quantá Crews,Democratic,24324,36.49,True,True
+2026,Arizona,AZ,State House,26,general,Frank Roberts,Republican,7417,11.13,False,False
+2026,Arizona,AZ,State House,26,general,Jonathan McKenna,Republican,7012,10.52,False,False
+2026,Arizona,AZ,State House,26,general,Hector Gomez,Green,1299,1.95,False,False
+2026,Arizona,AZ,State House,27,general,Deborah Howard,Democratic,40167,37.43,True,False
+2026,Arizona,AZ,State House,27,general,Lisa Fink,Republican,33731,31.43,True,True
+2026,Arizona,AZ,State House,27,general,Tony Rivero,Republican,33418,31.14,False,True
+2026,Arizona,AZ,State House,28,general,David Livingston,Republican,61802,29.04,True,True
+2026,Arizona,AZ,State House,28,general,Beverly Pingerelli,Republican,61340,28.82,True,True
+2026,Arizona,AZ,State House,28,general,Barbara Fike,Democratic,45659,21.45,False,False
+2026,Arizona,AZ,State House,28,general,Marc Graham,Democratic,44015,20.68,False,False
+2026,Arizona,AZ,State House,29,general,Christine Scianna,Democratic,44612,34.25,True,False
+2026,Arizona,AZ,State House,29,general,Steve Montenegro,Republican,43532,33.42,True,True
+2026,Arizona,AZ,State House,29,general,James Taylor,Republican,42126,32.34,False,True
+2026,Arizona,AZ,State House,30,general,Mike Gannuscio,Republican,55763,42.11,True,False
+2026,Arizona,AZ,State House,30,general,David Rose,Republican,53355,40.3,True,False
+2026,Arizona,AZ,State House,30,general,Brian McMahan,Democratic,23292,17.59,False,False
 2026,Arkansas,AR,State House,35,general,Audrey P. Willis,Democratic,344,60.88,True,False
 2026,Arkansas,AR,State House,35,general,Joyce Ann Gray,Democratic,221,39.12,False,False
 2026,Arkansas,AR,State House,46,general,Tonya Fletcher,Republican,1497,31.49,True,False
@@ -6270,31 +6342,31 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Vermont,VT,State House,WINDSOR-6,general,Will Hoser,Democratic,,,False,False
 2026,Washington,WA,State House,POSITION 1,general,Davina Duerr,Democratic,51959.0,73.0,True,True
 2026,Washington,WA,State House,POSITION 1,general,Maggie Wang,Republican,19092.0,26.8,False,False
-2026,Washington,WA,State House,POSITION 2,general,Shelley Kloba,Democratic,,,True,True
-2026,Washington,WA,State House,POSITION 2,general,Cliff Moon,Republican,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,Andrew Barkis,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,William Dehnel,Labor Democrat,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Matt Marshall,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 2,general,Angela Taylor,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,Natasha Hill,Democratic,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,Tony Kiepe,Republican,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Natalie Poulson,Republican,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Luc Jasmin III,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,Hillary Pham,Republican,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,Trent Maier,Republican,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Rob Chase,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 2,general,Rob Tupper,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,Zach Hall,Democratic,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,Michelle Bennett,Republican,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Lisa Callan,Democratic,,,False,True
-2026,Washington,WA,State House,POSITION 2,general,Patrick Peacock,Republican,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,Michaela Kelso,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,Alan Nolan,Republican,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Jonathan Bingle,Republican,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Julia Payne,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,Andrew Engell,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 2,general,Hunter Abell,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,Stephanie Barnard,Republican,,,False,True
+2026,Washington,WA,State House,POSITION 2,general,Shelley Kloba,Democratic,51358.0,72.5,True,True
+2026,Washington,WA,State House,POSITION 2,general,Cliff Moon,Republican,19408.0,27.4,False,False
+2026,Washington,WA,State House,POSITION 1,general,Andrew Barkis,Republican,33975.0,56.8,True,True
+2026,Washington,WA,State House,POSITION 1,general,William Dehnel,Labor Democrat,25729.0,43.0,False,False
+2026,Washington,WA,State House,POSITION 2,general,Matt Marshall,Republican,33787.0,56.4,True,True
+2026,Washington,WA,State House,POSITION 2,general,Angela Taylor,Democratic,26019.0,43.5,False,False
+2026,Washington,WA,State House,POSITION 1,general,Natasha Hill,Democratic,43107.0,66.1,True,True
+2026,Washington,WA,State House,POSITION 1,general,Tony Kiepe,Republican,21937.0,33.7,False,False
+2026,Washington,WA,State House,POSITION 2,general,Luc Jasmin III,Democratic,41799.0,64.2,True,False
+2026,Washington,WA,State House,POSITION 2,general,Natalie Poulson,Republican,23198.0,35.6,False,False
+2026,Washington,WA,State House,POSITION 1,general,Hillary Pham,Republican,29716.0,49.4,True,False
+2026,Washington,WA,State House,POSITION 1,general,Trent Maier,Republican,26476.0,44.0,False,False
+2026,Washington,WA,State House,POSITION 2,general,Rob Chase,Republican,38814.0,56.6,True,True
+2026,Washington,WA,State House,POSITION 2,general,Rob Tupper,Democratic,29527.0,43.1,False,False
+2026,Washington,WA,State House,POSITION 1,general,Zach Hall,Democratic,41438.0,56.6,True,True
+2026,Washington,WA,State House,POSITION 1,general,Michelle Bennett,Republican,31679.0,43.3,False,False
+2026,Washington,WA,State House,POSITION 2,general,Lisa Callan,Democratic,42603.0,58.5,True,True
+2026,Washington,WA,State House,POSITION 2,general,Patrick Peacock,Republican,30198.0,41.4,False,False
+2026,Washington,WA,State House,POSITION 1,general,Alan Nolan,Republican,34010.0,53.6,True,False
+2026,Washington,WA,State House,POSITION 1,general,Michaela Kelso,Democratic,29300.0,46.2,False,False
+2026,Washington,WA,State House,POSITION 2,general,Jonathan Bingle,Republican,35918.0,56.6,True,False
+2026,Washington,WA,State House,POSITION 2,general,Julia Payne,Democratic,27413.0,43.2,False,False
+2026,Washington,WA,State House,POSITION 1,general,Andrew Engell,Republican,50333.0,96.2,True,True
+2026,Washington,WA,State House,POSITION 2,general,Hunter Abell,Republican,49823.0,96.3,True,True
+2026,Washington,WA,State House,POSITION 1,general,Stephanie Barnard,Republican,40479.0,96.6,True,True
 2026,Washington,WA,State House,POSITION 2,general,April Connors,Republican,,,False,True
 2026,Washington,WA,State House,POSITION 1,general,Mary Dye,Republican,,,False,True
 2026,Washington,WA,State House,POSITION 2,general,Joe Schmick,Republican,,,False,True

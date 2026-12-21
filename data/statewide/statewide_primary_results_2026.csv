@@ -103,6 +103,10 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Arizona,AZ,corporation commission,Democratic primary results,Total,,,810534,100.0,False,False,2026 Arizona Corporation Commission election
 2026,Arizona,AZ,corporation commission,Green primary results,Winning,Mike Cease (write-in),Green,213,100.0,True,False,2026 Arizona Corporation Commission election
 2026,Arizona,AZ,corporation commission,Green primary results,Total,,,213,100.0,False,False,2026 Arizona Corporation Commission election
+2026,Arizona,AZ,state mine inspector,Republican primary results,Winning,Les Presmyk,Republican,525347,100.0,True,True,2026 Arizona Mine Inspector election
+2026,Arizona,AZ,state mine inspector,Republican primary results,Total,,,525347,100.0,False,False,2026 Arizona Mine Inspector election
+2026,Arizona,AZ,state mine inspector,Democratic primary results,Winning,Brian Matlock,Democratic,479933,100.0,True,False,2026 Arizona Mine Inspector election
+2026,Arizona,AZ,state mine inspector,Democratic primary results,Total,,,479933,100.0,False,False,2026 Arizona Mine Inspector election
 2026,Arizona,AZ,secretary of state,Democratic primary results,Winning,Adrian Fontes,Democratic,496732,100.0,True,True,2026 Arizona Secretary of State election
 2026,Arizona,AZ,secretary of state,Democratic primary results,Total,,,496732,100.0,False,False,2026 Arizona Secretary of State election
 2026,Arizona,AZ,secretary of state,Republican primary results,Winning,Alexander Kolodin,Republican,345675,59.84,True,False,2026 Arizona Secretary of State election
@@ -111,10 +115,6 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Arizona,AZ,secretary of state,Green primary results,Winning,Duwayne Collier,Green,421,65.99,True,False,2026 Arizona Secretary of State election
 2026,Arizona,AZ,secretary of state,Green primary results,Candidate,Jon Robert Ralston (write-in),Green,217,34.01,False,False,2026 Arizona Secretary of State election
 2026,Arizona,AZ,secretary of state,Green primary results,Total,,,638,100.0,False,False,2026 Arizona Secretary of State election
-2026,Arizona,AZ,state mine inspector,Republican primary results,Winning,Les Presmyk,Republican,525347,100.0,True,True,2026 Arizona State Mine Inspector election
-2026,Arizona,AZ,state mine inspector,Republican primary results,Total,,,525347,100.0,False,False,2026 Arizona State Mine Inspector election
-2026,Arizona,AZ,state mine inspector,Democratic primary results,Winning,Brian Matlock,Democratic,479933,100.0,True,False,2026 Arizona State Mine Inspector election
-2026,Arizona,AZ,state mine inspector,Democratic primary results,Total,,,479933,100.0,False,False,2026 Arizona State Mine Inspector election
 2026,Arizona,AZ,state treasurer,Republican primary results,Winning,Elijah Norton,Republican,326944,56.39,True,False,2026 Arizona State Treasurer election
 2026,Arizona,AZ,state treasurer,Republican primary results,Candidate,Katherine Haley,Republican,252792,43.61,False,False,2026 Arizona State Treasurer election
 2026,Arizona,AZ,state treasurer,Republican primary results,Total,,,579736,100.0,False,False,2026 Arizona State Treasurer election
@@ -437,23 +437,23 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Guam,GU,governor,Republican primary results,Candidate,Frank F. Blas Jr.,Republican,3367,39.34,False,False,2026 Guam gubernatorial election
 2026,Guam,GU,governor,Republican primary results,Write-in,,,13,0.15,False,False,2026 Guam gubernatorial election
 2026,Guam,GU,governor,Republican primary results,Total,,,8559,100.0,False,False,2026 Guam gubernatorial election
-2026,Hawaii,HI,governor,Democratic primary results,Winning,Josh Green,Democratic,184289,88.5,True,True,2026 Hawaii gubernatorial election
-2026,Hawaii,HI,governor,Democratic primary results,Candidate,Lauren Kapoliahi’iaka Shim,Democratic,11199,5.4,False,False,2026 Hawaii gubernatorial election
-2026,Hawaii,HI,governor,Democratic primary results,Candidate,George Lucas-Tadeo,Democratic,8134,3.9,False,False,2026 Hawaii gubernatorial election
-2026,Hawaii,HI,governor,Democratic primary results,Candidate,Duke Bourgoin,Democratic,4595,2.2,False,False,2026 Hawaii gubernatorial election
+2026,Hawaii,HI,governor,Democratic primary results,Winning,Josh Green,Democratic,184289,88.51,True,True,2026 Hawaii gubernatorial election
+2026,Hawaii,HI,governor,Democratic primary results,Candidate,Lauren Kapoliahi’iaka Shim,Democratic,11199,5.38,False,False,2026 Hawaii gubernatorial election
+2026,Hawaii,HI,governor,Democratic primary results,Candidate,George Lucas-Tadeo,Democratic,8134,3.91,False,False,2026 Hawaii gubernatorial election
+2026,Hawaii,HI,governor,Democratic primary results,Candidate,Duke Bourgoin,Democratic,4595,2.21,False,False,2026 Hawaii gubernatorial election
 2026,Hawaii,HI,governor,Democratic primary results,Total,,,208217,100.0,False,False,2026 Hawaii gubernatorial election
-2026,Hawaii,HI,governor,Democratic primary results,Winning,Derek Kawakami,Democratic,140247,66.1,True,False,2026 Hawaii gubernatorial election
-2026,Hawaii,HI,governor,Democratic primary results,Candidate,Della Au Belatti,Democratic,55245,26.1,False,False,2026 Hawaii gubernatorial election
-2026,Hawaii,HI,governor,Democratic primary results,Candidate,John Choi,Democratic,13009,6.1,False,False,2026 Hawaii gubernatorial election
-2026,Hawaii,HI,governor,Democratic primary results,Candidate,Sam Puletasi,Democratic,2152,1.0,False,False,2026 Hawaii gubernatorial election
-2026,Hawaii,HI,governor,Democratic primary results,Candidate,Ku L. Cuadra,Democratic,1417,0.7,False,False,2026 Hawaii gubernatorial election
-2026,Hawaii,HI,governor,Republican primary results,Winning,Gary Cordery,Republican,36428,75.8,True,False,2026 Hawaii gubernatorial election
-2026,Hawaii,HI,governor,Republican primary results,Candidate,Ken Fujiyama,Republican,11599,24.2,False,False,2026 Hawaii gubernatorial election
+2026,Hawaii,HI,governor,Democratic primary results,Winning,Derek Kawakami,Democratic,140247,66.13,True,False,2026 Hawaii gubernatorial election
+2026,Hawaii,HI,governor,Democratic primary results,Candidate,Della Au Belatti,Democratic,55245,26.05,False,False,2026 Hawaii gubernatorial election
+2026,Hawaii,HI,governor,Democratic primary results,Candidate,John Choi,Democratic,13009,6.13,False,False,2026 Hawaii gubernatorial election
+2026,Hawaii,HI,governor,Democratic primary results,Candidate,Sam Puletasi,Democratic,2152,1.01,False,False,2026 Hawaii gubernatorial election
+2026,Hawaii,HI,governor,Democratic primary results,Candidate,Ku L. Cuadra,Democratic,1417,0.67,False,False,2026 Hawaii gubernatorial election
+2026,Hawaii,HI,governor,Republican primary results,Winning,Gary Cordery,Republican,36428,75.85,True,False,2026 Hawaii gubernatorial election
+2026,Hawaii,HI,governor,Republican primary results,Candidate,Ken Fujiyama,Republican,11599,24.15,False,False,2026 Hawaii gubernatorial election
 2026,Hawaii,HI,governor,Republican primary results,Total,,,48027,100.0,False,False,2026 Hawaii gubernatorial election
-2026,Hawaii,HI,governor,Republican primary results,Winning,Daniel Anthony,Republican,16982,37.9,True,False,2026 Hawaii gubernatorial election
-2026,Hawaii,HI,governor,Republican primary results,Candidate,Margaret Rose Mejia,Republican,10833,24.2,False,False,2026 Hawaii gubernatorial election
-2026,Hawaii,HI,governor,Republican primary results,Candidate,Robert E. Peters,Republican,8899,19.9,False,False,2026 Hawaii gubernatorial election
-2026,Hawaii,HI,governor,Republican primary results,Candidate,Hopelin Cresencia,Republican,8070,18.0,False,False,2026 Hawaii gubernatorial election
+2026,Hawaii,HI,governor,Republican primary results,Winning,Daniel Anthony,Republican,16982,37.92,True,False,2026 Hawaii gubernatorial election
+2026,Hawaii,HI,governor,Republican primary results,Candidate,Margaret Rose Mejia,Republican,10833,24.19,False,False,2026 Hawaii gubernatorial election
+2026,Hawaii,HI,governor,Republican primary results,Candidate,Robert E. Peters,Republican,8899,19.87,False,False,2026 Hawaii gubernatorial election
+2026,Hawaii,HI,governor,Republican primary results,Candidate,Hopelin Cresencia,Republican,8070,18.02,False,False,2026 Hawaii gubernatorial election
 2026,Idaho,ID,attorney general,Republican primary results,Winning,Raúl Labrador,Republican,186106,100.0,True,True,2026 Idaho Attorney General election
 2026,Idaho,ID,attorney general,Republican primary results,Total,,,186106,100.0,False,False,2026 Idaho Attorney General election
 2026,Idaho,ID,attorney general,Democratic primary results,Winning,Lori Hickman,Democratic,43348,100.0,True,False,2026 Idaho Attorney General election
@@ -647,18 +647,18 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Maryland,MD,state auditor,Democratic primary results,Total,,,561146,100.0,False,False,2026 Maryland Comptroller election
 2026,Maryland,MD,state auditor,Republican primary results,Winning,Sonya Dunn,Republican,160629,100.0,True,False,2026 Maryland Comptroller election
 2026,Maryland,MD,state auditor,Republican primary results,Total,,,160629,100.0,False,False,2026 Maryland Comptroller election
-2026,Maryland,MD,governor,Democratic primary results,Winning,Wes Moore,Democratic,558768,88.3,True,True,2026 Maryland gubernatorial election
-2026,Maryland,MD,governor,Democratic primary results,Candidate,Eric Felber,Democratic,74312,11.7,False,False,2026 Maryland gubernatorial election
+2026,Maryland,MD,governor,Democratic primary results,Winning,Wes Moore,Democratic,558768,88.26,True,True,2026 Maryland gubernatorial election
+2026,Maryland,MD,governor,Democratic primary results,Candidate,Eric Felber,Democratic,74312,11.74,False,False,2026 Maryland gubernatorial election
 2026,Maryland,MD,governor,Democratic primary results,Total,,,633080,100.0,False,False,2026 Maryland gubernatorial election
 2026,Maryland,MD,governor,Republican primary results,Winning,Dan Cox,Republican,89982,43.3,True,False,2026 Maryland gubernatorial election
-2026,Maryland,MD,governor,Republican primary results,Candidate,Ed Hale,Republican,74877,36.0,False,False,2026 Maryland gubernatorial election
-2026,Maryland,MD,governor,Republican primary results,Candidate,John Myrick,Republican,13200,6.4,False,False,2026 Maryland gubernatorial election
-2026,Maryland,MD,governor,Republican primary results,Candidate,Carl Brunner,Republican,12700,6.1,False,False,2026 Maryland gubernatorial election
-2026,Maryland,MD,governor,Republican primary results,Candidate,Shannon Wright,Republican,4907,2.4,False,False,2026 Maryland gubernatorial election
+2026,Maryland,MD,governor,Republican primary results,Candidate,Ed Hale,Republican,74877,36.03,False,False,2026 Maryland gubernatorial election
+2026,Maryland,MD,governor,Republican primary results,Candidate,John Myrick,Republican,13200,6.35,False,False,2026 Maryland gubernatorial election
+2026,Maryland,MD,governor,Republican primary results,Candidate,Carl Brunner,Republican,12700,6.11,False,False,2026 Maryland gubernatorial election
+2026,Maryland,MD,governor,Republican primary results,Candidate,Shannon Wright,Republican,4907,2.36,False,False,2026 Maryland gubernatorial election
 2026,Maryland,MD,governor,Republican primary results,Candidate,L. D. Burkindine,Republican,3746,1.8,False,False,2026 Maryland gubernatorial election
-2026,Maryland,MD,governor,Republican primary results,Candidate,Nancy Taylor†,Republican,3690,1.8,False,False,2026 Maryland gubernatorial election
-2026,Maryland,MD,governor,Republican primary results,Candidate,Michael Oakes,Republican,2583,1.2,False,False,2026 Maryland gubernatorial election
-2026,Maryland,MD,governor,Republican primary results,Candidate,Douglas Larcomb,Republican,2132,1.0,False,False,2026 Maryland gubernatorial election
+2026,Maryland,MD,governor,Republican primary results,Candidate,Nancy Taylor†,Republican,3690,1.78,False,False,2026 Maryland gubernatorial election
+2026,Maryland,MD,governor,Republican primary results,Candidate,Michael Oakes,Republican,2583,1.24,False,False,2026 Maryland gubernatorial election
+2026,Maryland,MD,governor,Republican primary results,Candidate,Douglas Larcomb,Republican,2132,1.03,False,False,2026 Maryland gubernatorial election
 2026,Maryland,MD,governor,Republican primary results,Total,,,207817,100.0,False,False,2026 Maryland gubernatorial election
 2026,Massachusetts,MA,attorney general,Democratic primary results,Winning,Andrea Campbell,Democratic,742871,99.3,True,True,2026 Massachusetts Attorney General election
 2026,Massachusetts,MA,attorney general,Democratic primary results,Write-in,,,5222,0.7,False,False,2026 Massachusetts Attorney General election
@@ -936,9 +936,9 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,New Mexico,NM,attorney general,Democratic primary results,Total,,,189828,100.0,False,False,2026 New Mexico Attorney General election
 2026,New Mexico,NM,attorney general,Republican primary results,Winning,Samuel Kane,Republican,96092,100.0,True,False,2026 New Mexico Attorney General election
 2026,New Mexico,NM,attorney general,Republican primary results,Total,,,96092,100.0,False,False,2026 New Mexico Attorney General election
-2026,New Mexico,NM,land commissioner,Democratic primary results,Winning,Juan Sanchez,Democratic,115067,56.3,True,False,2026 New Mexico Commissioner of Public Lands election
+2026,New Mexico,NM,land commissioner,Democratic primary results,Winning,Juan Sanchez,Democratic,115067,56.35,True,False,2026 New Mexico Commissioner of Public Lands election
 2026,New Mexico,NM,land commissioner,Democratic primary results,Candidate,Matthew McQueen,Democratic,66987,32.8,False,False,2026 New Mexico Commissioner of Public Lands election
-2026,New Mexico,NM,land commissioner,Democratic primary results,Candidate,Jonas Moya,Democratic,22154,10.9,False,False,2026 New Mexico Commissioner of Public Lands election
+2026,New Mexico,NM,land commissioner,Democratic primary results,Candidate,Jonas Moya,Democratic,22154,10.85,False,False,2026 New Mexico Commissioner of Public Lands election
 2026,New Mexico,NM,land commissioner,Democratic primary results,Total,,,204208,100.0,False,False,2026 New Mexico Commissioner of Public Lands election
 2026,New Mexico,NM,land commissioner,Republican primary results,Winning,Michael Perry,Republican,97165,100.0,True,False,2026 New Mexico Commissioner of Public Lands election
 2026,New Mexico,NM,land commissioner,Republican primary results,Total,,,97165,100.0,False,False,2026 New Mexico Commissioner of Public Lands election
@@ -954,8 +954,8 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,New Mexico,NM,public education commission,District 7 – Democratic primary,Total,,,12665,100.0,False,False,2026 New Mexico Public Education Commission election
 2026,New Mexico,NM,public education commission,District 7 – Republican primary,Winning,John Foreman,Republican,5468,100.0,True,False,2026 New Mexico Public Education Commission election
 2026,New Mexico,NM,public education commission,District 7 – Republican primary,Total,,,5468,100.0,False,False,2026 New Mexico Public Education Commission election
-2026,New Mexico,NM,secretary of state,Democratic primary results,Winning,Amanda López Askin,Democratic,108159,53.2,True,False,2026 New Mexico Secretary of State election
-2026,New Mexico,NM,secretary of state,Democratic primary results,Candidate,Katharine Clark,Democratic,95372,46.8,False,False,2026 New Mexico Secretary of State election
+2026,New Mexico,NM,secretary of state,Democratic primary results,Winning,Amanda López Askin,Democratic,108159,53.14,True,False,2026 New Mexico Secretary of State election
+2026,New Mexico,NM,secretary of state,Democratic primary results,Candidate,Katharine Clark,Democratic,95372,46.86,False,False,2026 New Mexico Secretary of State election
 2026,New Mexico,NM,secretary of state,Democratic primary results,Total,,,203531,100.0,False,False,2026 New Mexico Secretary of State election
 2026,New Mexico,NM,secretary of state,Republican primary results,Winning,Ramona Goolsby,Republican,96620,100.0,True,False,2026 New Mexico Secretary of State election
 2026,New Mexico,NM,secretary of state,Republican primary results,Total,,,96620,100.0,False,False,2026 New Mexico Secretary of State election
@@ -967,18 +967,18 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,New Mexico,NM,state treasurer,Democratic primary results,Total,,,181212,100.0,False,False,2026 New Mexico State Treasurer election
 2026,New Mexico,NM,state treasurer,Republican primary results,Winning,Jim Ellison (write-in),Republican,29614,100.0,True,False,2026 New Mexico State Treasurer election
 2026,New Mexico,NM,state treasurer,Republican primary results,Total,,,29614,100.0,False,False,2026 New Mexico State Treasurer election
-2026,New Mexico,NM,governor,Democratic primary results,Winning,Deb Haaland,Democratic,158713,72.3,True,False,2026 New Mexico gubernatorial election
-2026,New Mexico,NM,governor,Democratic primary results,Candidate,Sam Bregman,Democratic,60619,27.7,False,False,2026 New Mexico gubernatorial election
+2026,New Mexico,NM,governor,Democratic primary results,Winning,Deb Haaland,Democratic,158713,72.36,True,False,2026 New Mexico gubernatorial election
+2026,New Mexico,NM,governor,Democratic primary results,Candidate,Sam Bregman,Democratic,60619,27.64,False,False,2026 New Mexico gubernatorial election
 2026,New Mexico,NM,governor,Democratic primary results,Total,,,219332,100.0,False,False,2026 New Mexico gubernatorial election
-2026,New Mexico,NM,governor,Democratic primary results,Winning,Maggie Toulouse Oliver,Democratic,169930,80.0,True,False,2026 New Mexico gubernatorial election
-2026,New Mexico,NM,governor,Democratic primary results,Candidate,Harold Pope Jr.,Democratic,42515,20.0,False,False,2026 New Mexico gubernatorial election
-2026,New Mexico,NM,governor,Republican primary results,Winning,Gregg Hull,Republican,56708,47.0,True,False,2026 New Mexico gubernatorial election
-2026,New Mexico,NM,governor,Republican primary results,Candidate,Doug Turner,Republican,44480,36.9,False,False,2026 New Mexico gubernatorial election
-2026,New Mexico,NM,governor,Republican primary results,Candidate,Duke Rodriguez,Republican,19393,16.1,False,False,2026 New Mexico gubernatorial election
+2026,New Mexico,NM,governor,Democratic primary results,Winning,Maggie Toulouse Oliver,Democratic,169930,79.99,True,False,2026 New Mexico gubernatorial election
+2026,New Mexico,NM,governor,Democratic primary results,Candidate,Harold Pope Jr.,Democratic,42515,20.01,False,False,2026 New Mexico gubernatorial election
+2026,New Mexico,NM,governor,Republican primary results,Winning,Gregg Hull,Republican,56708,47.03,True,False,2026 New Mexico gubernatorial election
+2026,New Mexico,NM,governor,Republican primary results,Candidate,Doug Turner,Republican,44480,36.89,False,False,2026 New Mexico gubernatorial election
+2026,New Mexico,NM,governor,Republican primary results,Candidate,Duke Rodriguez,Republican,19393,16.08,False,False,2026 New Mexico gubernatorial election
 2026,New Mexico,NM,governor,Republican primary results,Total,,,120581,100.0,False,False,2026 New Mexico gubernatorial election
-2026,New Mexico,NM,governor,Republican primary results,Winning,David Gallegos,Republican,56640,49.7,True,False,2026 New Mexico gubernatorial election
-2026,New Mexico,NM,governor,Republican primary results,Candidate,Aubrey Blair Dunn,Republican,42954,37.8,False,False,2026 New Mexico gubernatorial election
-2026,New Mexico,NM,governor,Republican primary results,Candidate,Manuel Lardizabal,Republican,14183,12.5,False,False,2026 New Mexico gubernatorial election
+2026,New Mexico,NM,governor,Republican primary results,Winning,David Gallegos,Republican,56640,49.78,True,False,2026 New Mexico gubernatorial election
+2026,New Mexico,NM,governor,Republican primary results,Candidate,Aubrey Blair Dunn,Republican,42954,37.75,False,False,2026 New Mexico gubernatorial election
+2026,New Mexico,NM,governor,Republican primary results,Candidate,Manuel Lardizabal,Republican,14183,12.47,False,False,2026 New Mexico gubernatorial election
 2026,New York,NY,state auditor,Democratic primary results,Winning,Thomas DiNapoli,Democratic,595011,65.3,True,True,2026 New York State Comptroller election
 2026,New York,NY,state auditor,Democratic primary results,Candidate,Drew Warshaw,Democratic,184695,20.3,False,False,2026 New York State Comptroller election
 2026,New York,NY,state auditor,Democratic primary results,Candidate,Raj Goyle,Democratic,127097,14.0,False,False,2026 New York State Comptroller election
@@ -1169,8 +1169,8 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Pennsylvania,PA,governor,Democratic primary results,Winning,Austin Davis,Democratic,1072694,100.0,True,True,2026 Pennsylvania gubernatorial election
 2026,Pennsylvania,PA,governor,Republican primary results,Winning,Stacy Garrity,Republican,641534,100.0,True,False,2026 Pennsylvania gubernatorial election
 2026,Pennsylvania,PA,governor,Republican primary results,Total,,,641534,100.0,False,False,2026 Pennsylvania gubernatorial election
-2026,Pennsylvania,PA,governor,Republican primary results,Winning,Jason Richey,Republican,428740,65.6,True,False,2026 Pennsylvania gubernatorial election
-2026,Pennsylvania,PA,governor,Republican primary results,Candidate,John Ventre,Republican,225238,34.4,False,False,2026 Pennsylvania gubernatorial election
+2026,Pennsylvania,PA,governor,Republican primary results,Winning,Jason Richey,Republican,428740,65.56,True,False,2026 Pennsylvania gubernatorial election
+2026,Pennsylvania,PA,governor,Republican primary results,Candidate,John Ventre,Republican,225238,34.44,False,False,2026 Pennsylvania gubernatorial election
 2026,Rhode Island,RI,state treasurer,Democratic primary results,Winning,James Diossa,Democratic,106354,100.0,True,True,2026 Rhode Island General Treasurer election
 2026,Rhode Island,RI,state treasurer,Democratic primary results,Total,,,106354,100.0,False,False,2026 Rhode Island General Treasurer election
 2026,Rhode Island,RI,state treasurer,Republican primary results,Winning,Micholas Credle,Republican,20342,100.0,True,False,2026 Rhode Island General Treasurer election

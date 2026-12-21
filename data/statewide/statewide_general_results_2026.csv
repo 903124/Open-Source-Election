@@ -66,13 +66,13 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Arizona,AZ,corporation commission,2026 Arizona Corporation Commission election,Candidate,Ralph Heap,Republican,1020919,21.8,False,False,2026 Arizona Corporation Commission election
 2026,Arizona,AZ,corporation commission,2026 Arizona Corporation Commission election,Candidate,Mike Cease,Green,70804,1.51,False,False,2026 Arizona Corporation Commission election
 2026,Arizona,AZ,corporation commission,2026 Arizona Corporation Commission election,Total,,,4683937,100.0,False,False,2026 Arizona Corporation Commission election
+2026,Arizona,AZ,state mine inspector,2026 Arizona State Mine Inspector election,Winning,Brian Matlock,Democratic,1314969,52.79,True,False,2026 Arizona Mine Inspector election
+2026,Arizona,AZ,state mine inspector,2026 Arizona State Mine Inspector election,Candidate,Les Presmyk,Republican,1175949,47.21,False,True,2026 Arizona Mine Inspector election
+2026,Arizona,AZ,state mine inspector,2026 Arizona State Mine Inspector election,Total,,,2490918,100.0,False,False,2026 Arizona Mine Inspector election
 2026,Arizona,AZ,secretary of state,2026 Arizona Secretary of State election,Winning,Adrian Fontes,Democratic,1402340,54.91,True,True,2026 Arizona Secretary of State election
 2026,Arizona,AZ,secretary of state,2026 Arizona Secretary of State election,Candidate,Alexander Kolodin,Republican,1113173,43.59,False,False,2026 Arizona Secretary of State election
 2026,Arizona,AZ,secretary of state,2026 Arizona Secretary of State election,Candidate,Duwayne Collier,Green,38381,1.5,False,False,2026 Arizona Secretary of State election
 2026,Arizona,AZ,secretary of state,2026 Arizona Secretary of State election,Total,,,2553894,100.0,False,False,2026 Arizona Secretary of State election
-2026,Arizona,AZ,state mine inspector,2026 Arizona State Mine Inspector election,Winning,Brian Matlock,Democratic,1314969,52.79,True,False,2026 Arizona State Mine Inspector election
-2026,Arizona,AZ,state mine inspector,2026 Arizona State Mine Inspector election,Candidate,Les Presmyk,Republican,1175949,47.21,False,True,2026 Arizona State Mine Inspector election
-2026,Arizona,AZ,state mine inspector,2026 Arizona State Mine Inspector election,Total,,,2490918,100.0,False,False,2026 Arizona State Mine Inspector election
 2026,Arizona,AZ,state treasurer,2026 Arizona State Treasurer election,Winning,Nick Mansour,Democratic,1360017,53.91,True,False,2026 Arizona State Treasurer election
 2026,Arizona,AZ,state treasurer,2026 Arizona State Treasurer election,Candidate,Elijah Norton,Republican,1162900,46.09,False,False,2026 Arizona State Treasurer election
 2026,Arizona,AZ,state treasurer,2026 Arizona State Treasurer election,Total,,,2522917,100.0,False,False,2026 Arizona State Treasurer election
@@ -780,10 +780,11 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Oregon,OR,governor,2026 Oregon gubernatorial election,Candidate,Brett Smith,Green,58308,2.93,False,False,2026 Oregon gubernatorial election
 2026,Oregon,OR,governor,2026 Oregon gubernatorial election,Write-in,,,2402,0.12,False,False,2026 Oregon gubernatorial election
 2026,Oregon,OR,governor,2026 Oregon gubernatorial election,Total,,,1993101,100.0,False,False,2026 Oregon gubernatorial election
-2026,Pennsylvania,PA,governor,2026 Pennsylvania gubernatorial election,Winning,Josh Shapiro,Democratic,3039839,60.56,True,True,2026 Pennsylvania gubernatorial election
-2026,Pennsylvania,PA,governor,2026 Pennsylvania gubernatorial election,Candidate,Stacy Garrity,Republican,1914502,38.14,False,False,2026 Pennsylvania gubernatorial election
-2026,Pennsylvania,PA,governor,2026 Pennsylvania gubernatorial election,Candidate,Ken Krawchuk,Libertarian,64994,1.3,False,False,2026 Pennsylvania gubernatorial election
-2026,Pennsylvania,PA,governor,2026 Pennsylvania gubernatorial election,Total,,,5019335,100.0,False,False,2026 Pennsylvania gubernatorial election
+2026,Pennsylvania,PA,governor,2026 Pennsylvania gubernatorial election,Winning,Josh Shapiro,Democratic,3039839,60.47,True,True,2026 Pennsylvania gubernatorial election
+2026,Pennsylvania,PA,governor,2026 Pennsylvania gubernatorial election,Candidate,Stacy Garrity,Republican,1914502,38.09,False,False,2026 Pennsylvania gubernatorial election
+2026,Pennsylvania,PA,governor,2026 Pennsylvania gubernatorial election,Candidate,Ken Krawchuk,Libertarian,64994,1.29,False,False,2026 Pennsylvania gubernatorial election
+2026,Pennsylvania,PA,governor,2026 Pennsylvania gubernatorial election,Write-in,,,7305,0.15,False,False,2026 Pennsylvania gubernatorial election
+2026,Pennsylvania,PA,governor,2026 Pennsylvania gubernatorial election,Total,,,5026640,100.0,False,False,2026 Pennsylvania gubernatorial election
 2026,Rhode Island,RI,state treasurer,2026 Rhode Island General Treasurer election,Winning,James Diossa,Democratic,229097,65.24,True,True,2026 Rhode Island General Treasurer election
 2026,Rhode Island,RI,state treasurer,2026 Rhode Island General Treasurer election,Candidate,Micholas A. Credle,Republican,121344,34.56,False,False,2026 Rhode Island General Treasurer election
 2026,Rhode Island,RI,state treasurer,2026 Rhode Island General Treasurer election,Write-in,,,719,0.2,False,False,2026 Rhode Island General Treasurer election

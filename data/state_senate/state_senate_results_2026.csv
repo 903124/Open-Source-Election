@@ -923,50 +923,40 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Nebraska,NE,State Senate,10,general,Rebecca Rens,Republican,5710,41.09,False,False
 2026,Nebraska,NE,State Senate,12,general,Christy Knorr,Democratic,6938,56.01,True,False
 2026,Nebraska,NE,State Senate,12,general,Merv Riepe,Republican,5448,43.99,False,True
-2026,Nebraska,NE,State Senate,14,general,SuAnn Witt,Democratic,2797,42.53,True,False
-2026,Nebraska,NE,State Senate,14,general,Bill Bowes,Republican,2231,33.93,True,False
-2026,Nebraska,NE,State Senate,14,general,Jay Jackson,Republican,1548,23.54,False,False
-2026,Nebraska,NE,State Senate,16,general,Ted Japp,Republican,5198,63.04,True,False
-2026,Nebraska,NE,State Senate,16,general,Cindy Chatt,Democratic,3048,36.96,True,False
+2026,Nebraska,NE,State Senate,14,general,Bill Bowes,Republican,7714,50.67,True,False
+2026,Nebraska,NE,State Senate,14,general,SuAnn Witt,Democratic,7509,49.33,False,False
+2026,Nebraska,NE,State Senate,16,general,Ted Japp,Republican,9950,63.77,True,False
+2026,Nebraska,NE,State Senate,16,general,Cindy Chatt,Democratic,5653,36.23,False,False
 2026,Nebraska,NE,State Senate,18,general,Jess Goldoni,Democratic,8313,51.57,True,False
 2026,Nebraska,NE,State Senate,18,general,Taylor Royal,Republican,7807,48.43,False,False
-2026,Nebraska,NE,State Senate,20,general,John Fredrickson,Democratic,6134,59.94,True,True
-2026,Nebraska,NE,State Senate,20,general,Chris Anderson,Republican,2582,25.23,True,False
-2026,Nebraska,NE,State Senate,20,general,Dan Witt,Republican,1517,14.82,False,False
+2026,Nebraska,NE,State Senate,20,general,John Fredrickson,Democratic,10132,60.79,True,True
+2026,Nebraska,NE,State Senate,20,general,Chris Anderson,Republican,6535,39.21,False,False
 2026,Nebraska,NE,State Senate,22,general,Dawson Brunswick,Republican,9517,100.0,True,False
-2026,Nebraska,NE,State Senate,24,general,Jana Hughes,Republican,5179,75.13,True,True
-2026,Nebraska,NE,State Senate,24,general,Dan Winter,Independent,1714,24.87,True,False
-2026,Nebraska,NE,State Senate,26,general,George Dungan III,Democratic,4420,72.44,True,True
-2026,Nebraska,NE,State Senate,26,general,Tobias Howard,Republican,1682,27.56,True,False
-2026,Nebraska,NE,State Senate,28,general,Patty Pansing Brooks,Democratic,5410,79.65,True,False
-2026,Nebraska,NE,State Senate,28,general,Colby Woodson,Independent,941,13.85,True,False
-2026,Nebraska,NE,State Senate,28,general,Chad Kulig,Nonpartisan,441,6.49,False,False
-2026,Nebraska,NE,State Senate,30,general,Cally Ideus,Republican,5922,56.37,True,False
-2026,Nebraska,NE,State Senate,30,general,Janet Bock,Democratic,4584,43.63,True,False
-2026,Nebraska,NE,State Senate,32,general,Mark Schoenrock,Republican,4513,60.9,True,False
-2026,Nebraska,NE,State Senate,32,general,Shay Smith,Independent,2897,39.1,True,False
-2026,Nebraska,NE,State Senate,34,general,Loren Lippincott,Republican,4611,56.16,True,True
-2026,Nebraska,NE,State Senate,34,general,Ben Blodgett,Democratic,2258,27.5,True,False
-2026,Nebraska,NE,State Senate,34,general,Arron Kowalski,Republican,1342,16.34,False,False
-2026,Nebraska,NE,State Senate,36,general,Darin Tompkins,Democratic,2918,52.91,True,False
-2026,Nebraska,NE,State Senate,36,general,Rick Holdcroft,Republican,2597,47.09,True,True
-2026,Nebraska,NE,State Senate,38,general,Tim Anderson,Republican,3130,34.57,True,False
-2026,Nebraska,NE,State Senate,38,general,Janell Anderson Ehrke,Republican,2805,30.98,True,False
-2026,Nebraska,NE,State Senate,38,general,Wes Wilmot,Republican,1372,15.16,False,False
-2026,Nebraska,NE,State Senate,38,general,Melanie Knight,Democratic,1031,11.39,False,False
-2026,Nebraska,NE,State Senate,38,general,Jon Capps,Republican,715,7.9,False,False
-2026,Nebraska,NE,State Senate,40,general,Barry DeKay,Republican,9492,100.0,True,True
-2026,Nebraska,NE,State Senate,41,general,Joe Johnson,Republican,3212,44.39,True,False
-2026,Nebraska,NE,State Senate,41,general,Jeremy Heneger,Nonpartisan,2092,28.91,True,False
-2026,Nebraska,NE,State Senate,41,general,Jacob W. Sikes,Republican,1932,26.7,False,False
-2026,Nebraska,NE,State Senate,42,general,Mike Jacobson,Republican,4846,74.18,True,True
-2026,Nebraska,NE,State Senate,42,general,Shaylee Scranton,Independent,1687,25.82,True,False
-2026,Nebraska,NE,State Senate,44,general,Teresa Ibach,Republican,4861,100.0,True,True
-2026,Nebraska,NE,State Senate,46,general,Danielle Conrad,Democratic,2735,100.0,True,True
-2026,Nebraska,NE,State Senate,48,general,Brian Hardin,Republican,2867,61.26,True,True
-2026,Nebraska,NE,State Senate,48,general,Jessica Landers,Republican,880,18.8,True,False
-2026,Nebraska,NE,State Senate,48,general,Kurt Zadina,Republican,516,11.03,False,False
-2026,Nebraska,NE,State Senate,48,general,Sam Landers,Nonpartisan,417,8.91,False,False
+2026,Nebraska,NE,State Senate,24,general,Jana Hughes,Republican,11089,78.89,True,True
+2026,Nebraska,NE,State Senate,24,general,Dan Winter,Independent,2967,21.11,False,False
+2026,Nebraska,NE,State Senate,26,general,George Dungan III,Democratic,7770,67.08,True,True
+2026,Nebraska,NE,State Senate,26,general,Tobias Howard,Republican,3813,32.92,False,False
+2026,Nebraska,NE,State Senate,28,general,Patty Pansing Brooks,Democratic,9467,75.56,True,False
+2026,Nebraska,NE,State Senate,28,general,Colby Woodson,Independent,3062,24.44,False,False
+2026,Nebraska,NE,State Senate,30,general,Cally Ideus,Republican,10036,58.1,True,False
+2026,Nebraska,NE,State Senate,30,general,Janet Bock,Democratic,7239,41.9,False,False
+2026,Nebraska,NE,State Senate,32,general,Mark Schoenrock,Republican,8615,61.18,True,False
+2026,Nebraska,NE,State Senate,32,general,Shay Smith,Independent,5467,38.82,False,False
+2026,Nebraska,NE,State Senate,34,general,Loren Lippincott,Republican,9206,64.09,True,True
+2026,Nebraska,NE,State Senate,34,general,Ben Blodgett,Democratic,5159,35.91,False,False
+2026,Nebraska,NE,State Senate,36,general,Rick Holdcroft,Republican,8617,52.06,True,True
+2026,Nebraska,NE,State Senate,36,general,Darin Tompkins,Democratic,7935,47.94,False,False
+2026,Nebraska,NE,State Senate,38,general,Tim Anderson,Republican,8061,51.32,True,False
+2026,Nebraska,NE,State Senate,38,general,Janell Anderson Ehrke,Republican,7647,48.68,False,False
+2026,Nebraska,NE,State Senate,40,general,Barry DeKay,Republican,14123,100.0,True,True
+2026,Nebraska,NE,State Senate,41,general,Joe Johnson,Republican,7600,63.3,True,False
+2026,Nebraska,NE,State Senate,41,general,Jeremy Heneger,Independent,4407,36.7,False,False
+2026,Nebraska,NE,State Senate,42,general,Mike Jacobson,Republican,10125,74.34,True,True
+2026,Nebraska,NE,State Senate,42,general,Shaylee Scranton,Independent,3495,25.66,False,False
+2026,Nebraska,NE,State Senate,44,general,Teresa Ibach,Republican,10243,100.0,True,True
+2026,Nebraska,NE,State Senate,46,general,Danielle Conrad,Democratic,5516,100.0,True,True
+2026,Nebraska,NE,State Senate,48,general,Brian Hardin,Republican,7576,64.97,True,True
+2026,Nebraska,NE,State Senate,48,general,Jessica Landers,Republican,4085,35.03,False,False
 2026,Nevada,NV,State Senate,2,general,Edgar Flores,Democratic,,,True,False
 2026,Nevada,NV,State Senate,8,general,Marilyn Dondero Loop,Democratic,,,True,False
 2026,Nevada,NV,State Senate,8,general,"George E. Harris (Republican) 42.64% (22,679)",Republican,,,False,False
