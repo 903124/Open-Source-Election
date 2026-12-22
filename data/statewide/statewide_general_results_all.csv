@@ -3217,9 +3217,9 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2018,Minnesota,MN,attorney general,2018 Minnesota Attorney General election,Total,,,2551772,100.0,False,False,2018 Minnesota Attorney General election
 2018,Minnesota,MN,governor,2018 Minnesota gubernatorial election,Winning,Tim Walz,Minnesota Democratic–farmer–labor,1393096,53.84,True,False,2018 Minnesota gubernatorial election
 2018,Minnesota,MN,governor,2018 Minnesota gubernatorial election,Candidate,Jeff Johnson,Republican,1097705,42.43,False,False,2018 Minnesota gubernatorial election
-2018,Minnesota,MN,governor,2018 Minnesota gubernatorial election,Candidate,Chris Wright,Grassroots–legalize Cannabis,68667,2.65,False,False,2018 Minnesota gubernatorial election
+2018,Minnesota,MN,governor,2018 Minnesota gubernatorial election,Candidate,Chris Wright,Grassroots—legalize Cannabis,68667,2.65,False,False,2018 Minnesota gubernatorial election
 2018,Minnesota,MN,governor,2018 Minnesota gubernatorial election,Candidate,Josh Welter,Libertarian,26735,1.03,False,False,2018 Minnesota gubernatorial election
-2018,Minnesota,MN,governor,2018 Minnesota gubernatorial election,Write-in,,,1084,0.04,False,False,2018 Minnesota gubernatorial election
+2018,Minnesota,MN,governor,2018 Minnesota gubernatorial election,Candidate,Write-in,,1084,0.04,False,False,2018 Minnesota gubernatorial election
 2018,Minnesota,MN,governor,2018 Minnesota gubernatorial election,Total,,,2587287,100.0,False,False,2018 Minnesota gubernatorial election
 2018,Nebraska,NE,attorney general,2018 Nebraska Attorney General election,Winning,Doug Peterson (inc.),Republican,516777,100.0,True,False,2018 Nebraska Attorney General election
 2018,Nebraska,NE,attorney general,2018 Nebraska Attorney General election,Total,,,516777,100.0,False,False,2018 Nebraska Attorney General election
@@ -4213,12 +4213,11 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2022,Oregon,OR,governor,2022 Oregon gubernatorial election,Candidate,R. Leon Noble,Libertarian,6867.0,0.35,False,False,2022 Oregon gubernatorial election
 2022,Oregon,OR,governor,2022 Oregon gubernatorial election,Write-in,,,2113.0,0.11,False,False,2022 Oregon gubernatorial election
 2022,Oregon,OR,governor,2022 Oregon gubernatorial election,Total,,,1952883.0,100.0,False,False,2022 Oregon gubernatorial election
-2022,Pennsylvania,PA,governor,2022 Pennsylvania gubernatorial election,Winning,Josh Shapiro,Democratic,3031137.0,56.44,True,False,2022 Pennsylvania gubernatorial election
-2022,Pennsylvania,PA,governor,2022 Pennsylvania gubernatorial election,Candidate,Doug Mastriano,Republican,2238477.0,41.68,False,False,2022 Pennsylvania gubernatorial election
+2022,Pennsylvania,PA,governor,2022 Pennsylvania gubernatorial election,Winning,Josh Shapiro,Democratic,3031137.0,56.49,True,False,2022 Pennsylvania gubernatorial election
+2022,Pennsylvania,PA,governor,2022 Pennsylvania gubernatorial election,Candidate,Doug Mastriano,Republican,2238477.0,41.71,False,False,2022 Pennsylvania gubernatorial election
 2022,Pennsylvania,PA,governor,2022 Pennsylvania gubernatorial election,Candidate,Matt Hackenburg,Libertarian,51611.0,0.96,False,False,2022 Pennsylvania gubernatorial election
-2022,Pennsylvania,PA,governor,2022 Pennsylvania gubernatorial election,Candidate,Christina DiGiulio,Green,24436.0,0.45,False,False,2022 Pennsylvania gubernatorial election
+2022,Pennsylvania,PA,governor,2022 Pennsylvania gubernatorial election,Candidate,Christina DiGiulio,Green,24436.0,0.46,False,False,2022 Pennsylvania gubernatorial election
 2022,Pennsylvania,PA,governor,2022 Pennsylvania gubernatorial election,Candidate,Joe Soloski,Keystone,20518.0,0.38,False,False,2022 Pennsylvania gubernatorial election
-2022,Pennsylvania,PA,governor,2022 Pennsylvania gubernatorial election,Write-in,,,4584.0,0.09,False,False,2022 Pennsylvania gubernatorial election
 2022,Pennsylvania,PA,governor,2022 Pennsylvania gubernatorial election,Total,,,5370763.0,100.0,False,False,2022 Pennsylvania gubernatorial election
 2022,Rhode Island,RI,attorney general,2022 Rhode Island Attorney General election,Winning,Peter Neronha,Democratic,217066.0,61.49,True,True,2022 Rhode Island Attorney General election
 2022,Rhode Island,RI,attorney general,2022 Rhode Island Attorney General election,Candidate,Charles Calenda,Republican,135471.0,38.38,False,False,2022 Rhode Island Attorney General election
@@ -5132,6 +5131,9 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,District of Columbia,DC,attorney general,2026 District of Columbia Attorney General election,Candidate,Manuel Rivera,District,15823,6.91,False,False,2026 District of Columbia Attorney General election
 2026,District of Columbia,DC,attorney general,2026 District of Columbia Attorney General election,Write-in,,,1587,0.69,False,False,2026 District of Columbia Attorney General election
 2026,District of Columbia,DC,attorney general,2026 District of Columbia Attorney General election,Total,,,228827,100.0,False,False,2026 District of Columbia Attorney General election
+2026,Florida,FL,attorney general,2026 Florida Attorney General election,Winning,James Uthmeier,Republican,4181567,50.92,True,True,2026 Florida Attorney General election
+2026,Florida,FL,attorney general,2026 Florida Attorney General election,Candidate,Jose Javier Rodriguez,Democratic,4030552,49.08,False,False,2026 Florida Attorney General election
+2026,Florida,FL,attorney general,2026 Florida Attorney General election,Total,,,8212119,100.0,False,False,2026 Florida Attorney General election
 2026,Florida,FL,agriculture commissioner,2026 Florida Commissioner of Agriculture election,Winning,Wilton Simpson,Republican,4164233,51.06,True,True,2026 Florida Commissioner of Agriculture election
 2026,Florida,FL,agriculture commissioner,2026 Florida Commissioner of Agriculture election,Candidate,Joey Mendoza Atkins,Democratic,3990551,48.93,False,False,2026 Florida Commissioner of Agriculture election
 2026,Florida,FL,agriculture commissioner,2026 Florida Commissioner of Agriculture election,Write-in,,,830,0.01,False,False,2026 Florida Commissioner of Agriculture election
@@ -5144,7 +5146,7 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Florida,FL,governor,2026 Florida gubernatorial election,Candidate,Dean Ocean Abrams,Independent,12568,0.15,False,False,2026 Florida gubernatorial election
 2026,Florida,FL,governor,2026 Florida gubernatorial election,Candidate,"Jeffrey Peter ""Dr. Jeff"" Datto",Independent,8331,0.1,False,False,2026 Florida gubernatorial election
 2026,Florida,FL,governor,2026 Florida gubernatorial election,Candidate,Moliere Dimanche,Independent,7609,0.09,False,False,2026 Florida gubernatorial election
-2026,Florida,FL,governor,2026 Florida gubernatorial election,Write-in,,Write-in,129,0.0,False,False,2026 Florida gubernatorial election
+2026,Florida,FL,governor,2026 Florida gubernatorial election,Write-in,,,129,0.0,False,False,2026 Florida gubernatorial election
 2026,Florida,FL,governor,2026 Florida gubernatorial election,Total,,,8271627,100.0,False,False,2026 Florida gubernatorial election
 2026,Georgia,GA,agriculture commissioner,2026 Georgia Agriculture Commissioner election,Winning,Katherine Juhan-Arnold,Democratic,2244295,53.85,True,False,2026 Georgia Agriculture Commissioner election
 2026,Georgia,GA,agriculture commissioner,2026 Georgia Agriculture Commissioner election,Candidate,Tyler Harper,Republican,1923456,46.15,False,True,2026 Georgia Agriculture Commissioner election
@@ -5874,9 +5876,9 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Texas,TX,governor,2026 Texas gubernatorial election,Candidate,Pat Dixon,Libertarian,148618,1.49,False,False,2026 Texas gubernatorial election
 2026,Texas,TX,governor,2026 Texas gubernatorial election,Write-in,,,4593,0.05,False,False,2026 Texas gubernatorial election
 2026,Texas,TX,governor,2026 Texas gubernatorial election,Total,,,9946696,100.0,False,False,2026 Texas gubernatorial election
-2026,Texas,TX,judicial,2026 Fifteenth Court of Appeals of Texas Court Chief Justice election,Winning,Jerry Zimmerer,Democratic,5007394,51.83,True,False,2026 Texas's 15th Court of Appeals district election
-2026,Texas,TX,judicial,2026 Fifteenth Court of Appeals of Texas Court Chief Justice election,Candidate,Scott Brister,Republican,4653779,48.17,False,True,2026 Texas's 15th Court of Appeals district election
-2026,Texas,TX,judicial,2026 Fifteenth Court of Appeals of Texas Court Chief Justice election,Total,,,9661173,100.0,False,False,2026 Texas's 15th Court of Appeals district election
+2026,Texas,TX,judicial,2026 Fifteenth Court of Appeals of Texas Chief Justice election,Winning,Jerry Zimmerer,Democratic,5007394,51.83,True,False,2026 Texas's 15th Court of Appeals district election
+2026,Texas,TX,judicial,2026 Fifteenth Court of Appeals of Texas Chief Justice election,Candidate,Scott Brister,Republican,4653779,48.17,False,True,2026 Texas's 15th Court of Appeals district election
+2026,Texas,TX,judicial,2026 Fifteenth Court of Appeals of Texas Chief Justice election,Total,,,9661173,100.0,False,False,2026 Texas's 15th Court of Appeals district election
 2026,Texas,TX,judicial,Place 2 – 2026 Fifteenth Court of Appeals of Texas Place 2 election,Winning,Tom Baker,Democratic,5017428,52.03,True,False,2026 Texas's 15th Court of Appeals district election
 2026,Texas,TX,judicial,Place 2 – 2026 Fifteenth Court of Appeals of Texas Place 2 election,Candidate,Scott Field,Republican,4625432,47.97,False,True,2026 Texas's 15th Court of Appeals district election
 2026,Texas,TX,judicial,Place 2 – 2026 Fifteenth Court of Appeals of Texas Place 2 election,Total,,,9642860,100.0,False,False,2026 Texas's 15th Court of Appeals district election

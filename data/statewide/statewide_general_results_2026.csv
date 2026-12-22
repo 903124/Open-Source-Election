@@ -189,6 +189,9 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,District of Columbia,DC,attorney general,2026 District of Columbia Attorney General election,Candidate,Manuel Rivera,District,15823,6.91,False,False,2026 District of Columbia Attorney General election
 2026,District of Columbia,DC,attorney general,2026 District of Columbia Attorney General election,Write-in,,,1587,0.69,False,False,2026 District of Columbia Attorney General election
 2026,District of Columbia,DC,attorney general,2026 District of Columbia Attorney General election,Total,,,228827,100.0,False,False,2026 District of Columbia Attorney General election
+2026,Florida,FL,attorney general,2026 Florida Attorney General election,Winning,James Uthmeier,Republican,4181567,50.92,True,True,2026 Florida Attorney General election
+2026,Florida,FL,attorney general,2026 Florida Attorney General election,Candidate,Jose Javier Rodriguez,Democratic,4030552,49.08,False,False,2026 Florida Attorney General election
+2026,Florida,FL,attorney general,2026 Florida Attorney General election,Total,,,8212119,100.0,False,False,2026 Florida Attorney General election
 2026,Florida,FL,agriculture commissioner,2026 Florida Commissioner of Agriculture election,Winning,Wilton Simpson,Republican,4164233,51.06,True,True,2026 Florida Commissioner of Agriculture election
 2026,Florida,FL,agriculture commissioner,2026 Florida Commissioner of Agriculture election,Candidate,Joey Mendoza Atkins,Democratic,3990551,48.93,False,False,2026 Florida Commissioner of Agriculture election
 2026,Florida,FL,agriculture commissioner,2026 Florida Commissioner of Agriculture election,Write-in,,,830,0.01,False,False,2026 Florida Commissioner of Agriculture election
@@ -201,7 +204,7 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Florida,FL,governor,2026 Florida gubernatorial election,Candidate,Dean Ocean Abrams,Independent,12568,0.15,False,False,2026 Florida gubernatorial election
 2026,Florida,FL,governor,2026 Florida gubernatorial election,Candidate,"Jeffrey Peter ""Dr. Jeff"" Datto",Independent,8331,0.1,False,False,2026 Florida gubernatorial election
 2026,Florida,FL,governor,2026 Florida gubernatorial election,Candidate,Moliere Dimanche,Independent,7609,0.09,False,False,2026 Florida gubernatorial election
-2026,Florida,FL,governor,2026 Florida gubernatorial election,Write-in,,Write-in,129,0.0,False,False,2026 Florida gubernatorial election
+2026,Florida,FL,governor,2026 Florida gubernatorial election,Write-in,,,129,0.0,False,False,2026 Florida gubernatorial election
 2026,Florida,FL,governor,2026 Florida gubernatorial election,Total,,,8271627,100.0,False,False,2026 Florida gubernatorial election
 2026,Georgia,GA,agriculture commissioner,2026 Georgia Agriculture Commissioner election,Winning,Katherine Juhan-Arnold,Democratic,2244295,53.85,True,False,2026 Georgia Agriculture Commissioner election
 2026,Georgia,GA,agriculture commissioner,2026 Georgia Agriculture Commissioner election,Candidate,Tyler Harper,Republican,1923456,46.15,False,True,2026 Georgia Agriculture Commissioner election
@@ -931,9 +934,9 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Texas,TX,governor,2026 Texas gubernatorial election,Candidate,Pat Dixon,Libertarian,148618,1.49,False,False,2026 Texas gubernatorial election
 2026,Texas,TX,governor,2026 Texas gubernatorial election,Write-in,,,4593,0.05,False,False,2026 Texas gubernatorial election
 2026,Texas,TX,governor,2026 Texas gubernatorial election,Total,,,9946696,100.0,False,False,2026 Texas gubernatorial election
-2026,Texas,TX,judicial,2026 Fifteenth Court of Appeals of Texas Court Chief Justice election,Winning,Jerry Zimmerer,Democratic,5007394,51.83,True,False,2026 Texas's 15th Court of Appeals district election
-2026,Texas,TX,judicial,2026 Fifteenth Court of Appeals of Texas Court Chief Justice election,Candidate,Scott Brister,Republican,4653779,48.17,False,True,2026 Texas's 15th Court of Appeals district election
-2026,Texas,TX,judicial,2026 Fifteenth Court of Appeals of Texas Court Chief Justice election,Total,,,9661173,100.0,False,False,2026 Texas's 15th Court of Appeals district election
+2026,Texas,TX,judicial,2026 Fifteenth Court of Appeals of Texas Chief Justice election,Winning,Jerry Zimmerer,Democratic,5007394,51.83,True,False,2026 Texas's 15th Court of Appeals district election
+2026,Texas,TX,judicial,2026 Fifteenth Court of Appeals of Texas Chief Justice election,Candidate,Scott Brister,Republican,4653779,48.17,False,True,2026 Texas's 15th Court of Appeals district election
+2026,Texas,TX,judicial,2026 Fifteenth Court of Appeals of Texas Chief Justice election,Total,,,9661173,100.0,False,False,2026 Texas's 15th Court of Appeals district election
 2026,Texas,TX,judicial,Place 2 – 2026 Fifteenth Court of Appeals of Texas Place 2 election,Winning,Tom Baker,Democratic,5017428,52.03,True,False,2026 Texas's 15th Court of Appeals district election
 2026,Texas,TX,judicial,Place 2 – 2026 Fifteenth Court of Appeals of Texas Place 2 election,Candidate,Scott Field,Republican,4625432,47.97,False,True,2026 Texas's 15th Court of Appeals district election
 2026,Texas,TX,judicial,Place 2 – 2026 Fifteenth Court of Appeals of Texas Place 2 election,Total,,,9642860,100.0,False,False,2026 Texas's 15th Court of Appeals district election

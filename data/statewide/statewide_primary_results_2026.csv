@@ -323,12 +323,12 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,District of Columbia,DC,attorney general,Republican primary,Total,,,2745,100.0,False,False,2026 District of Columbia Attorney General election
 2026,District of Columbia,DC,attorney general,Statehood Green primary,Write-in,,,290,100.0,False,False,2026 District of Columbia Attorney General election
 2026,District of Columbia,DC,attorney general,Statehood Green primary,Total,,,290,100.0,False,False,2026 District of Columbia Attorney General election
-2026,Florida,FL,agriculture commissioner,Republican primary results,Winning,Wilton Simpson,Republican,1110689,68.9,True,True,2026 Florida Commissioner of Agriculture election
-2026,Florida,FL,agriculture commissioner,Republican primary results,Candidate,Matt Taylor,Republican,501100,31.1,False,False,2026 Florida Commissioner of Agriculture election
-2026,Florida,FL,agriculture commissioner,Republican primary results,Total,,,1611789,100.0,False,False,2026 Florida Commissioner of Agriculture election
-2026,Florida,FL,agriculture commissioner,Democratic primary results,Winning,Joey Mendoza Atkins,Democratic,716467,60.3,True,False,2026 Florida Commissioner of Agriculture election
-2026,Florida,FL,agriculture commissioner,Democratic primary results,Candidate,"Donald A. ""Don"" Prichard",Democratic,472100,39.7,False,False,2026 Florida Commissioner of Agriculture election
-2026,Florida,FL,agriculture commissioner,Democratic primary results,Total,,,1188567,100.0,False,False,2026 Florida Commissioner of Agriculture election
+2026,Florida,FL,agriculture commissioner,Republican primary results,Winning,Wilton Simpson,Republican,1111530,68.91,True,True,2026 Florida Commissioner of Agriculture election
+2026,Florida,FL,agriculture commissioner,Republican primary results,Candidate,Matt Taylor,Republican,501512,31.09,False,False,2026 Florida Commissioner of Agriculture election
+2026,Florida,FL,agriculture commissioner,Republican primary results,Total,,,1613042,100.0,False,False,2026 Florida Commissioner of Agriculture election
+2026,Florida,FL,agriculture commissioner,Democratic primary results,Winning,Joey Mendoza Atkins,Democratic,717225,60.29,True,False,2026 Florida Commissioner of Agriculture election
+2026,Florida,FL,agriculture commissioner,Democratic primary results,Candidate,"Donald A. ""Don"" Prichard",Democratic,472490,39.71,False,False,2026 Florida Commissioner of Agriculture election
+2026,Florida,FL,agriculture commissioner,Democratic primary results,Total,,,1189715,100.0,False,False,2026 Florida Commissioner of Agriculture election
 2026,Georgia,GA,agriculture commissioner,Republican primary,Winning,Tyler Harper,Republican,820825,100.0,True,True,2026 Georgia Agriculture Commissioner election
 2026,Georgia,GA,agriculture commissioner,Republican primary,Total,,,820825,100.0,False,False,2026 Georgia Agriculture Commissioner election
 2026,Georgia,GA,agriculture commissioner,Democratic primary,Winning,Katherine Juhan-Arnold,Democratic,628224,62.11,True,False,2026 Georgia Agriculture Commissioner election
@@ -490,31 +490,34 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Idaho,ID,governor,Democratic primary,Total,,,49386,100.0,False,False,2026 Idaho gubernatorial election
 2026,Illinois,IL,attorney general,Democratic primary results,Winning,Kwame Raoul,Democratic,1155998,100.0,True,True,2026 Illinois Attorney General election
 2026,Illinois,IL,attorney general,Democratic primary results,Total,,,1155998,100.0,False,False,2026 Illinois Attorney General election
-2026,Illinois,IL,attorney general,Republican primary results,Winning,Bob Fioretti,Republican,495600,100.0,True,False,2026 Illinois Attorney General election
-2026,Illinois,IL,attorney general,Republican primary results,Total,,,495600,100.0,False,False,2026 Illinois Attorney General election
-2026,Illinois,IL,state auditor,Democratic primary results,Winning,Margaret Croke,Democratic,406577,34.5,True,False,2026 Illinois Comptroller election
-2026,Illinois,IL,state auditor,Democratic primary results,Candidate,Karina Villa,Democratic,383443,32.5,False,False,2026 Illinois Comptroller election
-2026,Illinois,IL,state auditor,Democratic primary results,Candidate,Holly Kim,Democratic,286403,24.3,False,False,2026 Illinois Comptroller election
-2026,Illinois,IL,state auditor,Democratic primary results,Candidate,Stephanie Kifowit,Democratic,101787,8.6,False,False,2026 Illinois Comptroller election
+2026,Illinois,IL,attorney general,Republican primary results,Winning,Bob Fioretti,Republican,495600,99.41,True,False,2026 Illinois Attorney General election
+2026,Illinois,IL,attorney general,Republican primary results,Candidate,Andy Williams Jr. (write-in),Republican,2955,0.59,False,False,2026 Illinois Attorney General election
+2026,Illinois,IL,attorney general,Republican primary results,Total,,,498555,100.0,False,False,2026 Illinois Attorney General election
+2026,Illinois,IL,state auditor,Democratic primary results,Winning,Margaret Croke,Democratic,406577,34.51,True,False,2026 Illinois Comptroller election
+2026,Illinois,IL,state auditor,Democratic primary results,Candidate,Karina Villa,Democratic,383443,32.54,False,False,2026 Illinois Comptroller election
+2026,Illinois,IL,state auditor,Democratic primary results,Candidate,Holly Kim,Democratic,286403,24.31,False,False,2026 Illinois Comptroller election
+2026,Illinois,IL,state auditor,Democratic primary results,Candidate,Stephanie Kifowit,Democratic,101787,8.64,False,False,2026 Illinois Comptroller election
 2026,Illinois,IL,state auditor,Democratic primary results,Total,,,1178210,100.0,False,False,2026 Illinois Comptroller election
 2026,Illinois,IL,state auditor,Republican primary results,Winning,Bryan Drew,Republican,499513,100.0,True,False,2026 Illinois Comptroller election
 2026,Illinois,IL,state auditor,Republican primary results,Total,,,499513,100.0,False,False,2026 Illinois Comptroller election
 2026,Illinois,IL,secretary of state,Democratic primary results,Winning,Alexi Giannoulias,Democratic,1171435,100.0,True,True,2026 Illinois Secretary of State election
 2026,Illinois,IL,secretary of state,Democratic primary results,Total,,,1171435,100.0,False,False,2026 Illinois Secretary of State election
-2026,Illinois,IL,secretary of state,Republican primary results,Winning,Diane Harris,Republican,279727,53.0,True,False,2026 Illinois Secretary of State election
-2026,Illinois,IL,secretary of state,Republican primary results,Candidate,Walter Adamczyk,Republican,248198,47.0,False,False,2026 Illinois Secretary of State election
+2026,Illinois,IL,secretary of state,Republican primary results,Winning,Diane Harris,Republican,279727,52.99,True,False,2026 Illinois Secretary of State election
+2026,Illinois,IL,secretary of state,Republican primary results,Candidate,Walter Adamczyk,Republican,248198,47.01,False,False,2026 Illinois Secretary of State election
 2026,Illinois,IL,secretary of state,Republican primary results,Total,,,527925,100.0,False,False,2026 Illinois Secretary of State election
 2026,Illinois,IL,state treasurer,Democratic primary results,Winning,Mike Frerichs,Democratic,1119356,100.0,True,False,2026 Illinois State Treasurer election
 2026,Illinois,IL,state treasurer,Democratic primary results,Total,,,1119356,100.0,False,False,2026 Illinois State Treasurer election
-2026,Illinois,IL,state treasurer,Republican primary results,Winning,Max Solomon (write-in),Republican,22990,100.0,True,False,2026 Illinois State Treasurer election
-2026,Illinois,IL,state treasurer,Republican primary results,Total,,,22990,100.0,False,False,2026 Illinois State Treasurer election
+2026,Illinois,IL,state treasurer,Republican primary results,Winning,Max Solomon (write-in),Republican,22990,99.25,True,False,2026 Illinois State Treasurer election
+2026,Illinois,IL,state treasurer,Republican primary results,Candidate,Maxwell Rice (write-in),Republican,173,0.75,False,False,2026 Illinois State Treasurer election
+2026,Illinois,IL,state treasurer,Republican primary results,Total,,,23163,100.0,False,False,2026 Illinois State Treasurer election
 2026,Illinois,IL,governor,Democratic primary results,Winning,JB Pritzker,Democratic,1197587,100.0,True,True,2026 Illinois gubernatorial election
 2026,Illinois,IL,governor,Democratic primary results,Total,,,1197587,100.0,False,False,2026 Illinois gubernatorial election
-2026,Illinois,IL,governor,Republican primary results,Winning,Darren Bailey,Republican,304162,53.3,True,False,2026 Illinois gubernatorial election
-2026,Illinois,IL,governor,Republican primary results,Candidate,Ted Dabrowski,Republican,165229,28.9,False,False,2026 Illinois gubernatorial election
-2026,Illinois,IL,governor,Republican primary results,Candidate,James Mendrick,Republican,54599,9.6,False,False,2026 Illinois gubernatorial election
-2026,Illinois,IL,governor,Republican primary results,Candidate,Rick Heidner,Republican,46374,8.1,False,False,2026 Illinois gubernatorial election
-2026,Illinois,IL,governor,Republican primary results,Total,,,570364,100.0,False,False,2026 Illinois gubernatorial election
+2026,Illinois,IL,governor,Republican primary results,Winning,Darren Bailey,Republican,304162,53.28,True,False,2026 Illinois gubernatorial election
+2026,Illinois,IL,governor,Republican primary results,Candidate,Ted Dabrowski,Republican,165229,28.94,False,False,2026 Illinois gubernatorial election
+2026,Illinois,IL,governor,Republican primary results,Candidate,James Mendrick,Republican,54599,9.56,False,False,2026 Illinois gubernatorial election
+2026,Illinois,IL,governor,Republican primary results,Candidate,Rick Heidner,Republican,46374,8.12,False,False,2026 Illinois gubernatorial election
+2026,Illinois,IL,governor,Republican primary results,Candidate,Rick Heidner (write-in),Republican,480,0.08,False,False,2026 Illinois gubernatorial election
+2026,Illinois,IL,governor,Republican primary results,Total,,,570844,100.0,False,False,2026 Illinois gubernatorial election
 2026,Iowa,IA,attorney general,Republican primary results,Winning,Brenna Bird,Republican,181373,99.13,True,True,2026 Iowa Attorney General election
 2026,Iowa,IA,attorney general,Republican primary results,Write-in,,,1583,0.87,False,False,2026 Iowa Attorney General election
 2026,Iowa,IA,attorney general,Republican primary results,Total,,,182956,100.0,False,False,2026 Iowa Attorney General election
@@ -732,34 +735,34 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Michigan,MI,governor,Republican primary results,Candidate,Mike Cox (withdrawn),Republican,121261,13.0,False,False,2026 Michigan gubernatorial election
 2026,Michigan,MI,governor,Republican primary results,Candidate,Aric Nesbitt (withdrawn),Republican,16295,1.75,False,False,2026 Michigan gubernatorial election
 2026,Michigan,MI,governor,Republican primary results,Total,,,932464,100.0,False,False,2026 Michigan gubernatorial election
-2026,Minnesota,MN,attorney general,Democratic primary results,Winning,Keith Ellison,Democratic,573187,84.7,True,True,2026 Minnesota Attorney General election
-2026,Minnesota,MN,attorney general,Democratic primary results,Candidate,David J.S. Madgett,Democratic,103743,15.3,False,False,2026 Minnesota Attorney General election
+2026,Minnesota,MN,attorney general,Democratic primary results,Winning,Keith Ellison,Minnesota Democratic–farmer–labor,573187,84.67,True,True,2026 Minnesota Attorney General election
+2026,Minnesota,MN,attorney general,Democratic primary results,Candidate,David J.S. Madgett,Minnesota Democratic–farmer–labor,103743,15.33,False,False,2026 Minnesota Attorney General election
 2026,Minnesota,MN,attorney general,Democratic primary results,Total,,,676930,100.0,False,False,2026 Minnesota Attorney General election
 2026,Minnesota,MN,attorney general,Republican primary results,Winning,Ron Schutz,Republican,369353,100.0,True,False,2026 Minnesota Attorney General election
 2026,Minnesota,MN,attorney general,Republican primary results,Total,,,369353,100.0,False,False,2026 Minnesota Attorney General election
 2026,Minnesota,MN,secretary of state,Democratic primary results,Winning,Steve Simon,Minnesota Democratic–farmer–labor,615129,100.0,True,False,2026 Minnesota Secretary of State election
 2026,Minnesota,MN,secretary of state,Democratic primary results,Total,,,615129,100.0,False,False,2026 Minnesota Secretary of State election
-2026,Minnesota,MN,secretary of state,Republican primary results,Winning,Tad Jude,Republican,229804,60.3,True,False,2026 Minnesota Secretary of State election
-2026,Minnesota,MN,secretary of state,Republican primary results,Candidate,Wendy Phillips,Republican,151599,39.7,False,False,2026 Minnesota Secretary of State election
+2026,Minnesota,MN,secretary of state,Republican primary results,Winning,Tad Jude,Republican,229804,60.25,True,False,2026 Minnesota Secretary of State election
+2026,Minnesota,MN,secretary of state,Republican primary results,Candidate,Wendy Phillips,Republican,151599,39.75,False,False,2026 Minnesota Secretary of State election
 2026,Minnesota,MN,secretary of state,Republican primary results,Total,,,381403,100.0,False,False,2026 Minnesota Secretary of State election
 2026,Minnesota,MN,state auditor,Democratic primary results,Winning,Zack Filipovich,Minnesota Democratic–farmer–labor,592757,100.0,True,False,2026 Minnesota State Auditor election
 2026,Minnesota,MN,state auditor,Democratic primary results,Total,,,592757,100.0,False,False,2026 Minnesota State Auditor election
-2026,Minnesota,MN,state auditor,Republican primary results,Winning,Scott Jensen,Republican,258740,66.7,True,False,2026 Minnesota State Auditor election
-2026,Minnesota,MN,state auditor,Republican primary results,Candidate,Nate George,Republican,101538,26.2,False,False,2026 Minnesota State Auditor election
-2026,Minnesota,MN,state auditor,Republican primary results,Candidate,Will Finn,Republican,27440,7.1,False,False,2026 Minnesota State Auditor election
+2026,Minnesota,MN,state auditor,Republican primary results,Winning,Scott Jensen,Republican,258740,66.73,True,False,2026 Minnesota State Auditor election
+2026,Minnesota,MN,state auditor,Republican primary results,Candidate,Nate George,Republican,101538,26.19,False,False,2026 Minnesota State Auditor election
+2026,Minnesota,MN,state auditor,Republican primary results,Candidate,Will Finn,Republican,27440,7.08,False,False,2026 Minnesota State Auditor election
 2026,Minnesota,MN,state auditor,Republican primary results,Total,,,387718,100.0,False,False,2026 Minnesota State Auditor election
 2026,Minnesota,MN,governor,DFL caucus straw poll results,Winning,Amy Klobuchar,Minnesota Democratic–farmer–labor,22484,71.71,True,False,2026 Minnesota gubernatorial election
 2026,Minnesota,MN,governor,DFL caucus straw poll results,Candidate,Christopher Seymore,Minnesota Democratic–farmer–labor,397,1.27,False,False,2026 Minnesota gubernatorial election
 2026,Minnesota,MN,governor,DFL caucus straw poll results,Write-in,,,1097,3.5,False,False,2026 Minnesota gubernatorial election
 2026,Minnesota,MN,governor,DFL caucus straw poll results,Total,,,31355,100.0,False,False,2026 Minnesota gubernatorial election
-2026,Minnesota,MN,governor,Democratic primary results,Winning,Amy Klobuchar,Minnesota Democratic–farmer–labor,615041,89.7,True,False,2026 Minnesota gubernatorial election
-2026,Minnesota,MN,governor,Democratic primary results,Candidate,Kobey Layne,Minnesota Democratic–farmer–labor,39528,5.8,False,False,2026 Minnesota gubernatorial election
+2026,Minnesota,MN,governor,Democratic primary results,Winning,Amy Klobuchar,Minnesota Democratic–farmer–labor,615040,89.69,True,False,2026 Minnesota gubernatorial election
+2026,Minnesota,MN,governor,Democratic primary results,Candidate,Kobey Layne,Minnesota Democratic–farmer–labor,39528,5.76,False,False,2026 Minnesota gubernatorial election
 2026,Minnesota,MN,governor,Democratic primary results,Candidate,Mohammad Wazwaz,Minnesota Democratic–farmer–labor,9633,1.4,False,False,2026 Minnesota gubernatorial election
-2026,Minnesota,MN,governor,Democratic primary results,Candidate,Po Vang,Minnesota Democratic–farmer–labor,8834,1.3,False,False,2026 Minnesota gubernatorial election
+2026,Minnesota,MN,governor,Democratic primary results,Candidate,Po Vang,Minnesota Democratic–farmer–labor,8834,1.29,False,False,2026 Minnesota gubernatorial election
 2026,Minnesota,MN,governor,Democratic primary results,Candidate,"Ole ""Viking"" Savior",Minnesota Democratic–farmer–labor,5491,0.8,False,False,2026 Minnesota gubernatorial election
-2026,Minnesota,MN,governor,Democratic primary results,Candidate,Tom Evenstad,Minnesota Democratic–farmer–labor,3843,0.6,False,False,2026 Minnesota gubernatorial election
-2026,Minnesota,MN,governor,Democratic primary results,Candidate,Bill Gates Jr.,Minnesota Democratic–farmer–labor,3380,0.5,False,False,2026 Minnesota gubernatorial election
-2026,Minnesota,MN,governor,Democratic primary results,Total,,,685750,100.0,False,False,2026 Minnesota gubernatorial election
+2026,Minnesota,MN,governor,Democratic primary results,Candidate,Tom Evenstad,Minnesota Democratic–farmer–labor,3843,0.56,False,False,2026 Minnesota gubernatorial election
+2026,Minnesota,MN,governor,Democratic primary results,Candidate,Bill Gates Jr.,Minnesota Democratic–farmer–labor,3380,0.49,False,False,2026 Minnesota gubernatorial election
+2026,Minnesota,MN,governor,Democratic primary results,Total,,,685749,100.0,False,False,2026 Minnesota gubernatorial election
 2026,Minnesota,MN,governor,Republican caucus straw poll results,Winning,Lisa Demuth,Republican,5827,31.86,True,False,2026 Minnesota gubernatorial election
 2026,Minnesota,MN,governor,Republican caucus straw poll results,Candidate,Kendall Qualls,Republican,4624,25.28,False,False,2026 Minnesota gubernatorial election
 2026,Minnesota,MN,governor,Republican caucus straw poll results,Candidate,Mike Lindell,Republican,3235,17.69,False,False,2026 Minnesota gubernatorial election
@@ -774,13 +777,13 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Minnesota,MN,governor,Republican caucus straw poll results,Candidate,John Krhin,Republican,59,0.32,False,False,2026 Minnesota gubernatorial election
 2026,Minnesota,MN,governor,Republican caucus straw poll results,Write-in,,,56,0.31,False,False,2026 Minnesota gubernatorial election
 2026,Minnesota,MN,governor,Republican caucus straw poll results,Total,,,18289,100.0,False,False,2026 Minnesota gubernatorial election
-2026,Minnesota,MN,governor,Republican primary results,Winning,Lisa Demuth,Republican,179683,43.4,True,False,2026 Minnesota gubernatorial election
-2026,Minnesota,MN,governor,Republican primary results,Candidate,Mike Lindell,Republican,134282,32.5,False,False,2026 Minnesota gubernatorial election
-2026,Minnesota,MN,governor,Republican primary results,Candidate,Kendall Qualls,Republican,88416,21.4,False,False,2026 Minnesota gubernatorial election
-2026,Minnesota,MN,governor,Republican primary results,Candidate,John Krhin,Republican,4663,1.1,False,False,2026 Minnesota gubernatorial election
-2026,Minnesota,MN,governor,Republican primary results,Candidate,Ross Nova,Republican,2760,0.7,False,False,2026 Minnesota gubernatorial election
-2026,Minnesota,MN,governor,Republican primary results,Candidate,Raul Estrada,Republican,2408,0.6,False,False,2026 Minnesota gubernatorial election
-2026,Minnesota,MN,governor,Republican primary results,Candidate,Loner Blue,Republican,1393,0.3,False,False,2026 Minnesota gubernatorial election
+2026,Minnesota,MN,governor,Republican primary results,Winning,Lisa Demuth,Republican,179683,43.44,True,False,2026 Minnesota gubernatorial election
+2026,Minnesota,MN,governor,Republican primary results,Candidate,Mike Lindell,Republican,134282,32.47,False,False,2026 Minnesota gubernatorial election
+2026,Minnesota,MN,governor,Republican primary results,Candidate,Kendall Qualls,Republican,88416,21.38,False,False,2026 Minnesota gubernatorial election
+2026,Minnesota,MN,governor,Republican primary results,Candidate,John Krhin,Republican,4663,1.13,False,False,2026 Minnesota gubernatorial election
+2026,Minnesota,MN,governor,Republican primary results,Candidate,Ross Nova,Republican,2760,0.67,False,False,2026 Minnesota gubernatorial election
+2026,Minnesota,MN,governor,Republican primary results,Candidate,Raul Estrada,Republican,2408,0.58,False,False,2026 Minnesota gubernatorial election
+2026,Minnesota,MN,governor,Republican primary results,Candidate,Loner Blue,Republican,1393,0.34,False,False,2026 Minnesota gubernatorial election
 2026,Minnesota,MN,governor,Republican primary results,Total,,,413605,100.0,False,False,2026 Minnesota gubernatorial election
 2026,Missouri,MO,state auditor,Republican primary results,Winning,Scott Fitzpatrick,Republican,551033,85.5,True,True,2026 Missouri State Auditor election
 2026,Missouri,MO,state auditor,Republican primary results,Candidate,Gerald (Jerry) Wistrand Jr.,Republican,93200,14.5,False,False,2026 Missouri State Auditor election
