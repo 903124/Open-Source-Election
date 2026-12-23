@@ -157,16 +157,16 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Colorado,CO,governor,2026 Colorado gubernatorial election,Candidate,Erik Underwood,Voting,9533,0.36,False,False,2026 Colorado gubernatorial election
 2026,Colorado,CO,governor,2026 Colorado gubernatorial election,Candidate,Jeff Peckman,Unity,6013,0.22,False,False,2026 Colorado gubernatorial election
 2026,Colorado,CO,governor,2026 Colorado gubernatorial election,Total,,,2681427,100.0,False,False,2026 Colorado gubernatorial election
-2026,Connecticut,CT,attorney general,2026 Connecticut Attorney General election,Winning,William Tong,Total,806756,63.21,True,True,2026 Connecticut Attorney General election
-2026,Connecticut,CT,attorney general,2026 Connecticut Attorney General election,Candidate,William Tong,Democratic,766077,60.02,False,False,2026 Connecticut Attorney General election
+2026,Connecticut,CT,attorney general,2026 Connecticut Attorney General election,Winning,William Tong,Total,806757,63.21,True,True,2026 Connecticut Attorney General election
+2026,Connecticut,CT,attorney general,2026 Connecticut Attorney General election,Candidate,William Tong,Democratic,766078,60.02,False,False,2026 Connecticut Attorney General election
 2026,Connecticut,CT,attorney general,2026 Connecticut Attorney General election,Candidate,John Bolton,Republican,469512,36.79,False,False,2026 Connecticut Attorney General election
 2026,Connecticut,CT,attorney general,2026 Connecticut Attorney General election,Total,,,1276268,100.0,False,False,2026 Connecticut Attorney General election
-2026,Connecticut,CT,state auditor,2026 Connecticut State Comptroller election,Winning,Sean Scanlon,Total,800478,62.97,True,True,2026 Connecticut State Comptroller election
-2026,Connecticut,CT,state auditor,2026 Connecticut State Comptroller election,Candidate,Sean Scanlon,Democratic,743242,58.46,False,False,2026 Connecticut State Comptroller election
+2026,Connecticut,CT,state auditor,2026 Connecticut State Comptroller election,Winning,Sean Scanlon,Total,800479,62.97,True,True,2026 Connecticut State Comptroller election
+2026,Connecticut,CT,state auditor,2026 Connecticut State Comptroller election,Candidate,Sean Scanlon,Democratic,743243,58.46,False,False,2026 Connecticut State Comptroller election
 2026,Connecticut,CT,state auditor,2026 Connecticut State Comptroller election,Candidate,Jennifer S. Tooker,Republican,470787,37.03,False,False,2026 Connecticut State Comptroller election
 2026,Connecticut,CT,state auditor,2026 Connecticut State Comptroller election,Total,,,1271265,100.0,False,False,2026 Connecticut State Comptroller election
-2026,Connecticut,CT,state treasurer,2026 Connecticut State Treasurer election,Winning,Erick Russell,Total,767078,60.28,True,True,2026 Connecticut State Treasurer election
-2026,Connecticut,CT,state treasurer,2026 Connecticut State Treasurer election,Candidate,Erick Russell,Democratic,731711,57.5,False,False,2026 Connecticut State Treasurer election
+2026,Connecticut,CT,state treasurer,2026 Connecticut State Treasurer election,Winning,Erick Russell,Total,767079,60.28,True,True,2026 Connecticut State Treasurer election
+2026,Connecticut,CT,state treasurer,2026 Connecticut State Treasurer election,Candidate,Erick Russell,Democratic,731712,57.5,False,False,2026 Connecticut State Treasurer election
 2026,Connecticut,CT,state treasurer,2026 Connecticut State Treasurer election,Candidate,Fred Wilms,Republican,480801,37.77,False,False,2026 Connecticut State Treasurer election
 2026,Connecticut,CT,state treasurer,2026 Connecticut State Treasurer election,Total,,,1272641,100.0,False,False,2026 Connecticut State Treasurer election
 2026,Connecticut,CT,governor,2026 Connecticut gubernatorial election,Winning,Ned Lamont,Total,772250,59.56,True,True,2026 Connecticut gubernatorial election
@@ -311,8 +311,8 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Indiana,IN,secretary of state,2026 Indiana Secretary of State election,Candidate,Max Engling,Republican,829083,42.61,False,False,2026 Indiana Secretary of State election
 2026,Indiana,IN,secretary of state,2026 Indiana Secretary of State election,Candidate,Greg Ballard,Lincoln,70068,3.6,False,False,2026 Indiana Secretary of State election
 2026,Indiana,IN,secretary of state,2026 Indiana Secretary of State election,Candidate,Lauri Shillings,Libertarian,38663,1.99,False,False,2026 Indiana Secretary of State election
-2026,Indiana,IN,secretary of state,2026 Indiana Secretary of State election,Write-in,,,136,0.01,False,False,2026 Indiana Secretary of State election
-2026,Indiana,IN,secretary of state,2026 Indiana Secretary of State election,Total,,,1945765,100.0,False,False,2026 Indiana Secretary of State election
+2026,Indiana,IN,secretary of state,2026 Indiana Secretary of State election,Write-in,,,139,0.01,False,False,2026 Indiana Secretary of State election
+2026,Indiana,IN,secretary of state,2026 Indiana Secretary of State election,Total,,,1945768,100.0,False,False,2026 Indiana Secretary of State election
 2026,Indiana,IN,state auditor,2026 Indiana State Comptroller election,Winning,Jessica Bailey,Democratic,959833,49.84,True,False,2026 Indiana State Comptroller election
 2026,Indiana,IN,state auditor,2026 Indiana State Comptroller election,Candidate,Elise Nieshalla,Republican,909968,47.25,False,True,2026 Indiana State Comptroller election
 2026,Indiana,IN,state auditor,2026 Indiana State Comptroller election,Candidate,John Schick,Libertarian,55948,2.91,False,False,2026 Indiana State Comptroller election
@@ -497,12 +497,7 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Michigan,MI,governor,2026 Michigan gubernatorial election,Candidate,Anthony Hudson,Libertarian,44497,0.93,False,False,2026 Michigan gubernatorial election
 2026,Michigan,MI,governor,2026 Michigan gubernatorial election,Candidate,Donna Brandenburg,U.s. Taxpayers,20140,0.42,False,False,2026 Michigan gubernatorial election
 2026,Michigan,MI,governor,2026 Michigan gubernatorial election,Candidate,Douglas Campbell,Green,17624,0.37,False,False,2026 Michigan gubernatorial election
-2026,Michigan,MI,governor,2026 Michigan gubernatorial election,Candidate,Kimberly Ruby-Ann Thomas (write-in),Independent,24,0.0,False,False,2026 Michigan gubernatorial election
-2026,Michigan,MI,governor,2026 Michigan gubernatorial election,Candidate,Evan Sebastian Space (write-in),Independent,13,0.0,False,False,2026 Michigan gubernatorial election
-2026,Michigan,MI,governor,2026 Michigan gubernatorial election,Candidate,Cecelia Lea Adkins (write-in),Independent,2,0.0,False,False,2026 Michigan gubernatorial election
-2026,Michigan,MI,governor,2026 Michigan gubernatorial election,Candidate,Joseph Michael Hunt (write-in),Independent,2,0.0,False,False,2026 Michigan gubernatorial election
-2026,Michigan,MI,governor,2026 Michigan gubernatorial election,Candidate,William James Stahl (write-in),Independent,2,0.0,False,False,2026 Michigan gubernatorial election
-2026,Michigan,MI,governor,2026 Michigan gubernatorial election,Candidate,Justin Paul Blackburn (write-in),Independent,1,0.0,False,False,2026 Michigan gubernatorial election
+2026,Michigan,MI,governor,2026 Michigan gubernatorial election,Write-in,,,44,0.0,False,False,2026 Michigan gubernatorial election
 2026,Michigan,MI,governor,2026 Michigan gubernatorial election,Total,,,4792122,100.0,False,False,2026 Michigan gubernatorial election
 2026,Minnesota,MN,attorney general,2026 Minnesota Attorney General election,Winning,Keith Ellison,Minnesota Democratic–farmer–labor,1521927,54.31,True,True,2026 Minnesota Attorney General election
 2026,Minnesota,MN,attorney general,2026 Minnesota Attorney General election,Candidate,Ronald J. Schutz,Republican,1276321,45.54,False,False,2026 Minnesota Attorney General election

@@ -44061,109 +44061,146 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Arizona,AZ,State House,30,general,Mike Gannuscio,Republican,55763.0,42.11,True,False
 2026,Arizona,AZ,State House,30,general,David Rose,Republican,53355.0,40.3,True,False
 2026,Arizona,AZ,State House,30,general,Brian McMahan,Democratic,23292.0,17.59,False,False
-2026,Arkansas,AR,State House,35,general,Audrey P. Willis,Democratic,344.0,60.88,True,False
-2026,Arkansas,AR,State House,35,general,Joyce Ann Gray,Democratic,221.0,39.12,False,False
-2026,Arkansas,AR,State House,46,general,Tonya Fletcher,Republican,1497.0,31.49,True,False
-2026,Arkansas,AR,State House,46,general,Curtis Varnell,Republican,1496.0,31.47,False,False
-2026,Arkansas,AR,State House,52,general,Brent Montgomery,Republican,1290.0,50.41,True,False
-2026,Arkansas,AR,State House,52,general,Kristain Thompson,Republican,1269.0,49.59,False,False
-2026,Arkansas,AR,State House,1,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,2,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,3,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,4,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,5,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,6,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,7,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,8,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,9,general,Dem Hold,Democratic,,,True,False
-2026,Arkansas,AR,State House,10,general,Dem Gain,Republican,,,True,False
-2026,Arkansas,AR,State House,11,general,Dem Gain,Republican,,,True,False
-2026,Arkansas,AR,State House,12,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,13,general,Dem Gain,Republican,,,True,False
-2026,Arkansas,AR,State House,14,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,15,general,Dem Gain,Republican,,,True,False
-2026,Arkansas,AR,State House,16,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,17,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,18,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,19,general,Dem Gain,Republican,,,True,False
-2026,Arkansas,AR,State House,20,general,Dem Hold,Democratic,,,True,False
-2026,Arkansas,AR,State House,21,general,Dem Hold,Democratic,,,True,False
-2026,Arkansas,AR,State House,22,general,Dem Hold,Democratic,,,True,False
-2026,Arkansas,AR,State House,23,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,24,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,25,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,26,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,27,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,28,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,29,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,30,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,31,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,32,general,Dem Gain,Republican,,,True,False
-2026,Arkansas,AR,State House,33,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,34,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,36,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,37,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,38,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,39,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,40,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,41,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,42,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,43,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,44,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,45,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,47,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,48,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,49,general,Dem Hold,Democratic,,,True,False
-2026,Arkansas,AR,State House,50,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,51,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,53,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,54,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,55,general,Dem Gain,Republican,,,True,False
-2026,Arkansas,AR,State House,56,general,Dem Hold,Democratic,,,True,False
-2026,Arkansas,AR,State House,57,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,58,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,59,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,60,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,61,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,62,general,Dem Gain,Republican,,,True,False
-2026,Arkansas,AR,State House,63,general,Dem Hold,Democratic,,,True,False
-2026,Arkansas,AR,State House,64,general,Dem Hold,Democratic,,,True,False
-2026,Arkansas,AR,State House,65,general,Dem Hold,Democratic,,,True,False
-2026,Arkansas,AR,State House,66,general,Dem Hold,Democratic,,,True,False
-2026,Arkansas,AR,State House,67,general,Dem Gain,Republican,,,True,False
-2026,Arkansas,AR,State House,68,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,69,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,70,general,Dem Hold,Democratic,,,True,False
-2026,Arkansas,AR,State House,71,general,Dem Gain,Republican,,,True,False
-2026,Arkansas,AR,State House,72,general,Dem Hold,Democratic,,,True,False
-2026,Arkansas,AR,State House,73,general,Dem Hold,Democratic,,,True,False
-2026,Arkansas,AR,State House,74,general,Dem Hold,Democratic,,,True,False
-2026,Arkansas,AR,State House,75,general,Dem Hold,Democratic,,,True,False
-2026,Arkansas,AR,State House,76,general,Dem Hold,Democratic,,,True,False
-2026,Arkansas,AR,State House,77,general,Dem Hold,Democratic,,,True,False
-2026,Arkansas,AR,State House,78,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,79,general,Dem Hold,Democratic,,,True,False
-2026,Arkansas,AR,State House,80,general,Dem Hold,Democratic,,,True,False
-2026,Arkansas,AR,State House,81,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,82,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,83,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,84,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,85,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,86,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,87,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,88,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,89,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,90,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,91,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,92,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,93,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,94,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,95,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,96,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,97,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,98,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,99,general,Rep Hold,Republican,,,True,False
-2026,Arkansas,AR,State House,100,general,},Republican,,,True,False
+2026,Arkansas,AR,State House,1,general,Mark Nichols,Republican,6369.0,100.0,True,False
+2026,Arkansas,AR,State House,2,general,Trey Steimel,Republican,7480.0,100.0,True,True
+2026,Arkansas,AR,State House,3,general,Stetson Painter,Republican,7925.0,76.13,True,True
+2026,Arkansas,AR,State House,3,general,Carrie Huddleston,Democratic,2485.0,23.87,False,False
+2026,Arkansas,AR,State House,4,general,Jason Nazarenko,Republican,8634.0,100.0,True,True
+2026,Arkansas,AR,State House,5,general,Mike Bishop,Republican,8162.0,100.0,True,False
+2026,Arkansas,AR,State House,6,general,Cody Rogers,Republican,7250.0,100.0,True,False
+2026,Arkansas,AR,State House,7,general,Brit McKenzie,Republican,6125.0,100.0,True,True
+2026,Arkansas,AR,State House,8,general,Brian Armas,Republican,8702.0,100.0,True,False
+2026,Arkansas,AR,State House,8,special general,Kara Armas,Republican,7070.0,59.71,True,False
+2026,Arkansas,AR,State House,8,special general,Parker John Stohlton,Democratic,4771.0,40.29,False,False
+2026,Arkansas,AR,State House,9,general,Diana Gonzales Worthen,Democratic,2949.0,69.54,True,True
+2026,Arkansas,AR,State House,9,general,Matt Goff,Republican,1292.0,30.46,False,False
+2026,Arkansas,AR,State House,10,general,Jacob Allen,Democratic,5946.0,50.92,True,False
+2026,Arkansas,AR,State House,10,general,Mindy McAlindon,Republican,5730.0,49.08,False,True
+2026,Arkansas,AR,State House,11,general,Rey Hernandez,Democratic,3341.0,52.34,True,False
+2026,Arkansas,AR,State House,11,general,Rebecca Burkes,Republican,3042.0,47.66,False,True
+2026,Arkansas,AR,State House,12,general,Hope Hendren Duke,Republican,11151.0,100.0,True,True
+2026,Arkansas,AR,State House,13,general,Mitchell Smith,Democratic,4466.0,55.06,True,False
+2026,Arkansas,AR,State House,13,general,Scott Richardson,Republican,3645.0,44.94,False,True
+2026,Arkansas,AR,State House,14,general,Nick Burkes,Republican,5289.0,51.76,True,True
+2026,Arkansas,AR,State House,14,general,Timothy J. Heron Jr.,Democratic,4930.0,48.24,False,False
+2026,Arkansas,AR,State House,15,general,Daniel Holtmeyer,Democratic,4289.0,53.78,True,False
+2026,Arkansas,AR,State House,15,general,John P. Carr,Republican,3686.0,46.22,False,True
+2026,Arkansas,AR,State House,16,general,Kendon Underwood,Republican,7309.0,58.18,True,True
+2026,Arkansas,AR,State House,16,general,Letisha Hinds,Democratic,5253.0,41.82,False,False
+2026,Arkansas,AR,State House,17,general,Randy Torres,Republican,6837.0,100.0,True,True
+2026,Arkansas,AR,State House,18,general,Robin Lundstrum,Republican,8011.0,100.0,True,True
+2026,Arkansas,AR,State House,19,general,Jamie Atkinson,Democratic,5111.0,55.82,True,False
+2026,Arkansas,AR,State House,19,general,Steve Unger,Republican,4045.0,44.18,False,True
+2026,Arkansas,AR,State House,20,general,Max Deitchler,Democratic,8980.0,100.0,True,False
+2026,Arkansas,AR,State House,21,general,Nicole Clowney,Democratic,5375.0,100.0,True,True
+2026,Arkansas,AR,State House,22,general,David Whitaker,Democratic,6638.0,100.0,True,True
+2026,Arkansas,AR,State House,23,general,Kendra Moore,Republican,6053.0,56.95,True,True
+2026,Arkansas,AR,State House,23,general,Laura Marsh,Independent,4576.0,43.05,False,False
+2026,Arkansas,AR,State House,24,general,Charlene Fite,Republican,6771.0,77.89,True,False
+2026,Arkansas,AR,State House,24,general,Ryan Intchauspe,Democratic,1922.0,22.11,False,False
+2026,Arkansas,AR,State House,25,general,Chad Puryear,Republican,7134.0,64.25,True,True
+2026,Arkansas,AR,State House,25,general,Courtney King,Democratic,3969.0,35.75,False,False
+2026,Arkansas,AR,State House,26,general,James Eaton,Republican,7477.0,100.0,True,True
+2026,Arkansas,AR,State House,27,general,Steven Walker,Republican,9294.0,100.0,True,True
+2026,Arkansas,AR,State House,28,general,Bart Schulz,Republican,7635.0,100.0,True,True
+2026,Arkansas,AR,State House,29,general,Rick McClure,Republican,5300.0,70.41,True,True
+2026,Arkansas,AR,State House,29,general,Deonna Morgan,Democratic,2227.0,29.59,False,False
+2026,Arkansas,AR,State House,30,general,Josh Longmire,Republican,6508.0,100.0,True,False
+2026,Arkansas,AR,State House,31,general,Jimmy Gazaway,Republican,6181.0,100.0,True,True
+2026,Arkansas,AR,State House,32,general,Erika Askeland,Democratic,3549.0,50.77,True,False
+2026,Arkansas,AR,State House,32,general,Jack Ladyman,Republican,3441.0,49.23,False,True
+2026,Arkansas,AR,State House,33,general,Jon Milligan,Republican,6214.0,100.0,True,True
+2026,Arkansas,AR,State House,34,general,Joey L. Carr,Republican,2949.0,51.97,True,True
+2026,Arkansas,AR,State House,34,general,Michael Middlebrook,Democratic,2725.0,48.03,False,False
+2026,Arkansas,AR,State House,35,general,Audrey Willis,Democratic,4231.0,57.71,True,False
+2026,Arkansas,AR,State House,35,general,Robert Thorne Jr.,Republican,3100.0,42.29,False,False
+2026,Arkansas,AR,State House,36,general,Johnny Rye,Republican,3412.0,59.0,True,True
+2026,Arkansas,AR,State House,36,general,Shamal C. Carter,Democratic,2371.0,41.0,False,False
+2026,Arkansas,AR,State House,37,general,Steve Hollowell,Republican,6267.0,100.0,True,True
+2026,Arkansas,AR,State House,38,general,Dwight Tosh,Republican,7052.0,100.0,True,True
+2026,Arkansas,AR,State House,39,general,Wayne Long,Republican,5961.0,100.0,True,True
+2026,Arkansas,AR,State House,40,general,Shad Pearce,Republican,6577.0,100.0,True,True
+2026,Arkansas,AR,State House,41,general,Alyssa Brown,Republican,10182.0,100.0,True,True
+2026,Arkansas,AR,State House,42,general,Jeremy Riddle,Republican,9753.0,100.0,True,False
+2026,Arkansas,AR,State House,43,general,Rick Beck,Republican,8165.0,100.0,True,True
+2026,Arkansas,AR,State House,44,general,Bill Teeter,Republican,7589.0,100.0,True,True
+2026,Arkansas,AR,State House,45,general,Aaron Pilkington,Republican,5259.0,63.78,True,True
+2026,Arkansas,AR,State House,45,general,Debra Hobbs,Independent,2986.0,36.22,False,False
+2026,Arkansas,AR,State House,46,general,Tonya Fletcher,Republican,7550.0,100.0,True,False
+2026,Arkansas,AR,State House,47,general,Lee Johnson,Republican,8461.0,100.0,True,True
+2026,Arkansas,AR,State House,48,general,Ryan Rose,Republican,4410.0,69.75,True,True
+2026,Arkansas,AR,State House,48,general,Orion Jackson,Libertarian,1913.0,30.25,False,False
+2026,Arkansas,AR,State House,49,general,Jay Richardson,Democratic,2905.0,100.0,True,True
+2026,Arkansas,AR,State House,50,general,Zachary Gramlich,Republican,4281.0,56.51,True,True
+2026,Arkansas,AR,State House,50,general,Wendy Peer,Democratic,3294.0,43.49,False,False
+2026,Arkansas,AR,State House,51,general,Cindy Crawford,Republican,6172.0,62.3,True,True
+2026,Arkansas,AR,State House,51,general,Jane-Ellen Udouj-Kutchka,Democratic,3735.0,37.7,False,False
+2026,Arkansas,AR,State House,52,general,Brent Montgomery,Republican,6775.0,100.0,True,False
+2026,Arkansas,AR,State House,53,general,Matt Duffield,Republican,4015.0,60.97,True,True
+2026,Arkansas,AR,State House,53,general,Jennifer Lewter,Democratic,2570.0,39.03,False,False
+2026,Arkansas,AR,State House,54,general,Mary Bentley,Republican,6325.0,63.5,True,True
+2026,Arkansas,AR,State House,54,general,Doug Corbitt,Democratic,3636.0,36.5,False,False
+2026,Arkansas,AR,State House,55,general,Cynthia Nations,Democratic,4789.0,51.54,True,False
+2026,Arkansas,AR,State House,55,general,Matthew Brown,Republican,4502.0,48.46,False,True
+2026,Arkansas,AR,State House,56,general,Steve Magie,Democratic,5162.0,60.87,True,True
+2026,Arkansas,AR,State House,56,general,Mark Brannan,Republican,3319.0,39.13,False,False
+2026,Arkansas,AR,State House,57,general,Cameron Cooper,Republican,9090.0,100.0,True,True
+2026,Arkansas,AR,State House,58,general,Les Eaves,Republican,6463.0,74.31,True,True
+2026,Arkansas,AR,State House,58,general,Jocelyn Fry,Libertarian,2234.0,25.69,False,False
+2026,Arkansas,AR,State House,59,general,Jim Wooten,Republican,7391.0,100.0,True,True
+2026,Arkansas,AR,State House,60,general,Roger Lynch,Republican,6289.0,66.83,True,True
+2026,Arkansas,AR,State House,60,general,Beverly Coleman-Keown,Democratic,2175.0,23.11,False,False
+2026,Arkansas,AR,State House,60,general,Quendy Gibbins Medlin,Independent,946.0,10.05,False,False
+2026,Arkansas,AR,State House,61,general,Jeremiah Moore,Republican,5438.0,71.65,True,True
+2026,Arkansas,AR,State House,61,general,Garrett Sheeks,Libertarian,2152.0,28.35,False,False
+2026,Arkansas,AR,State House,62,general,Dexter Miller,Democratic,4044.0,54.13,True,False
+2026,Arkansas,AR,State House,62,general,Mark McElroy,Republican,3427.0,45.87,False,True
+2026,Arkansas,AR,State House,63,general,Lincoln Barnett,Democratic,4726.0,100.0,True,True
+2026,Arkansas,AR,State House,64,general,Ken Ferguson,Democratic,6635.0,100.0,True,True
+2026,Arkansas,AR,State House,65,general,Glenn Barnes,Democratic,5363.0,100.0,True,True
+2026,Arkansas,AR,State House,66,general,Mark Perry,Democratic,6316.0,100.0,True,True
+2026,Arkansas,AR,State House,67,general,Cade Eberly,Democratic,5886.0,55.64,True,False
+2026,Arkansas,AR,State House,67,general,Karilyn Brown,Republican,4693.0,44.36,False,True
+2026,Arkansas,AR,State House,68,general,Brian S. Evans,Republican,8138.0,100.0,True,True
+2026,Arkansas,AR,State House,69,general,David Ray,Republican,5477.0,61.47,True,True
+2026,Arkansas,AR,State House,69,general,Dean Hunter,Democratic,3433.0,38.53,False,False
+2026,Arkansas,AR,State House,70,general,Alex Holladay,Democratic,6989.0,54.67,True,True
+2026,Arkansas,AR,State House,70,general,Bo Renshaw,Republican,5794.0,45.33,False,False
+2026,Arkansas,AR,State House,71,general,Cassandra Mayes,Democratic,6039.0,55.45,True,False
+2026,Arkansas,AR,State House,71,general,Stephen Bright,Republican,4852.0,44.55,False,False
+2026,Arkansas,AR,State House,72,general,Talesha Dokes,Democratic,5344.0,100.0,True,False
+2026,Arkansas,AR,State House,73,general,Andrew Collins,Democratic,10375.0,100.0,True,True
+2026,Arkansas,AR,State House,74,general,Tippi McCullough,Democratic,10050.0,100.0,True,True
+2026,Arkansas,AR,State House,75,general,Ashley Hudson,Democratic,7606.0,61.66,True,True
+2026,Arkansas,AR,State House,75,general,Hunter Sadler,Republican,4730.0,38.34,False,False
+2026,Arkansas,AR,State House,76,general,Joy Springer,Democratic,6132.0,92.36,True,True
+2026,Arkansas,AR,State House,76,general,Isbac Ceja,Republican,507.0,7.64,False,False
+2026,Arkansas,AR,State House,77,general,Steven Person,Democratic,7517.0,100.0,True,False
+2026,Arkansas,AR,State House,78,general,Keith Brooks,Republican,10290.0,100.0,True,True
+2026,Arkansas,AR,State House,79,general,Michael Mason,Democratic,5704.0,100.0,True,False
+2026,Arkansas,AR,State House,80,general,Denise Ennett,Democratic,6179.0,86.55,True,True
+2026,Arkansas,AR,State House,80,general,Daniel Stuckey,Libertarian,960.0,13.45,False,False
+2026,Arkansas,AR,State House,81,general,R. J. Hawk,Republican,4590.0,50.52,True,True
+2026,Arkansas,AR,State House,81,general,Gina Thomas-Littlejohn,Democratic,4496.0,49.48,False,False
+2026,Arkansas,AR,State House,82,general,Tony Furman,Republican,6433.0,100.0,True,True
+2026,Arkansas,AR,State House,83,general,Paul Childress,Republican,12167.0,100.0,True,True
+2026,Arkansas,AR,State House,84,general,Les Warren,Republican,5984.0,100.0,True,True
+2026,Arkansas,AR,State House,85,general,Richard McGrew,Republican,8011.0,100.0,True,True
+2026,Arkansas,AR,State House,86,general,John Maddox,Republican,7771.0,100.0,True,True
+2026,Arkansas,AR,State House,87,general,DeAnn Vaught,Republican,6258.0,100.0,True,True
+2026,Arkansas,AR,State House,88,general,Dolly Henley,Republican,5255.0,100.0,True,True
+2026,Arkansas,AR,State House,89,general,Justin Gonzales,Republican,7073.0,100.0,True,True
+2026,Arkansas,AR,State House,90,general,Richard Womack,Republican,7035.0,100.0,True,True
+2026,Arkansas,AR,State House,91,general,Bruce Cozart,Republican,6448.0,100.0,True,True
+2026,Arkansas,AR,State House,92,general,Dawn Creekmore,Republican,8299.0,100.0,True,False
+2026,Arkansas,AR,State House,93,general,Mike Holcomb,Republican,7663.0,100.0,True,True
+2026,Arkansas,AR,State House,94,general,John Kyle Day,Republican,6130.0,100.0,True,False
+2026,Arkansas,AR,State House,95,general,Howard Beaty,Republican,6622.0,100.0,True,True
+2026,Arkansas,AR,State House,96,general,Sonia Eubanks Barker,Republican,6020.0,100.0,True,True
+2026,Arkansas,AR,State House,97,general,Jim Andrews,Republican,6861.0,100.0,True,False
+2026,Arkansas,AR,State House,98,general,Wade Andrews,Republican,6363.0,100.0,True,True
+2026,Arkansas,AR,State House,99,general,Beth Baker,Republican,7204.0,100.0,True,False
+2026,Arkansas,AR,State House,100,general,Carol Dalby,Republican,5646.0,100.0,True,True
 2026,California,CA,State House,1,general,Heather Hadwick,Republican,124397.0,58.4,True,True
 2026,California,CA,State House,1,general,Dianna Margaret James,Democratic,88500.0,41.6,False,False
 2026,California,CA,State House,2,general,Chris Rogers,Democratic,147988.0,71.3,True,True
@@ -45125,8 +45162,8 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Georgia,GA,State House,158,general,Butch Parrish,Republican,15706.0,100.0,True,True
 2026,Georgia,GA,State House,159,general,Jon G. Burns,Republican,17561.0,100.0,True,True
 2026,Georgia,GA,State House,160,general,Lehman Franklin,Republican,13487.0,100.0,True,True
-2026,Georgia,GA,State House,161,general,David Dillie,Democratic,11488.0,51.8,True,False
-2026,Georgia,GA,State House,161,general,Bill Hitchens,Republican,10670.0,48.2,False,True
+2026,Georgia,GA,State House,161,general,David Dillie (disqualified),Democratic,11488.0,51.8,False,False
+2026,Georgia,GA,State House,161,general,Bill Hitchens,Republican,10670.0,48.2,True,True
 2026,Georgia,GA,State House,162,general,Orlando Scott,Democratic,16231.0,100.0,True,False
 2026,Georgia,GA,State House,163,general,Anne Allen Westbrook,Democratic,17297.0,100.0,True,True
 2026,Georgia,GA,State House,164,general,Stephanie Burgess,Democratic,12461.0,52.6,True,False
@@ -49541,7 +49578,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Texas,TX,State House,65,general,Detrick DeBurr,Democratic,42108.0,47.02,False,False
 2026,Texas,TX,State House,66,general,Matt Shaheen,Republican,47617.0,55.34,True,True
 2026,Texas,TX,State House,66,general,Sandeep Srivastava,Democratic,38425.0,44.66,False,False
-2026,Texas,TX,State House,67,general,Jeff Leach,Republican,42768.0,50.07,True,True
+2026,Texas,TX,State House,67,general,Jeff Leach (politician),Republican,42768.0,50.07,True,True
 2026,Texas,TX,State House,67,general,Jordan Wheatley,Democratic,42640.0,49.93,False,False
 2026,Texas,TX,State House,68,general,David Spiller,Republican,61871.0,82.78,True,True
 2026,Texas,TX,State House,68,general,Jasmine Henderson,Democratic,12871.0,17.22,False,False
@@ -50121,16 +50158,16 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Washington,WA,State House,POSITION 1,general,Andrew Engell,Republican,50333.0,96.2,True,True
 2026,Washington,WA,State House,POSITION 2,general,Hunter Abell,Republican,49823.0,96.3,True,True
 2026,Washington,WA,State House,POSITION 1,general,Stephanie Barnard,Republican,40479.0,96.6,True,True
-2026,Washington,WA,State House,POSITION 2,general,April Connors,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,Mary Dye,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 2,general,Joe Schmick,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 2,general,Karina Wallace,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,Clyde Shavers,Democratic,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,"Robert ""Chili"" Hicks",Republican,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Dave Paul,Democratic,,,False,True
-2026,Washington,WA,State House,POSITION 2,general,Tim Hazelo,Republican,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,David Hackney,Democratic,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,Ashley Fedan,Democratic,,,False,False
+2026,Washington,WA,State House,POSITION 2,general,April Connors,Republican,40538.0,96.5,True,True
+2026,Washington,WA,State House,POSITION 1,general,Mary Dye,Republican,46533.0,93.3,True,True
+2026,Washington,WA,State House,POSITION 2,general,Joe Schmick,Republican,40477.0,60.8,True,True
+2026,Washington,WA,State House,POSITION 2,general,Karina Wallace,Democratic,25978.0,39.0,False,False
+2026,Washington,WA,State House,POSITION 1,general,Clyde Shavers,Democratic,43320.0,56.6,True,True
+2026,Washington,WA,State House,POSITION 1,general,"Robert ""Chili"" Hicks",Republican,33155.0,43.3,False,False
+2026,Washington,WA,State House,POSITION 2,general,Dave Paul,Democratic,44619.0,58.4,True,True
+2026,Washington,WA,State House,POSITION 2,general,Tim Hazelo,Republican,31682.0,41.5,False,False
+2026,Washington,WA,State House,POSITION 1,general,David Hackney,Democratic,25018.0,57.0,True,True
+2026,Washington,WA,State House,POSITION 1,general,Ashley Fedan,Democratic,17619.0,40.1,False,False
 2026,Washington,WA,State House,POSITION 2,general,Steve Bergquist,Democratic,,,False,True
 2026,Washington,WA,State House,POSITION 1,general,Brian Burnett,Republican,,,False,True
 2026,Washington,WA,State House,POSITION 1,general,Stacy Willoughby,Democratic,,,False,False

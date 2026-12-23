@@ -253,13 +253,13 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2018,New Mexico,NM,governor,2018 New Mexico gubernatorial election,Winning,Michelle Lujan Grisham,Democratic,398368,57.2,True,False,2018 New Mexico gubernatorial election
 2018,New Mexico,NM,governor,2018 New Mexico gubernatorial election,Candidate,Steve Pearce,Republican,298091,42.8,False,False,2018 New Mexico gubernatorial election
 2018,New Mexico,NM,governor,2018 New Mexico gubernatorial election,Total,,,696459,100.0,False,False,2018 New Mexico gubernatorial election
-2018,New York,NY,attorney general,"New York Attorney General election, 2018",Candidate,Letitia James,Democratic,3497213,58.35,False,False,2018 New York Attorney General election
-2018,New York,NY,attorney general,"New York Attorney General election, 2018",Candidate,Keith Wofford,Republican,1851510,30.89,False,False,2018 New York Attorney General election
-2018,New York,NY,attorney general,"New York Attorney General election, 2018",Candidate,Michael Sussman,Green,72512,1.21,False,False,2018 New York Attorney General election
-2018,New York,NY,attorney general,"New York Attorney General election, 2018",Candidate,Christopher Garvey,Libertarian,43767,0.73,False,False,2018 New York Attorney General election
-2018,New York,NY,attorney general,"New York Attorney General election, 2018",Candidate,Nancy Sliwa,Reform,26441,0.44,False,False,2018 New York Attorney General election
-2018,New York,NY,attorney general,"New York Attorney General election, 2018",Write-in,Write-ins,Write-ins,2958,0.05,False,False,2018 New York Attorney General election
-2018,New York,NY,attorney general,"New York Attorney General election, 2018",Total,,,5993517,100.0,False,False,2018 New York Attorney General election
+2018,New York,NY,attorney general,2018 New York Attorney General election,Candidate,Letitia James,Democratic,3497213,58.35,False,False,2018 New York Attorney General election
+2018,New York,NY,attorney general,2018 New York Attorney General election,Candidate,Keith Wofford,New York Republican State Committee,1851510,30.89,False,False,2018 New York Attorney General election
+2018,New York,NY,attorney general,2018 New York Attorney General election,Candidate,Michael Sussman,Green,72512,1.21,False,False,2018 New York Attorney General election
+2018,New York,NY,attorney general,2018 New York Attorney General election,Candidate,Christopher Garvey,Libertarian,43767,0.73,False,False,2018 New York Attorney General election
+2018,New York,NY,attorney general,2018 New York Attorney General election,Candidate,Nancy Sliwa,Reform,26441,0.44,False,False,2018 New York Attorney General election
+2018,New York,NY,attorney general,2018 New York Attorney General election,Write-in,,,2958,0.05,False,False,2018 New York Attorney General election
+2018,New York,NY,attorney general,2018 New York Attorney General election,Total,,,5993517,100.0,False,False,2018 New York Attorney General election
 2018,New York,NY,governor,2018 New York gubernatorial election,Winning,Andrew Cuomo,Total,3635340,59.55,True,True,2018 New York gubernatorial election
 2018,New York,NY,governor,2018 New York gubernatorial election,Candidate,Andrew Cuomo,Democratic,3424416,56.09,False,False,2018 New York gubernatorial election
 2018,New York,NY,governor,2018 New York gubernatorial election,Candidate,Marc Molinaro,Republican,1926485,31.56,False,False,2018 New York gubernatorial election
@@ -295,12 +295,11 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2018,Oregon,OR,governor,"Oregon gubernatorial election, 2018",Candidate,Chris Henry,Progressive,11013,0.59,False,False,2018 Oregon gubernatorial election
 2018,Oregon,OR,governor,"Oregon gubernatorial election, 2018",Write-in,,,3034,0.16,False,False,2018 Oregon gubernatorial election
 2018,Oregon,OR,governor,"Oregon gubernatorial election, 2018",Total,,,1866997,100.0,False,False,2018 Oregon gubernatorial election
-2018,Pennsylvania,PA,governor,2018 Pennsylvania gubernatorial election,Winning,Tom Wolf (incumbent) John Fetterman,Democratic,2895652,57.74,True,False,2018 Pennsylvania gubernatorial election
-2018,Pennsylvania,PA,governor,2018 Pennsylvania gubernatorial election,Candidate,Scott Wagner Jeff Bartos,Republican,2039882,40.67,False,False,2018 Pennsylvania gubernatorial election
+2018,Pennsylvania,PA,governor,2018 Pennsylvania gubernatorial election,Winning,Tom Wolf (incumbent) John Fetterman,Democratic,2895652,57.77,True,False,2018 Pennsylvania gubernatorial election
+2018,Pennsylvania,PA,governor,2018 Pennsylvania gubernatorial election,Candidate,Scott Wagner Jeff Bartos,Republican,2039882,40.7,False,False,2018 Pennsylvania gubernatorial election
 2018,Pennsylvania,PA,governor,2018 Pennsylvania gubernatorial election,Candidate,Ken Krawchuk Kathleen Smith,Libertarian,49229,0.98,False,False,2018 Pennsylvania gubernatorial election
 2018,Pennsylvania,PA,governor,2018 Pennsylvania gubernatorial election,Candidate,Paul Glover Jocolyn Bowser-Bostick,Green,27792,0.55,False,False,2018 Pennsylvania gubernatorial election
-2018,Pennsylvania,PA,governor,2018 Pennsylvania gubernatorial election,Write-in,,,2706,0.05,False,False,2018 Pennsylvania gubernatorial election
-2018,Pennsylvania,PA,governor,2018 Pennsylvania gubernatorial election,Total,,,5015261,100.0,False,False,2018 Pennsylvania gubernatorial election
+2018,Pennsylvania,PA,governor,2018 Pennsylvania gubernatorial election,Total,,,5012555,100.0,False,False,2018 Pennsylvania gubernatorial election
 2018,Rhode Island,RI,governor,"Rhode Island gubernatorial election, 2018",Winning,Gina Raimondo,Democratic,198122,52.64,True,True,2018 Rhode Island gubernatorial election
 2018,Rhode Island,RI,governor,"Rhode Island gubernatorial election, 2018",Candidate,Allan Fung,Republican,139932,37.18,False,False,2018 Rhode Island gubernatorial election
 2018,Rhode Island,RI,governor,"Rhode Island gubernatorial election, 2018",Candidate,Joe Trillo,Independent,16532,4.39,False,False,2018 Rhode Island gubernatorial election

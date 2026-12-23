@@ -303,9 +303,9 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Connecticut,CT,governor,"May 16, 2026 Democratic convention results",Winning,Ned Lamont,Democratic,1468,74.6,True,True,2026 Connecticut gubernatorial election
 2026,Connecticut,CT,governor,"May 16, 2026 Democratic convention results",Candidate,Josh Elliott,Democratic,501,25.4,False,False,2026 Connecticut gubernatorial election
 2026,Connecticut,CT,governor,"May 16, 2026 Democratic convention results",Total,,,1969,100.0,False,False,2026 Connecticut gubernatorial election
-2026,Connecticut,CT,governor,Democratic primary results,Winning,Ned Lamont,Democratic,126497,67.9,True,True,2026 Connecticut gubernatorial election
-2026,Connecticut,CT,governor,Democratic primary results,Candidate,Josh Elliott,Democratic,59849,32.1,False,False,2026 Connecticut gubernatorial election
-2026,Connecticut,CT,governor,Democratic primary results,Total,,,186346,100.0,False,False,2026 Connecticut gubernatorial election
+2026,Connecticut,CT,governor,Democratic primary results,Winning,Ned Lamont,Democratic,126213,67.83,True,True,2026 Connecticut gubernatorial election
+2026,Connecticut,CT,governor,Democratic primary results,Candidate,Josh Elliott,Democratic,59851,32.17,False,False,2026 Connecticut gubernatorial election
+2026,Connecticut,CT,governor,Democratic primary results,Total,,,186064,100.0,False,False,2026 Connecticut gubernatorial election
 2026,Delaware,DE,attorney general,Democratic primary results,Winning,Kathy Jennings,Democratic,61191,71.18,True,True,2026 Delaware Attorney General election
 2026,Delaware,DE,attorney general,Democratic primary results,Candidate,Dwayne Bensing,Democratic,20359,23.68,False,False,2026 Delaware Attorney General election
 2026,Delaware,DE,attorney general,Democratic primary results,Candidate,Patty Rickman,Democratic,4417,5.14,False,False,2026 Delaware Attorney General election
@@ -666,8 +666,8 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Massachusetts,MA,attorney general,Democratic primary results,Winning,Andrea Campbell,Democratic,742871,99.3,True,True,2026 Massachusetts Attorney General election
 2026,Massachusetts,MA,attorney general,Democratic primary results,Write-in,,,5222,0.7,False,False,2026 Massachusetts Attorney General election
 2026,Massachusetts,MA,attorney general,Democratic primary results,Total,,,748093,100.0,False,False,2026 Massachusetts Attorney General election
-2026,Massachusetts,MA,attorney general,Republican primary results,Winning,Michael Walsh,Republican,214932,99.4,True,False,2026 Massachusetts Attorney General election
-2026,Massachusetts,MA,attorney general,Republican primary results,Write-in,,,1317,0.6,False,False,2026 Massachusetts Attorney General election
+2026,Massachusetts,MA,attorney general,Republican primary results,Winning,Michael Walsh,Republican,214932,99.39,True,False,2026 Massachusetts Attorney General election
+2026,Massachusetts,MA,attorney general,Republican primary results,Write-in,,,1317,0.61,False,False,2026 Massachusetts Attorney General election
 2026,Massachusetts,MA,attorney general,Republican primary results,Total,,,216249,100.0,False,False,2026 Massachusetts Attorney General election
 2026,Massachusetts,MA,governor's council,District 1 – Democratic primary results,Winning,Joseph Ferreira,Democratic,85508,99.9,True,True,2026 Massachusetts Governor's Council election
 2026,Massachusetts,MA,governor's council,District 1 – Democratic primary results,Write-in,,,127,0.1,False,False,2026 Massachusetts Governor's Council election
@@ -706,26 +706,26 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Massachusetts,MA,governor's council,District 8 – Democratic primary results,Candidate,Mike Fenton,Democratic,38508,37.9,False,False,2026 Massachusetts Governor's Council election
 2026,Massachusetts,MA,governor's council,District 8 – Democratic primary results,Write-in,,,105,0.1,False,False,2026 Massachusetts Governor's Council election
 2026,Massachusetts,MA,governor's council,District 8 – Democratic primary results,Total,,,101527,100.0,False,False,2026 Massachusetts Governor's Council election
-2026,Massachusetts,MA,state auditor,Democratic primary results,Winning,Diana DiZoglio,Democratic,724087,99.5,True,True,2026 Massachusetts State Auditor election
-2026,Massachusetts,MA,state auditor,Democratic primary results,Write-in,,,3299,0.5,False,False,2026 Massachusetts State Auditor election
+2026,Massachusetts,MA,state auditor,Democratic primary results,Winning,Diana DiZoglio,Democratic,724087,99.55,True,True,2026 Massachusetts State Auditor election
+2026,Massachusetts,MA,state auditor,Democratic primary results,Write-in,,,3299,0.45,False,False,2026 Massachusetts State Auditor election
 2026,Massachusetts,MA,state auditor,Democratic primary results,Total,,,727386,100.0,False,False,2026 Massachusetts State Auditor election
-2026,Massachusetts,MA,governor,Democratic primary results,Winning,Maura Healey,Democratic,767711,98.3,True,True,2026 Massachusetts gubernatorial election
-2026,Massachusetts,MA,governor,Democratic primary results,Write-in,,,12897,1.7,False,False,2026 Massachusetts gubernatorial election
+2026,Massachusetts,MA,governor,Democratic primary results,Winning,Maura Healey,Democratic,767711,98.35,True,True,2026 Massachusetts gubernatorial election
+2026,Massachusetts,MA,governor,Democratic primary results,Write-in,,,12897,1.65,False,False,2026 Massachusetts gubernatorial election
 2026,Massachusetts,MA,governor,Democratic primary results,Total,,,780608,100.0,False,False,2026 Massachusetts gubernatorial election
 2026,Massachusetts,MA,governor,Democratic primary results,Winning,Kim Driscoll,Democratic,745562,99.2,True,True,2026 Massachusetts gubernatorial election
 2026,Massachusetts,MA,governor,"Republican convention vote, April 25",Winning,Michael Minogue,Republican,1262,70.4,True,False,2026 Massachusetts gubernatorial election
 2026,Massachusetts,MA,governor,"Republican convention vote, April 25",Candidate,Brian Shortsleeve,Republican,278,15.5,False,False,2026 Massachusetts gubernatorial election
 2026,Massachusetts,MA,governor,"Republican convention vote, April 25",Candidate,Mike Kennealy,Republican,253,14.1,False,False,2026 Massachusetts gubernatorial election
 2026,Massachusetts,MA,governor,"Republican convention vote, April 25",Total,,,1793,100.0,False,False,2026 Massachusetts gubernatorial election
-2026,Massachusetts,MA,governor,Republican primary results,Winning,Michael Minogue,Republican,194758,75.6,True,False,2026 Massachusetts gubernatorial election
-2026,Massachusetts,MA,governor,Republican primary results,Candidate,Brian Shortsleeve,Republican,62161,24.1,False,False,2026 Massachusetts gubernatorial election
-2026,Massachusetts,MA,governor,Republican primary results,Write-in,,,612,0.3,False,False,2026 Massachusetts gubernatorial election
+2026,Massachusetts,MA,governor,Republican primary results,Winning,Michael Minogue,Republican,194758,75.63,True,False,2026 Massachusetts gubernatorial election
+2026,Massachusetts,MA,governor,Republican primary results,Candidate,Brian Shortsleeve,Republican,62161,24.14,False,False,2026 Massachusetts gubernatorial election
+2026,Massachusetts,MA,governor,Republican primary results,Write-in,,,612,0.24,False,False,2026 Massachusetts gubernatorial election
 2026,Massachusetts,MA,governor,Republican primary results,Total,,,257531,100.0,False,False,2026 Massachusetts gubernatorial election
 2026,Massachusetts,MA,governor,"Republican convention vote, April 25",Winning,Anne Brensley,Republican,1100,56.1,True,False,2026 Massachusetts gubernatorial election
 2026,Massachusetts,MA,governor,"Republican convention vote, April 25",Candidate,Anne Manning-Martin,Republican,536,27.3,False,False,2026 Massachusetts gubernatorial election
 2026,Massachusetts,MA,governor,"Republican convention vote, April 25",Candidate,Shawn Oliver,Republican,325,16.6,False,False,2026 Massachusetts gubernatorial election
-2026,Massachusetts,MA,governor,Republican primary results,Winning,Shawn Oliver,Republican,195352,91.6,True,False,2026 Massachusetts gubernatorial election
-2026,Massachusetts,MA,governor,Republican primary results,Candidate,Anne Manning Martin (write-in),Republican,14611,6.9,False,False,2026 Massachusetts gubernatorial election
+2026,Massachusetts,MA,governor,Republican primary results,Winning,Shawn Oliver,Republican,195352,91.64,True,False,2026 Massachusetts gubernatorial election
+2026,Massachusetts,MA,governor,Republican primary results,Candidate,Anne Manning Martin (write-in),Republican,14611,6.85,False,False,2026 Massachusetts gubernatorial election
 2026,Michigan,MI,governor,Democratic primary results,Winning,Jocelyn Benson,Democratic,1251160,83.22,True,False,2026 Michigan gubernatorial election
 2026,Michigan,MI,governor,Democratic primary results,Candidate,Chris Swanson,Democratic,252236,16.78,False,False,2026 Michigan gubernatorial election
 2026,Michigan,MI,governor,Democratic primary results,Write-in,,,10,0.0,False,False,2026 Michigan gubernatorial election
