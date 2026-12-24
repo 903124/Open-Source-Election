@@ -1,20 +1,20 @@
 year,state,state_code,chamber,district,race,candidate,party,votes,percentage,winner,incumbent
-2026,Alabama,AL,State House,10,special general,Marilyn Lands,Democratic,3715,62.3,True,False
+2026,Alabama,AL,State House,10,special general,Marilyn Lands,Democratic,3715,62.31,True,False
 2026,Alabama,AL,State House,10,special general,Teddy Powell,Republican,2236,37.5,False,False
 2026,Alabama,AL,State House,1,general,Maurice McCaney,Republican,10500,96.63,True,False
 2026,Alabama,AL,State House,2,general,Ben Harrison,Republican,12784,72.89,True,True
 2026,Alabama,AL,State House,2,general,Rick Pressnell,Democratic,4724,26.94,False,False
 2026,Alabama,AL,State House,3,general,Kerry Underwood,Republican,8546,95.52,True,True
-2026,Alabama,AL,State House,4,general,Parker Moore,Republican,11064,59.23,True,True
+2026,Alabama,AL,State House,4,general,Parker Moore,Republican,11064,59.24,True,True
 2026,Alabama,AL,State House,4,general,Hanu Karlapalem,Democratic,7594,40.66,False,False
 2026,Alabama,AL,State House,5,general,Danny Crawford,Republican,12668,62.96,True,True
 2026,Alabama,AL,State House,5,general,Jessie Barcala,Democratic,7434,36.95,False,False
 2026,Alabama,AL,State House,6,general,Andy Whitt,Republican,12484,93.65,True,True
 2026,Alabama,AL,State House,7,general,Ernie Yarbrough,Republican,8283,68.35,True,True
-2026,Alabama,AL,State House,7,general,Doc Mancuso,Independent,2161,17.83,False,False
+2026,Alabama,AL,State House,7,general,Angelo Mancuso,Independent,2161,17.83,False,False
 2026,Alabama,AL,State House,7,general,Trent Ford,Independent,1648,13.6,False,False
 2026,Alabama,AL,State House,8,general,Patrick Johnson,Republican,6630,52.37,True,False
-2026,Alabama,AL,State House,8,general,Janine Maria Jordan,Democratic,6028,47.61,False,False
+2026,Alabama,AL,State House,8,general,Janine Jordan,Democratic,6028,47.61,False,False
 2026,Alabama,AL,State House,9,general,Scott Stadthagen,Republican,11218,98.41,True,True
 2026,Alabama,AL,State House,10,general,Marilyn Lands,Democratic,12372,60.19,True,True
 2026,Alabama,AL,State House,10,general,Aaron Thomas,Republican,8165,39.72,False,False
@@ -29,7 +29,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Alabama,AL,State House,17,general,Phil Segraves,Republican,12152,98.99,True,False
 2026,Alabama,AL,State House,18,general,Jamie Kiel,Republican,10217,98.28,True,True
 2026,Alabama,AL,State House,19,general,Laura Hall,Democratic,14530,77.85,True,True
-2026,Alabama,AL,State House,19,general,Donald Barnes,Republican,4126,22.1,False,False
+2026,Alabama,AL,State House,19,general,Donald Barnes,Republican,4126,22.11,False,False
 2026,Alabama,AL,State House,20,general,James Lomax,Republican,13433,56.75,True,True
 2026,Alabama,AL,State House,20,general,James Linderholm,Democratic,10201,43.09,False,False
 2026,Alabama,AL,State House,21,general,Rex Reynolds,Republican,12508,51.31,True,True
@@ -48,7 +48,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Alabama,AL,State House,31,general,Troy Stubbs,Republican,11789,97.67,True,True
 2026,Alabama,AL,State House,32,general,Debra Foster,Democratic,8150,67.6,True,False
 2026,Alabama,AL,State House,32,general,Joey Callahan,Republican,3882,32.2,False,False
-2026,Alabama,AL,State House,33,general,Ben Robbins,Republican,9162,97.31,True,False
+2026,Alabama,AL,State House,33,general,Ben Robbins,Republican,9162,97.31,True,True
 2026,Alabama,AL,State House,34,general,David Standridge,Republican,12143,98.61,True,True
 2026,Alabama,AL,State House,35,general,Steve Hurst,Republican,9584,82.1,True,True
 2026,Alabama,AL,State House,35,general,Joseph Cleveland,Independent,2010,17.22,False,False
@@ -67,7 +67,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Alabama,AL,State House,43,general,Taylor Cook,Democratic,7474,37.29,False,False
 2026,Alabama,AL,State House,44,general,Danny Garrett,Republican,11213,94.98,True,True
 2026,Alabama,AL,State House,45,general,Susan DuBose,Republican,11833,63.39,True,True
-2026,Alabama,AL,State House,45,general,Tony Kornegay Vaughn,Democratic,6823,36.55,False,False
+2026,Alabama,AL,State House,45,general,Toni Kornegay Vaughn,Democratic,6823,36.55,False,False
 2026,Alabama,AL,State House,46,general,David Faulkner,Republican,12434,96.2,True,True
 2026,Alabama,AL,State House,47,general,Mike Shaw,Republican,8274,51.14,True,True
 2026,Alabama,AL,State House,47,general,Jim Toomey,Democratic,7901,48.83,False,False
@@ -81,16 +81,16 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Alabama,AL,State House,54,general,Neil Rafferty,Democratic,13771,99.39,True,True
 2026,Alabama,AL,State House,55,general,Travis Hendrix,Democratic,14209,99.16,True,True
 2026,Alabama,AL,State House,56,general,Ontario Tillman,Democratic,13278,99.14,True,True
-2026,Alabama,AL,State House,57,general,Patrick Sellers,Democratic,13649,99.01,True,False
+2026,Alabama,AL,State House,57,general,Patrick Sellers,Democratic,13649,99.01,True,True
 2026,Alabama,AL,State House,58,general,Rolanda Hollis,Democratic,13304,99.44,True,True
 2026,Alabama,AL,State House,59,general,Mary Moore,Democratic,12724,99.55,True,True
 2026,Alabama,AL,State House,60,general,Alicia Escott Lumpkin,Democratic,13983,98.71,True,False
 2026,Alabama,AL,State House,61,general,Ron Bolton,Republican,10648,96.55,True,True
 2026,Alabama,AL,State House,62,general,Bill Lamb,Republican,8998,95.5,True,True
 2026,Alabama,AL,State House,63,general,Norman Crow,Republican,5264,54.11,True,True
-2026,Alabama,AL,State House,63,general,Judith Taylor,Democratic,4452,45.77,False,False
+2026,Alabama,AL,State House,63,general,Judith Taylor,Democratic,4452,45.76,False,False
 2026,Alabama,AL,State House,64,general,Donna Givens,Republican,12477,97.84,True,True
-2026,Alabama,AL,State House,65,general,John Knapp,Republican,9189,58.77,True,False
+2026,Alabama,AL,State House,65,general,John Knapp,Republican,9189,58.76,True,False
 2026,Alabama,AL,State House,65,general,Elaine Beech,Independent,6385,40.83,False,False
 2026,Alabama,AL,State House,66,general,Alan Baker,Republican,11220,98.46,True,True
 2026,Alabama,AL,State House,67,general,Prince Chestnut,Democratic,13485,98.79,True,True
@@ -106,7 +106,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Alabama,AL,State House,74,general,Jasmyne Crimiel,Democratic,12271,73.9,True,False
 2026,Alabama,AL,State House,74,general,Alva Lambert,Republican,4319,26.01,False,False
 2026,Alabama,AL,State House,75,general,Reed Ingram,Republican,11888,56.77,True,True
-2026,Alabama,AL,State House,75,general,Tisha Nickson,Democratic,9044,43.19,False,False
+2026,Alabama,AL,State House,75,general,Tisha Dickson Nickson,Democratic,9044,43.19,False,False
 2026,Alabama,AL,State House,76,general,Patrice McClammy,Democratic,13676,99.35,True,True
 2026,Alabama,AL,State House,77,general,Tashina Morris,Democratic,11109,99.08,True,True
 2026,Alabama,AL,State House,78,general,Kenyatté Hassell,Democratic,12036,98.97,True,True
@@ -130,12 +130,12 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Alabama,AL,State House,93,general,Steve Clouse,Republican,10274,97.02,True,True
 2026,Alabama,AL,State House,94,general,Jennifer Fidler,Republican,15675,98.22,True,True
 2026,Alabama,AL,State House,95,general,Frances Holk-Jones,Republican,15884,97.51,True,True
-2026,Alabama,AL,State House,96,general,Danielle Duggar,Republican,11510,64.01,True,False
+2026,Alabama,AL,State House,96,general,Danielle Duggar,Republican,11510,64.02,True,False
 2026,Alabama,AL,State House,96,general,Terri Osborne,Democratic,6436,35.8,False,False
 2026,Alabama,AL,State House,97,general,Adline Clarke,Democratic,10319,97.86,True,True
 2026,Alabama,AL,State House,98,general,Napoleon Bracy Jr.,Democratic,10178,97.45,True,True
 2026,Alabama,AL,State House,99,general,Sam Jones,Democratic,11814,74.87,True,True
-2026,Alabama,AL,State House,99,general,Charlie Watts,Republican,3949,25.02,False,False
+2026,Alabama,AL,State House,99,general,Charlie Watts,Republican,3949,25.03,False,False
 2026,Alabama,AL,State House,100,general,Mark Shirey,Republican,10428,96.25,True,True
 2026,Alabama,AL,State House,101,general,Chris Pringle,Republican,8171,58.75,True,True
 2026,Alabama,AL,State House,101,general,Joan Friedlander,Democratic,5726,41.17,False,False
@@ -143,8 +143,8 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Alabama,AL,State House,103,general,Barbara Drummond,Democratic,9065,98.04,True,True
 2026,Alabama,AL,State House,104,general,Margie Wilcox,Republican,8999,94.27,True,True
 2026,Alabama,AL,State House,105,general,Chip Brown,Republican,10762,98.05,True,True
-2026,Alaska,AK,State House,1,general,Jeremy Bynum,Republican,4002,58.61,True,False
-2026,Alaska,AK,State House,1,general,Grant Echohawk,Independent,2808,41.12,False,False
+2026,Alaska,AK,State House,1,general,Jeremy Bynum,Republican,4002,58.61,True,True
+2026,Alaska,AK,State House,1,general,Grant EchoHawk,Independent,2808,41.12,False,False
 2026,Alaska,AK,State House,2,general,Rebecca Himschoot,Independent,4651,60.54,True,True
 2026,Alaska,AK,State House,2,general,"""Kenny Karl"" Skaflestad",Republican,2654,34.54,False,False
 2026,Alaska,AK,State House,2,general,Alston Evans,Independent,359,4.67,False,False
@@ -162,7 +162,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Alaska,AK,State House,8,general,Frank Quinn,Independent,568,6.61,False,False
 2026,Alaska,AK,State House,9,general,Ky Holland,Independent,5812,55.8,True,True
 2026,Alaska,AK,State House,9,general,John Boyle,Republican,4589,44.06,False,False
-2026,Alaska,AK,State House,10,general,Chuck Kopp,Republican,5727,96.14,True,False
+2026,Alaska,AK,State House,10,general,Chuck Kopp,Republican,5727,96.14,True,True
 2026,Alaska,AK,State House,11,general,Julie Coulombe,Republican,4306,50.66,True,True
 2026,Alaska,AK,State House,11,general,Danni Hall,Democratic,4175,49.12,False,False
 2026,Alaska,AK,State House,12,general,Calvin Schrage,Independent,4966,68.87,True,True
@@ -171,7 +171,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Alaska,AK,State House,14,general,Alyse Galvin,Independent,4880,82.87,True,True
 2026,Alaska,AK,State House,14,general,Russell Wyatt,Independent,940,15.96,False,False
 2026,Alaska,AK,State House,15,general,Denny Wells,Democratic,4415,54.03,True,False
-2026,Alaska,AK,State House,15,general,Mia Costello,Republican,3746,45.84,False,False
+2026,Alaska,AK,State House,15,general,Mia Costello,Republican,3746,45.84,False,True
 2026,Alaska,AK,State House,16,general,Carolyn Hall,Democratic,4815,58.26,True,True
 2026,Alaska,AK,State House,16,general,Liz Vazquez,Republican,3088,37.36,False,False
 2026,Alaska,AK,State House,16,general,Phil Isley,Independent,347,4.2,False,False
@@ -180,15 +180,15 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Alaska,AK,State House,18,general,Cliff Groh,Democratic,1564,64.2,True,False
 2026,Alaska,AK,State House,18,general,Dan Sager,Republican,871,35.76,False,False
 2026,Alaska,AK,State House,19,general,Genevieve Mina,Democratic,3175,94.83,True,True
-2026,Alaska,AK,State House,20,general,Andrew Gray,Democratic,3539,62.8,True,False
+2026,Alaska,AK,State House,20,general,Andrew Gray,Democratic,3539,62.8,True,True
 2026,Alaska,AK,State House,20,general,Paul Bauer,Independent,2050,36.38,False,False
 2026,Alaska,AK,State House,21,general,Donna Mears,Democratic,4512,59.38,True,True
-2026,Alaska,AK,State House,21,general,Aimeé Sims,Republican,3075,40.47,False,False
+2026,Alaska,AK,State House,21,general,Aimee Sims,Republican,3075,40.47,False,False
 2026,Alaska,AK,State House,22,general,Ted Eischeid,Democratic,2729,63.26,True,True
 2026,Alaska,AK,State House,22,general,Jose Roel Tagle (disqualified),Republican,1572,36.44,False,False
 2026,Alaska,AK,State House,26,general,Steve St. Clair,Republican,5455,72.86,True,True
 2026,Alaska,AK,State House,26,general,Jeanne Troshynski,Democratic,2010,26.85,False,False
-2026,Alaska,AK,State House,27,general,Jubilee Underwood,Republican,3342,51.53,True,False
+2026,Alaska,AK,State House,27,general,Jubilee Underwood,Republican,3342,51.53,True,True
 2026,Alaska,AK,State House,27,general,David Eastman,Republican,3047,46.99,False,False
 2026,Alaska,AK,State House,31,general,Maxine Dibert,Democratic,3300,59.59,True,True
 2026,Alaska,AK,State House,31,general,Aimée Moore,Republican,1950,35.21,False,False
@@ -203,6 +203,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Alaska,AK,State House,40,general,Robyn Niayuq Frier,Democratic,1675,59.65,True,True
 2026,Alaska,AK,State House,40,general,Saima Chase,Democratic,1099,39.14,False,False
 2026,Alaska,AK,State House,24,general,',Republican,,,True,False
+2026,Alaska,AK,State House,28,general,',Republican,,,True,False
 2026,Alaska,AK,State House,30,general,Doug Massie,Republican,,,True,False
 2026,Alaska,AK,State House,37,general,†,Democratic,,,True,False
 2026,Arizona,AZ,State House,1,general,Selina Bliss,Republican,69444,38.9,True,True
@@ -228,7 +229,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Arizona,AZ,State House,6,general,Brendan Trachsel,Green,10161,9.79,False,False
 2026,Arizona,AZ,State House,6,general,"Royce ""Rj"" Mark Jenkins (write-in)",Republican,714,0.69,False,False
 2026,Arizona,AZ,State House,7,general,Walter Blackman,Republican,56666,34.91,True,True
-2026,Arizona,AZ,State House,7,general,David Cook Sr.,Republican,54213,33.4,True,False
+2026,Arizona,AZ,State House,7,general,David Cook,Republican,54213,33.4,True,False
 2026,Arizona,AZ,State House,7,general,Samuel Martin,Democratic,37995,23.41,False,False
 2026,Arizona,AZ,State House,7,general,Richard Grayson,Green,13447,8.28,False,False
 2026,Arizona,AZ,State House,8,general,Janeen Connolly,Democratic,41836,40.67,True,True
@@ -405,7 +406,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Arkansas,AR,State House,64,general,Ken Ferguson,Democratic,6635,100.0,True,True
 2026,Arkansas,AR,State House,65,general,Glenn Barnes,Democratic,5363,100.0,True,True
 2026,Arkansas,AR,State House,66,general,Mark Perry,Democratic,6316,100.0,True,True
-2026,Arkansas,AR,State House,67,general,Cade Eberly,Democratic,5886,55.64,True,False
+2026,Arkansas,AR,State House,67,general,Andrew Cade Eberly,Democratic,5886,55.64,True,False
 2026,Arkansas,AR,State House,67,general,Karilyn Brown,Republican,4693,44.36,False,True
 2026,Arkansas,AR,State House,68,general,Brian S. Evans,Republican,8138,100.0,True,True
 2026,Arkansas,AR,State House,69,general,David Ray,Republican,5477,61.47,True,True
@@ -424,7 +425,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Arkansas,AR,State House,77,general,Steven Person,Democratic,7517,100.0,True,False
 2026,Arkansas,AR,State House,78,general,Keith Brooks,Republican,10290,100.0,True,True
 2026,Arkansas,AR,State House,79,general,Michael Mason,Democratic,5704,100.0,True,False
-2026,Arkansas,AR,State House,80,general,Denise Ennett,Democratic,6179,86.55,True,True
+2026,Arkansas,AR,State House,80,general,Denise Jones Ennett,Democratic,6179,86.55,True,True
 2026,Arkansas,AR,State House,80,general,Daniel Stuckey,Libertarian,960,13.45,False,False
 2026,Arkansas,AR,State House,81,general,R. J. Hawk,Republican,4590,50.52,True,True
 2026,Arkansas,AR,State House,81,general,Gina Thomas-Littlejohn,Democratic,4496,49.48,False,False
@@ -603,6 +604,141 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,California,CA,State House,79,general,Andrew Lawson,Republican,43011,29.7,False,False
 2026,California,CA,State House,80,general,David Alvarez,Democratic,111025,71.0,True,True
 2026,California,CA,State House,80,general,Alejandro Galicia,Republican,45449,29.0,False,False
+2026,Colorado,CO,State House,1,general,Javier Mabrey,Democratic,21955,73.59,True,True
+2026,Colorado,CO,State House,1,general,Joseph Montoya,Republican,7881,26.41,False,False
+2026,Colorado,CO,State House,2,general,Scott Baldermann,Democratic,35718,77.68,True,False
+2026,Colorado,CO,State House,2,general,Carey Marin,Republican,10265,22.32,False,False
+2026,Colorado,CO,State House,3,general,Gena Ozols,Democratic,24135,71.03,True,False
+2026,Colorado,CO,State House,3,general,Rebecca Winegar,Republican,9843,28.97,False,False
+2026,Colorado,CO,State House,4,general,Cecelia Espenoza,Democratic,30763,84.82,True,True
+2026,Colorado,CO,State House,4,general,Ellwood Ervin,Republican,4786,13.2,False,False
+2026,Colorado,CO,State House,4,general,Bill Hare,Forward,718,1.98,False,False
+2026,Colorado,CO,State House,5,general,Justine Sandoval,Democratic,31851,88.66,True,False
+2026,Colorado,CO,State House,5,general,Johnnie W. Johnson,Republican,4073,11.34,False,False
+2026,Colorado,CO,State House,6,general,Iris Halpern,Democratic,35304,88.57,True,False
+2026,Colorado,CO,State House,6,general,Kathleen Angel,Republican,4558,11.43,False,False
+2026,Colorado,CO,State House,7,general,Jennifer Bacon,Democratic,22807,86.9,True,True
+2026,Colorado,CO,State House,7,general,Jeff Wilson,Libertarian,3439,13.1,False,False
+2026,Colorado,CO,State House,8,general,Lindsay Gilchrist,Democratic,38726,89.85,True,True
+2026,Colorado,CO,State House,8,general,Carolyn Barnes,Republican,3759,8.72,False,False
+2026,Colorado,CO,State House,8,general,Jesse Lashawn Parris,Unity,616,1.43,False,False
+2026,Colorado,CO,State House,9,general,Monica VanBuskirk,Democratic,27182,79.82,True,False
+2026,Colorado,CO,State House,9,general,Tom Cowhick,Republican,6872,20.18,False,False
+2026,Colorado,CO,State House,10,general,Junie Joseph,Democratic,28937,100.0,True,True
+2026,Colorado,CO,State House,11,general,Karen McCormick,Democratic,31911,100.0,True,True
+2026,Colorado,CO,State House,12,general,Kyle Brown,Democratic,39548,81.31,True,True
+2026,Colorado,CO,State House,12,general,Ryan Rhatigan,Republican,9089,18.69,False,False
+2026,Colorado,CO,State House,13,general,Consuelo Redhorse,Democratic,28001,59.04,True,False
+2026,Colorado,CO,State House,13,general,Miguel Martinez,Republican,19429,40.96,False,False
+2026,Colorado,CO,State House,14,general,Ava Flanell,Republican,27326,53.32,True,True
+2026,Colorado,CO,State House,14,general,Sarah Emery,Democratic,23923,46.68,False,False
+2026,Colorado,CO,State House,15,general,Jeff K. Livingston,Democratic,19025,48.92,True,False
+2026,Colorado,CO,State House,15,general,Pricella Tiegen,Republican,18474,47.5,False,False
+2026,Colorado,CO,State House,15,general,Doug Jones,Libertarian,1394,3.58,False,False
+2026,Colorado,CO,State House,16,general,Stephanie Vigil,Democratic,19963,56.37,True,False
+2026,Colorado,CO,State House,16,general,Jill Haffley,Republican,14580,41.17,False,False
+2026,Colorado,CO,State House,16,general,John C Hjersman,Libertarian,855,2.41,False,False
+2026,Colorado,CO,State House,16,general,Isaac Contreras (write-in),Independent,15,0.04,False,False
+2026,Colorado,CO,State House,17,general,Regina English,Democratic,13885,64.83,True,True
+2026,Colorado,CO,State House,17,general,Laura Martin,Republican,6873,32.09,False,False
+2026,Colorado,CO,State House,17,general,John Michael Angle,Libertarian,639,2.98,False,False
+2026,Colorado,CO,State House,17,general,Sherrea Sterling (write-in),Republican,21,0.1,False,False
+2026,Colorado,CO,State House,18,general,Amy Paschal,Democratic,24597,59.83,True,True
+2026,Colorado,CO,State House,18,general,Adriana Cuva,Republican,16516,40.17,False,False
+2026,Colorado,CO,State House,19,general,Jillaire McMillan,Democratic,30093,58.26,True,False
+2026,Colorado,CO,State House,19,general,Dan Woog,Republican,21564,41.74,False,True
+2026,Colorado,CO,State House,20,general,Jarvis Caldwell,Republican,35217,100.0,True,True
+2026,Colorado,CO,State House,21,general,Michelle Tweed,Democratic,12115,51.14,True,False
+2026,Colorado,CO,State House,21,general,Brenda Miller,Republican,11577,48.86,False,False
+2026,Colorado,CO,State House,22,general,Ken DeGraaf,Republican,20046,51.11,True,True
+2026,Colorado,CO,State House,22,general,Michael Pierson,Democratic,19174,48.89,False,False
+2026,Colorado,CO,State House,23,general,Alexis Hoffkling,Democratic,30157,71.91,True,False
+2026,Colorado,CO,State House,23,general,Ross Metler,Libertarian,11780,28.09,False,False
+2026,Colorado,CO,State House,24,general,Lisa Feret,Democratic,30322,63.9,True,True
+2026,Colorado,CO,State House,24,general,Kristopher Johnson,Republican,17133,36.1,False,False
+2026,Colorado,CO,State House,25,general,Tammy Story,Democratic,30074,56.82,True,True
+2026,Colorado,CO,State House,25,general,Mark Herzfeld,Republican,22853,43.18,False,False
+2026,Colorado,CO,State House,26,general,Meghan Lukens,Democratic,23883,58.87,True,True
+2026,Colorado,CO,State House,26,general,James Kellogg,Republican,16688,41.13,False,False
+2026,Colorado,CO,State House,27,general,Danielle Varda,Democratic,30046,63.85,True,False
+2026,Colorado,CO,State House,27,general,Eric Bodenstab,Republican,17013,36.15,False,False
+2026,Colorado,CO,State House,28,general,David Rein,Democratic,28905,100.0,True,False
+2026,Colorado,CO,State House,29,general,Lori Goldstein,Democratic,28355,64.64,True,True
+2026,Colorado,CO,State House,29,general,Kristine Ireland,Republican,15514,35.36,False,False
+2026,Colorado,CO,State House,30,general,Rebekah Stewart,Democratic,25604,70.66,True,True
+2026,Colorado,CO,State House,30,general,William Tyler Switzer,Republican,10630,29.34,False,False
+2026,Colorado,CO,State House,31,general,Gabriel Cervantes,Democratic,18558,67.57,True,False
+2026,Colorado,CO,State House,31,general,Ray Roll,Republican,8906,32.43,False,False
+2026,Colorado,CO,State House,32,general,Chris VanDijk,Democratic,20187,66.75,True,False
+2026,Colorado,CO,State House,32,general,Michelle D. Lee,Republican,10055,33.25,False,False
+2026,Colorado,CO,State House,33,general,Kenny Nguyen,Democratic,32052,65.81,True,True
+2026,Colorado,CO,State House,33,general,Nate Jorgensen,Republican,16650,34.19,False,False
+2026,Colorado,CO,State House,34,general,Jenny Willford,Democratic,22876,61.59,True,True
+2026,Colorado,CO,State House,34,general,Craig Sullivan,Republican,14268,38.41,False,False
+2026,Colorado,CO,State House,35,general,Lorena Garcia,Democratic,21565,100.0,True,True
+2026,Colorado,CO,State House,36,general,Michael Carter,Democratic,20965,72.65,True,True
+2026,Colorado,CO,State House,36,general,Paul E. Nelson,Republican,7209,24.98,False,False
+2026,Colorado,CO,State House,36,general,Andrew Gibson,Libertarian,683,2.37,False,False
+2026,Colorado,CO,State House,37,general,Chad Clifford,Democratic,25410,61.51,True,True
+2026,Colorado,CO,State House,37,general,Jill Thompson,Republican,15903,38.49,False,False
+2026,Colorado,CO,State House,38,general,Gretchen Rydin,Democratic,28335,63.25,True,True
+2026,Colorado,CO,State House,38,general,Norm Olsen,Libertarian,6177,13.79,False,False
+2026,Colorado,CO,State House,38,general,Allison Madrigal,Independent,5456,12.18,False,False
+2026,Colorado,CO,State House,38,general,Tim Martin,Center,4832,10.79,False,False
+2026,Colorado,CO,State House,39,general,Brandi Bradley,Republican,29741,53.88,True,True
+2026,Colorado,CO,State House,39,general,Christian Schilder,Democratic,25455,46.12,False,False
+2026,Colorado,CO,State House,40,general,Naquetta Ricks,Democratic,23499,67.6,True,True
+2026,Colorado,CO,State House,40,general,Clinton Porter,Republican,11261,32.4,False,False
+2026,Colorado,CO,State House,41,general,Jamie Jackson,Democratic,22272,100.0,True,True
+2026,Colorado,CO,State House,42,general,Sarah Woodson,Democratic,14770,100.0,True,False
+2026,Colorado,CO,State House,43,general,Bob Marshall,Democratic,26959,56.77,True,True
+2026,Colorado,CO,State House,43,general,Nate Marsh,Republican,20528,43.23,False,False
+2026,Colorado,CO,State House,44,general,Anthony Hartsook,Republican,23164,51.43,True,True
+2026,Colorado,CO,State House,44,general,Richard Bowness,Democratic,20836,46.26,False,False
+2026,Colorado,CO,State House,44,general,John H Sutton,Libertarian,1037,2.3,False,False
+2026,Colorado,CO,State House,45,general,Max Brooks,Republican,27815,55.47,True,True
+2026,Colorado,CO,State House,45,general,Michael Clarkson,Democratic,21296,42.47,False,False
+2026,Colorado,CO,State House,45,general,Caryn Ann Harlos,Libertarian,1030,2.05,False,False
+2026,Colorado,CO,State House,46,general,Tisha Mauro,Democratic,21434,56.66,True,True
+2026,Colorado,CO,State House,46,general,Jonathan Post,Republican,16396,43.34,False,False
+2026,Colorado,CO,State House,47,general,Ty Winter,Republican,22936,62.73,True,True
+2026,Colorado,CO,State House,47,general,Vic Meyers,Democratic,13629,37.27,False,False
+2026,Colorado,CO,State House,48,general,Carlos Barron,Republican,19672,53.37,True,True
+2026,Colorado,CO,State House,48,general,Dez Packard,Democratic,16155,43.82,False,False
+2026,Colorado,CO,State House,48,general,Eric E. Joss,Libertarian,1036,2.81,False,False
+2026,Colorado,CO,State House,49,general,Lesley Smith,Democratic,35144,68.31,True,True
+2026,Colorado,CO,State House,49,general,Michael Sheperek,Republican,16307,31.69,False,False
+2026,Colorado,CO,State House,50,general,Tommy Butler,Democratic,12949,60.34,True,False
+2026,Colorado,CO,State House,50,general,Ryan Gonzalez,Republican,8510,39.66,False,True
+2026,Colorado,CO,State House,51,general,Jacki Marsh,Democratic,24425,51.41,True,False
+2026,Colorado,CO,State House,51,general,Amy Parks,Republican,23081,48.59,False,False
+2026,Colorado,CO,State House,52,general,Yara Zokaie,Democratic,31282,70.64,True,True
+2026,Colorado,CO,State House,52,general,Steve Yurash,Center,13003,29.36,False,False
+2026,Colorado,CO,State House,53,general,Andrew Boesenecker,Democratic,31491,81.16,True,True
+2026,Colorado,CO,State House,53,general,Daniel Frick,Republican,7310,18.84,False,False
+2026,Colorado,CO,State House,54,general,Jason Bias,Republican,28386,66.23,True,False
+2026,Colorado,CO,State House,54,general,Mallory Martin,Democratic,14476,33.77,False,False
+2026,Colorado,CO,State House,55,general,Rick Taggart,Republican,24474,58.94,True,True
+2026,Colorado,CO,State House,55,general,Brittni Packard,Democratic,17050,41.06,False,False
+2026,Colorado,CO,State House,56,general,Chris Richardson,Republican,34154,76.32,True,True
+2026,Colorado,CO,State House,56,general,Amy L. Lunde,Libertarian,10597,23.68,False,False
+2026,Colorado,CO,State House,57,general,Elizabeth Velasco,Democratic,23366,61.74,True,True
+2026,Colorado,CO,State House,57,general,Russ Andrews,Republican,14481,38.26,False,False
+2026,Colorado,CO,State House,58,general,Larry Don Suckla,Republican,27209,100.0,True,True
+2026,Colorado,CO,State House,59,general,Katie Stewart,Democratic,27432,59.13,True,True
+2026,Colorado,CO,State House,59,general,Naomi Riess,Republican,18961,40.87,False,False
+2026,Colorado,CO,State House,60,general,Matt Alexander,Republican,28573,65.9,True,False
+2026,Colorado,CO,State House,60,general,Kathryn Kester Green,Democratic,14784,34.1,False,False
+2026,Colorado,CO,State House,61,general,Eliza Hamrick,Democratic,25545,59.14,True,True
+2026,Colorado,CO,State House,61,general,Scott Shamblin,Republican,16825,38.95,False,False
+2026,Colorado,CO,State House,61,general,Kevin Gulbranson,Libertarian,826,1.91,False,False
+2026,Colorado,CO,State House,62,general,Matthew Martinez,Democratic,18997,58.69,True,True
+2026,Colorado,CO,State House,62,general,Steven Rodriguez,Republican,12542,38.75,False,False
+2026,Colorado,CO,State House,62,general,Donald Vermillion,Libertarian,829,2.56,False,False
+2026,Colorado,CO,State House,63,general,Dusty A. Johnson,Republican,27906,100.0,True,True
+2026,Colorado,CO,State House,64,general,Scott Slaugh,Republican,26168,55.03,True,True
+2026,Colorado,CO,State House,64,general,Maureen (Mo) Dower,Democratic,21383,44.97,False,False
+2026,Colorado,CO,State House,65,general,Lori Garcia Sander,Republican,36207,100.0,True,True
 2026,Connecticut,CT,State House,1,general,Matthew Ritter,Democratic,,,True,True
 2026,Connecticut,CT,State House,2,general,Raghib Allie-Brennan,Democratic,,,True,True
 2026,Connecticut,CT,State House,2,general,Deborah Rizzo,Republican,,,False,False
@@ -5811,9 +5947,9 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Texas,TX,State House,59,general,Andrew Turner,Democratic,16650,25.33,False,False
 2026,Texas,TX,State House,60,general,Mike Olcott,Republican,69534,78.77,True,True
 2026,Texas,TX,State House,60,general,Krissy Guess,Democratic,18745,21.23,False,False
-2026,Texas,TX,State House,61,general,Keresa Richardson,Republican,44936,49.07,True,True
-2026,Texas,TX,State House,61,general,Brittany Black,Democratic,44929,49.07,False,False
-2026,Texas,TX,State House,61,general,Anissa Chilmeran,Green,1704,1.86,False,False
+2026,Texas,TX,State House,61,general,Keresa Richardson,Republican,44935,49.072,True,True
+2026,Texas,TX,State House,61,general,Brittany Black,Democratic,44930,49.066,False,False
+2026,Texas,TX,State House,61,general,Anissa Chilmeran,Green,1705,1.862,False,False
 2026,Texas,TX,State House,62,general,Shelley Luther,Republican,52907,73.49,True,True
 2026,Texas,TX,State House,62,general,Catherine Thorne,Democratic,19083,26.51,False,False
 2026,Texas,TX,State House,63,general,Denise Wooten,Democratic,37477,51.08,True,False
@@ -6414,45 +6550,45 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Washington,WA,State House,POSITION 2,general,Tim Hazelo,Republican,31682.0,41.5,False,False
 2026,Washington,WA,State House,POSITION 1,general,David Hackney,Democratic,25018.0,57.0,True,True
 2026,Washington,WA,State House,POSITION 1,general,Ashley Fedan,Democratic,17619.0,40.1,False,False
-2026,Washington,WA,State House,POSITION 2,general,Steve Bergquist,Democratic,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,Brian Burnett,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,Stacy Willoughby,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Mike Steele,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 2,general,Maggie Adams,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,Tom Dent,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,"Juan ""Jerry"" Garcia",Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Deanna Martinez,Republican,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Joshua Thompson,Republican,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,Gloria Mendoza,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,Chelsea Dimas,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Deb Manjarrez,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 2,general,Ezequiel Morfín,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,Chris Corry,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,Jack McEntire,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Reedy Berg,Republican,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Liz Hallock,No Kings,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,Mark Klicker,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,Kyle Palmer,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Skyler Rude,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 2,general,Derek Sarley,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,Ben Christly,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,Kevin Waters,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 2,general,Diana Perez,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,David Stuebe,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,Randi Knott,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,Stephanie McClintock,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 2,general,Deken Letinich,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,John Ley,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,Jim Walsh,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,Kevin Moynihan,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Terry Carlson,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Joel McEntire,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,Peter Abbarno,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,Andy Zahn,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Ed Orcutt,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 2,general,Evan Jones,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,Strom Peterson,Democratic,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,Jason Moon,Democratic,,,False,False
+2026,Washington,WA,State House,POSITION 2,general,Steve Bergquist,Democratic,37346.0,96.6,True,True
+2026,Washington,WA,State House,POSITION 1,general,Stacy Willoughby,Democratic,37011.0,50.6,True,False
+2026,Washington,WA,State House,POSITION 1,general,Brian Burnett,Republican,36016.0,49.3,False,True
+2026,Washington,WA,State House,POSITION 2,general,Mike Steele,Republican,39801.0,54.7,True,True
+2026,Washington,WA,State House,POSITION 2,general,Maggie Adams,Democratic,32852.0,45.2,False,False
+2026,Washington,WA,State House,POSITION 1,general,Tom Dent,Republican,34648.0,65.8,True,True
+2026,Washington,WA,State House,POSITION 1,general,"Juan ""Jerry"" Garcia",Democratic,17913.0,34.0,False,False
+2026,Washington,WA,State House,POSITION 2,general,Joshua Thompson,Republican,23514.0,52.5,True,False
+2026,Washington,WA,State House,POSITION 2,general,Deanna Martinez,Republican,20222.0,45.2,False,False
+2026,Washington,WA,State House,POSITION 1,general,Chelsea Dimas,Democratic,16606.0,57.7,True,False
+2026,Washington,WA,State House,POSITION 1,general,Gloria Mendoza,Republican,12050.0,41.9,False,True
+2026,Washington,WA,State House,POSITION 2,general,Ezequiel Morfin,Democratic,16912.0,58.5,True,False
+2026,Washington,WA,State House,POSITION 2,general,Deb Manjarrez,Republican,11889.0,41.1,False,True
+2026,Washington,WA,State House,POSITION 1,general,Chris Corry,Republican,33920.0,61.0,True,True
+2026,Washington,WA,State House,POSITION 1,general,Jack McEntire,Democratic,21589.0,38.8,False,False
+2026,Washington,WA,State House,POSITION 2,general,Reedy Berg,Republican,33688.0,61.7,True,False
+2026,Washington,WA,State House,POSITION 2,general,Liz Hallock,No Kings,20729.0,37.9,False,False
+2026,Washington,WA,State House,POSITION 1,general,Mark Klicker,Republican,33834.0,57.2,True,True
+2026,Washington,WA,State House,POSITION 1,general,Kyle Palmer,Democratic,25237.0,42.7,False,False
+2026,Washington,WA,State House,POSITION 2,general,Skyler Rude,Republican,31583.0,53.6,True,True
+2026,Washington,WA,State House,POSITION 2,general,Derek Sarley,Democratic,27278.0,46.3,False,False
+2026,Washington,WA,State House,POSITION 1,general,Ben Christly,Democratic,42534.0,55.3,True,False
+2026,Washington,WA,State House,POSITION 1,general,Kevin Waters,Republican,34221.0,44.5,False,True
+2026,Washington,WA,State House,POSITION 2,general,Diana Perez,Democratic,42592.0,55.4,True,False
+2026,Washington,WA,State House,POSITION 2,general,David Stuebe,Republican,34200.0,44.5,False,True
+2026,Washington,WA,State House,POSITION 1,general,Randi Knott,Democratic,38536.0,52.4,True,False
+2026,Washington,WA,State House,POSITION 1,general,Stephanie McClintock,Republican,34880.0,47.4,False,True
+2026,Washington,WA,State House,POSITION 2,general,Deken Letinich,Democratic,39468.0,53.8,True,False
+2026,Washington,WA,State House,POSITION 2,general,John Ley,Republican,33748.0,46.0,False,True
+2026,Washington,WA,State House,POSITION 1,general,Jim Walsh,Republican,38143.0,55.3,True,True
+2026,Washington,WA,State House,POSITION 1,general,Kevin Moynihan,Democratic,30725.0,44.6,False,False
+2026,Washington,WA,State House,POSITION 2,general,Joel McEntire,Republican,37521.0,54.8,True,True
+2026,Washington,WA,State House,POSITION 2,general,Terry Carlson,Democratic,30740.0,44.9,False,False
+2026,Washington,WA,State House,POSITION 1,general,Peter Abbarno,Republican,51908.0,65.3,True,True
+2026,Washington,WA,State House,POSITION 1,general,Andy Zahn,Democratic,27368.0,34.5,False,False
+2026,Washington,WA,State House,POSITION 2,general,Ed Orcutt,Republican,49688.0,62.6,True,True
+2026,Washington,WA,State House,POSITION 2,general,Evan Jones,Democratic,29549.0,37.2,False,False
+2026,Washington,WA,State House,POSITION 1,general,Strom Peterson,Democratic,31847.0,57.8,True,True
+2026,Washington,WA,State House,POSITION 1,general,Jason Moon,Democratic,22455.0,40.8,False,False
 2026,Washington,WA,State House,POSITION 2,general,Lillian Ortiz-Self,Democratic,,,False,True
 2026,Washington,WA,State House,POSITION 2,general,Bruce Guthrie,Libertarian,,,False,False
 2026,Washington,WA,State House,POSITION 1,general,Beth Doglio,Democratic,,,False,True

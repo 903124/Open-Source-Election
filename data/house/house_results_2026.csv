@@ -760,14 +760,14 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2026,house,North Carolina,NC,1,314114,Laurie Buckhout,Republican,146685,46.7,False,False,False
 2026,house,North Carolina,NC,1,314114,Tom Bailey,Libertarian,9944,3.2,False,False,False
 2026,house,North Carolina,NC,2,328256,Deborah Ross,Democratic,246446,75.1,True,False,False
-2026,house,North Carolina,NC,2,328256,Eugene Douglass,Republican,,23.5,False,False,False
-2026,house,North Carolina,NC,2,328256,Matthew Laszacs,Libertarian,,1.3,False,False,False
+2026,house,North Carolina,NC,2,328256,Eugene Douglass,Republican,,23.4,False,False,False
+2026,house,North Carolina,NC,2,328256,Matthew Laszacs,Libertarian,,1.5,False,False,False
 2026,house,North Carolina,NC,3,239614,Raymond Smith Jr.,Democratic,118434,49.4,True,False,False
 2026,house,North Carolina,NC,3,239614,Greg Murphy,Republican,118176,49.3,False,False,False
 2026,house,North Carolina,NC,3,239614,Daniel Cavender,Libertarian,3004,1.3,False,False,False
 2026,house,North Carolina,NC,4,359571,Valerie Foushee,Democratic,284548,79.1,True,False,False
 2026,house,North Carolina,NC,4,359571,Max Ganorkar,Republican,68019,18.9,False,False,False
-2026,house,North Carolina,NC,4,359571,Guy Meilleur,Libertarian,7004,2.0,False,False,False
+2026,house,North Carolina,NC,4,359571,Guy Meilleur,Libertarian,7004,1.9,False,False,False
 2026,house,North Carolina,NC,5,286786,Chuck Hubbard,Democratic,139769,48.7,True,False,False
 2026,house,North Carolina,NC,5,286786,Virginia Foxx,Republican,139439,48.6,False,False,False
 2026,house,North Carolina,NC,5,286786,Robert Luffman,Libertarian,7578,2.6,False,False,False
@@ -777,9 +777,9 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2026,house,North Carolina,NC,7,322265,Kimberly Hardy,Democratic,,49.1,False,False,False
 2026,house,North Carolina,NC,7,322265,Maad Abu-Ghazalah,Libertarian,3173,1.0,False,False,False
 2026,house,North Carolina,NC,8,293268,Mark Harris,Republican,147687,50.4,True,False,False
-2026,house,North Carolina,NC,8,293268,Colby Watson,Democratic,142671,48.7,False,False,False
+2026,house,North Carolina,NC,8,293268,Colby Watson,Democratic,142671,48.6,False,False,False
 2026,house,North Carolina,NC,8,293268,Bo Whitehead,Green,2910,1.0,False,False,False
-2026,house,North Carolina,NC,9,272656,Richard Ojeda,Democratic,139457,51.2,True,False,False
+2026,house,North Carolina,NC,9,272656,Richard Ojeda,Democratic,139457,51.1,True,False,False
 2026,house,North Carolina,NC,9,272656,Richard Hudson,Republican,133199,48.9,False,False,False
 2026,house,North Carolina,NC,10,295373,Pat Harrigan,Republican,146589,49.6,True,False,False
 2026,house,North Carolina,NC,10,295373,Ashley Bell,Democratic,144073,48.8,False,False,False
@@ -789,7 +789,7 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2026,house,North Carolina,NC,11,343507,Travis Groo,Libertarian,5369,1.6,False,False,False
 2026,house,North Carolina,NC,12,271792,Alma Adams,Democratic,220770,81.2,True,False,False
 2026,house,North Carolina,NC,12,271792,Jack Codiga,Republican,51022,18.8,False,False,False
-2026,house,North Carolina,NC,13,318236,Paul Barringer,Democratic,160860,50.6,True,False,False
+2026,house,North Carolina,NC,13,318236,Paul Barringer,Democratic,160860,50.5,True,False,False
 2026,house,North Carolina,NC,13,318236,Brad Knott,Republican,152865,48.0,False,False,False
 2026,house,North Carolina,NC,13,318236,Steven Swinton,Libertarian,4511,1.4,False,False,False
 2026,house,North Carolina,NC,14,289273,LaKesha Womack,Democratic,147920,51.1,True,False,False

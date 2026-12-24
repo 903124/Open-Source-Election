@@ -9096,11 +9096,11 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Rhode Island,RI,state treasurer,Republican primary results,Total,,,20342,100.0,False,False,2026 Rhode Island General Treasurer election
 2026,Rhode Island,RI,secretary of state,Democratic primary results,Winning,Gregg Amore,Democratic,109203,100.0,True,True,2026 Rhode Island Secretary of State election
 2026,Rhode Island,RI,secretary of state,Democratic primary results,Total,,,109203,100.0,False,False,2026 Rhode Island Secretary of State election
-2026,Rhode Island,RI,governor,Democratic primary results,Winning,Helena Foulkes,Democratic,81314,62.5,True,False,2026 Rhode Island gubernatorial election
-2026,Rhode Island,RI,governor,Democratic primary results,Candidate,Dan McKee,Democratic,48872,37.5,False,True,2026 Rhode Island gubernatorial election
+2026,Rhode Island,RI,governor,Democratic primary results,Winning,Helena Foulkes,Democratic,81314,62.46,True,False,2026 Rhode Island gubernatorial election
+2026,Rhode Island,RI,governor,Democratic primary results,Candidate,Dan McKee,Democratic,48872,37.54,False,True,2026 Rhode Island gubernatorial election
 2026,Rhode Island,RI,governor,Democratic primary results,Total,,,130186,100.0,False,False,2026 Rhode Island gubernatorial election
-2026,Rhode Island,RI,governor,Republican primary results,Winning,Aaron Guckian,Republican,11691,50.6,True,False,2026 Rhode Island gubernatorial election
-2026,Rhode Island,RI,governor,Republican primary results,Candidate,Elaine Pelino,Republican,11432,49.4,False,False,2026 Rhode Island gubernatorial election
+2026,Rhode Island,RI,governor,Republican primary results,Winning,Aaron Guckian,Republican,11691,50.56,True,False,2026 Rhode Island gubernatorial election
+2026,Rhode Island,RI,governor,Republican primary results,Candidate,Elaine Pelino,Republican,11432,49.44,False,False,2026 Rhode Island gubernatorial election
 2026,Rhode Island,RI,governor,Republican primary results,Total,,,23123,100.0,False,False,2026 Rhode Island gubernatorial election
 2026,South Carolina,SC,attorney general,Republican primary results,Winning,Stephen Goldfinch,Republican,176045,39.99,True,False,2026 South Carolina Attorney General election
 2026,South Carolina,SC,attorney general,Republican primary results,Winning,David Stumbo,Republican,157002,35.66,True,False,2026 South Carolina Attorney General election
@@ -9431,11 +9431,11 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Wisconsin,WI,secretary of state,Democratic primary results,Winning,JoCasta Zamarripa,Democratic,641609,99.64,True,False,2026 Wisconsin Secretary of State election
 2026,Wisconsin,WI,secretary of state,Democratic primary results,Write-in,,,2344,0.36,False,False,2026 Wisconsin Secretary of State election
 2026,Wisconsin,WI,secretary of state,Democratic primary results,Total,,,643953,100.0,False,False,2026 Wisconsin Secretary of State election
-2026,Wisconsin,WI,secretary of state,Republican primary results,Winning,Jay Schroeder,Republican,201187,47.2,True,False,2026 Wisconsin Secretary of State election
+2026,Wisconsin,WI,secretary of state,Republican primary results,Winning,Jay Schroeder,Republican,201187,47.15,True,False,2026 Wisconsin Secretary of State election
 2026,Wisconsin,WI,secretary of state,Republican primary results,Candidate,Nate Pollnow,Republican,108792,25.5,False,False,2026 Wisconsin Secretary of State election
-2026,Wisconsin,WI,secretary of state,Republican primary results,Candidate,Cindy Werner,Republican,61619,14.4,False,False,2026 Wisconsin Secretary of State election
-2026,Wisconsin,WI,secretary of state,Republican primary results,Candidate,Brayden Myer,Republican,54112,12.7,False,False,2026 Wisconsin Secretary of State election
-2026,Wisconsin,WI,secretary of state,Republican primary results,Write-in,,,1002,0.2,False,False,2026 Wisconsin Secretary of State election
+2026,Wisconsin,WI,secretary of state,Republican primary results,Candidate,Cindy Werner,Republican,61619,14.44,False,False,2026 Wisconsin Secretary of State election
+2026,Wisconsin,WI,secretary of state,Republican primary results,Candidate,Brayden Myer,Republican,54112,12.68,False,False,2026 Wisconsin Secretary of State election
+2026,Wisconsin,WI,secretary of state,Republican primary results,Write-in,,,1002,0.23,False,False,2026 Wisconsin Secretary of State election
 2026,Wisconsin,WI,secretary of state,Republican primary results,Total,,,426712,100.0,False,False,2026 Wisconsin Secretary of State election
 2026,Wisconsin,WI,state treasurer,Republican primary results,Winning,John Leiber,Republican,414940,99.75,True,True,2026 Wisconsin State Treasurer election
 2026,Wisconsin,WI,state treasurer,Republican primary results,Write-in,,,1055,0.25,False,False,2026 Wisconsin State Treasurer election
