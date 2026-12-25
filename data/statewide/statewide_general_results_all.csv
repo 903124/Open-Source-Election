@@ -3311,11 +3311,12 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2018,Oregon,OR,governor,"Oregon gubernatorial election, 2018",Candidate,Chris Henry,Progressive,11013,0.59,False,False,2018 Oregon gubernatorial election
 2018,Oregon,OR,governor,"Oregon gubernatorial election, 2018",Write-in,,,3034,0.16,False,False,2018 Oregon gubernatorial election
 2018,Oregon,OR,governor,"Oregon gubernatorial election, 2018",Total,,,1866997,100.0,False,False,2018 Oregon gubernatorial election
-2018,Pennsylvania,PA,governor,2018 Pennsylvania gubernatorial election,Winning,Tom Wolf (incumbent) John Fetterman,Democratic,2895652,57.77,True,False,2018 Pennsylvania gubernatorial election
-2018,Pennsylvania,PA,governor,2018 Pennsylvania gubernatorial election,Candidate,Scott Wagner Jeff Bartos,Republican,2039882,40.7,False,False,2018 Pennsylvania gubernatorial election
+2018,Pennsylvania,PA,governor,2018 Pennsylvania gubernatorial election,Winning,Tom Wolf (incumbent) John Fetterman,Democratic,2895652,57.74,True,False,2018 Pennsylvania gubernatorial election
+2018,Pennsylvania,PA,governor,2018 Pennsylvania gubernatorial election,Candidate,Scott Wagner Jeff Bartos,Republican,2039882,40.67,False,False,2018 Pennsylvania gubernatorial election
 2018,Pennsylvania,PA,governor,2018 Pennsylvania gubernatorial election,Candidate,Ken Krawchuk Kathleen Smith,Libertarian,49229,0.98,False,False,2018 Pennsylvania gubernatorial election
 2018,Pennsylvania,PA,governor,2018 Pennsylvania gubernatorial election,Candidate,Paul Glover Jocolyn Bowser-Bostick,Green,27792,0.55,False,False,2018 Pennsylvania gubernatorial election
-2018,Pennsylvania,PA,governor,2018 Pennsylvania gubernatorial election,Total,,,5012555,100.0,False,False,2018 Pennsylvania gubernatorial election
+2018,Pennsylvania,PA,governor,2018 Pennsylvania gubernatorial election,Write-in,,,2706,0.05,False,False,2018 Pennsylvania gubernatorial election
+2018,Pennsylvania,PA,governor,2018 Pennsylvania gubernatorial election,Total,,,5015261,100.0,False,False,2018 Pennsylvania gubernatorial election
 2018,Rhode Island,RI,governor,"Rhode Island gubernatorial election, 2018",Winning,Gina Raimondo,Democratic,198122,52.64,True,True,2018 Rhode Island gubernatorial election
 2018,Rhode Island,RI,governor,"Rhode Island gubernatorial election, 2018",Candidate,Allan Fung,Republican,139932,37.18,False,False,2018 Rhode Island gubernatorial election
 2018,Rhode Island,RI,governor,"Rhode Island gubernatorial election, 2018",Candidate,Joe Trillo,Independent,16532,4.39,False,False,2018 Rhode Island gubernatorial election
@@ -4212,11 +4213,12 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2022,Oregon,OR,governor,2022 Oregon gubernatorial election,Candidate,R. Leon Noble,Libertarian,6867.0,0.35,False,False,2022 Oregon gubernatorial election
 2022,Oregon,OR,governor,2022 Oregon gubernatorial election,Write-in,,,2113.0,0.11,False,False,2022 Oregon gubernatorial election
 2022,Oregon,OR,governor,2022 Oregon gubernatorial election,Total,,,1952883.0,100.0,False,False,2022 Oregon gubernatorial election
-2022,Pennsylvania,PA,governor,2022 Pennsylvania gubernatorial election,Winning,Josh Shapiro,Democratic,3031137.0,56.49,True,False,2022 Pennsylvania gubernatorial election
-2022,Pennsylvania,PA,governor,2022 Pennsylvania gubernatorial election,Candidate,Doug Mastriano,Republican,2238477.0,41.71,False,False,2022 Pennsylvania gubernatorial election
+2022,Pennsylvania,PA,governor,2022 Pennsylvania gubernatorial election,Winning,Josh Shapiro,Democratic,3031137.0,56.44,True,False,2022 Pennsylvania gubernatorial election
+2022,Pennsylvania,PA,governor,2022 Pennsylvania gubernatorial election,Candidate,Doug Mastriano,Republican,2238477.0,41.68,False,False,2022 Pennsylvania gubernatorial election
 2022,Pennsylvania,PA,governor,2022 Pennsylvania gubernatorial election,Candidate,Matt Hackenburg,Libertarian,51611.0,0.96,False,False,2022 Pennsylvania gubernatorial election
-2022,Pennsylvania,PA,governor,2022 Pennsylvania gubernatorial election,Candidate,Christina DiGiulio,Green,24436.0,0.46,False,False,2022 Pennsylvania gubernatorial election
+2022,Pennsylvania,PA,governor,2022 Pennsylvania gubernatorial election,Candidate,Christina DiGiulio,Green,24436.0,0.45,False,False,2022 Pennsylvania gubernatorial election
 2022,Pennsylvania,PA,governor,2022 Pennsylvania gubernatorial election,Candidate,Joe Soloski,Keystone,20518.0,0.38,False,False,2022 Pennsylvania gubernatorial election
+2022,Pennsylvania,PA,governor,2022 Pennsylvania gubernatorial election,Write-in,,,4584.0,0.09,False,False,2022 Pennsylvania gubernatorial election
 2022,Pennsylvania,PA,governor,2022 Pennsylvania gubernatorial election,Total,,,5370763.0,100.0,False,False,2022 Pennsylvania gubernatorial election
 2022,Rhode Island,RI,attorney general,2022 Rhode Island Attorney General election,Winning,Peter Neronha,Democratic,217066.0,61.49,True,True,2022 Rhode Island Attorney General election
 2022,Rhode Island,RI,attorney general,2022 Rhode Island Attorney General election,Candidate,Charles Calenda,Republican,135471.0,38.38,False,False,2022 Rhode Island Attorney General election
@@ -5610,16 +5612,16 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,New York,NY,governor,2026 New York gubernatorial election,Total,,,6308619,100.0,False,False,2026 New York gubernatorial election
 2026,North Carolina,NC,judicial,2026 North Carolina Supreme Court Associate Justice Seat 1 election,Winning,Anita Earls,Democratic,2469449,58.9,True,True,2026 North Carolina judicial elections
 2026,North Carolina,NC,judicial,2026 North Carolina Supreme Court Associate Justice Seat 1 election,Candidate,Sarah Stevens,Republican,1723272,41.1,False,False,2026 North Carolina judicial elections
-2026,North Carolina,NC,judicial,2026 North Carolina Supreme Court Associate Justice Seat 1 election,Total,,,2469449,100.0,False,False,2026 North Carolina judicial elections
+2026,North Carolina,NC,judicial,2026 North Carolina Supreme Court Associate Justice Seat 1 election,Total,,,4192721,100.0,False,False,2026 North Carolina judicial elections
 2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 1 election,Winning,John Arrowood,Democratic,2374499,56.81,True,True,2026 North Carolina judicial elections
 2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 1 election,Candidate,Michael Byrne,Republican,1805250,43.19,False,False,2026 North Carolina judicial elections
-2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 1 election,Total,,,2374499,100.0,False,False,2026 North Carolina judicial elections
+2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 1 election,Total,,,4179749,100.0,False,False,2026 North Carolina judicial elections
 2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 2 election,Winning,Toby Hampson,Democratic,2372772,56.82,True,True,2026 North Carolina judicial elections
 2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 2 election,Candidate,George Bell,Republican,1802862,43.18,False,False,2026 North Carolina judicial elections
-2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 2 election,Total,,,2372772,100.0,False,False,2026 North Carolina judicial elections
+2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 2 election,Total,,,4175634,100.0,False,False,2026 North Carolina judicial elections
 2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 3 election,Winning,Christine Walczyk,Democratic,2384774,57.16,True,False,2026 North Carolina judicial elections
 2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 3 election,Candidate,Craig Collins,Republican,1787251,42.84,False,False,2026 North Carolina judicial elections
-2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 3 election,Total,,,2384774,100.0,False,False,2026 North Carolina judicial elections
+2026,North Carolina,NC,judicial,2026 North Carolina Court of Appeals Seat 3 election,Total,,,4172025,100.0,False,False,2026 North Carolina judicial elections
 2026,North Dakota,ND,agriculture commissioner,2026 North Dakota Agriculture Commissioner election,Winning,Doug Goehring,Republican,146547,62.71,True,True,2026 North Dakota Agriculture Commissioner election
 2026,North Dakota,ND,agriculture commissioner,2026 North Dakota Agriculture Commissioner election,Candidate,Vern Thompson,North Dakota Democratic–nonpartisan League,86810,37.15,False,False,2026 North Dakota Agriculture Commissioner election
 2026,North Dakota,ND,agriculture commissioner,2026 North Dakota Agriculture Commissioner election,Write-in,,,317,0.14,False,False,2026 North Dakota Agriculture Commissioner election

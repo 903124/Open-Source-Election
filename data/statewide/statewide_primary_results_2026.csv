@@ -815,11 +815,11 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Nebraska,NE,public service commission,Republican primary,Total,,,15518,100.0,False,False,2026 Nebraska Public Service Commission election
 2026,Nebraska,NE,public service commission,Democratic primary,Winning,Wendy DeBoer,Democratic,34905,100.0,True,False,2026 Nebraska Public Service Commission election
 2026,Nebraska,NE,public service commission,Democratic primary,Total,,,34905,100.0,False,False,2026 Nebraska Public Service Commission election
-2026,Nebraska,NE,secretary of state,Republican primary results,Winning,Scott Petersen,Republican,97430,54.6,True,False,2026 Nebraska Secretary of State election
-2026,Nebraska,NE,secretary of state,Republican primary results,Candidate,Bob Evnen,Republican,80850,45.4,False,True,2026 Nebraska Secretary of State election
+2026,Nebraska,NE,secretary of state,Republican primary results,Winning,Scott Petersen,Republican,97430,54.65,True,False,2026 Nebraska Secretary of State election
+2026,Nebraska,NE,secretary of state,Republican primary results,Candidate,Bob Evnen,Republican,80850,45.35,False,True,2026 Nebraska Secretary of State election
 2026,Nebraska,NE,secretary of state,Republican primary results,Total,,,178280,100.0,False,False,2026 Nebraska Secretary of State election
-2026,Nebraska,NE,secretary of state,Democratic primary,Winning,Sarah Slattery,Democratic,109344,91.2,True,False,2026 Nebraska Secretary of State election
-2026,Nebraska,NE,secretary of state,Democratic primary,Candidate,Lee Cimfel,Democratic,10608,8.8,False,False,2026 Nebraska Secretary of State election
+2026,Nebraska,NE,secretary of state,Democratic primary,Winning,Sarah Slattery,Democratic,109344,91.16,True,False,2026 Nebraska Secretary of State election
+2026,Nebraska,NE,secretary of state,Democratic primary,Candidate,Lee Cimfel,Democratic,10608,8.84,False,False,2026 Nebraska Secretary of State election
 2026,Nebraska,NE,secretary of state,Democratic primary,Total,,,119952,100.0,False,False,2026 Nebraska Secretary of State election
 2026,Nebraska,NE,state auditor,Republican primary,Winning,Mike Foley,Republican,165602,100.0,True,True,2026 Nebraska State Auditor election
 2026,Nebraska,NE,state auditor,Republican primary,Total,,,165602,100.0,False,False,2026 Nebraska State Auditor election
@@ -831,18 +831,18 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Nebraska,NE,state treasurer,Republican primary,Total,,,156208,100.0,False,False,2026 Nebraska State Treasurer election
 2026,Nebraska,NE,state treasurer,Democratic primary,Winning,Daniel Ebers,Democratic,107214,100.0,True,False,2026 Nebraska State Treasurer election
 2026,Nebraska,NE,state treasurer,Democratic primary,Total,,,107214,100.0,False,False,2026 Nebraska State Treasurer election
-2026,Nebraska,NE,governor,Republican primary,Winning,Jim Pillen,Republican,142301,75.4,True,True,2026 Nebraska gubernatorial election
-2026,Nebraska,NE,governor,Republican primary,Candidate,John Walz,Republican,18066,9.6,False,False,2026 Nebraska gubernatorial election
-2026,Nebraska,NE,governor,Republican primary,Candidate,Sheila Korth-Focken,Republican,14621,7.8,False,False,2026 Nebraska gubernatorial election
+2026,Nebraska,NE,governor,Republican primary,Winning,Jim Pillen,Republican,142301,75.41,True,True,2026 Nebraska gubernatorial election
+2026,Nebraska,NE,governor,Republican primary,Candidate,John Walz,Republican,18066,9.57,False,False,2026 Nebraska gubernatorial election
+2026,Nebraska,NE,governor,Republican primary,Candidate,Sheila Korth-Focken,Republican,14621,7.75,False,False,2026 Nebraska gubernatorial election
 2026,Nebraska,NE,governor,Republican primary,Candidate,Gary Rogge,Republican,6986,3.7,False,False,2026 Nebraska gubernatorial election
-2026,Nebraska,NE,governor,Republican primary,Candidate,Jacy Todd,Republican,5125,2.7,False,False,2026 Nebraska gubernatorial election
-2026,Nebraska,NE,governor,Republican primary,Candidate,Sal Holguin,Republican,1612,0.9,False,False,2026 Nebraska gubernatorial election
+2026,Nebraska,NE,governor,Republican primary,Candidate,Jacy Todd,Republican,5125,2.72,False,False,2026 Nebraska gubernatorial election
+2026,Nebraska,NE,governor,Republican primary,Candidate,Sal Holguin,Republican,1612,0.85,False,False,2026 Nebraska gubernatorial election
 2026,Nebraska,NE,governor,Republican primary,Total,,,188711,100.0,False,False,2026 Nebraska gubernatorial election
-2026,Nebraska,NE,governor,Democratic primary,Winning,Lynne Walz,Democratic,116458,91.5,True,False,2026 Nebraska gubernatorial election
-2026,Nebraska,NE,governor,Democratic primary,Candidate,Larry Marvin,Democratic,10847,8.5,False,False,2026 Nebraska gubernatorial election
+2026,Nebraska,NE,governor,Democratic primary,Winning,Lynne Walz,Democratic,116458,91.48,True,False,2026 Nebraska gubernatorial election
+2026,Nebraska,NE,governor,Democratic primary,Candidate,Larry Marvin,Democratic,10847,8.52,False,False,2026 Nebraska gubernatorial election
 2026,Nebraska,NE,governor,Democratic primary,Total,,,127305,100.0,False,False,2026 Nebraska gubernatorial election
-2026,Nebraska,NE,governor,Legal Marijuana Now primary,Winning,Rick Beard,Now,349,69.1,True,False,2026 Nebraska gubernatorial election
-2026,Nebraska,NE,governor,Legal Marijuana Now primary,Candidate,James Charvat,Now,156,30.9,False,False,2026 Nebraska gubernatorial election
+2026,Nebraska,NE,governor,Legal Marijuana Now primary,Winning,Rick Beard,Now,349,69.11,True,False,2026 Nebraska gubernatorial election
+2026,Nebraska,NE,governor,Legal Marijuana Now primary,Candidate,James Charvat,Now,156,30.89,False,False,2026 Nebraska gubernatorial election
 2026,Nebraska,NE,governor,Legal Marijuana Now primary,Total,,,505,100.0,False,False,2026 Nebraska gubernatorial election
 2026,Nevada,NV,attorney general,Democratic primary results,Winning,Nicole Cannizzaro,Democratic,112560,60.65,True,False,2026 Nevada Attorney General election
 2026,Nevada,NV,attorney general,Democratic primary results,Candidate,Zach Conine,Democratic,65255,35.16,False,False,2026 Nevada Attorney General election
@@ -987,12 +987,12 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,New York,NY,state auditor,Democratic primary results,Candidate,Raj Goyle,Democratic,127097,14.0,False,False,2026 New York State Comptroller election
 2026,New York,NY,state auditor,Democratic primary results,Write-in,,,3813,0.4,False,False,2026 New York State Comptroller election
 2026,New York,NY,state auditor,Democratic primary results,Total,,,910616,100.0,False,False,2026 New York State Comptroller election
-2026,North Carolina,NC,judicial,Republican primary,Winning,Michael Byrne,Republican,301730,51.54,True,False,2026 North Carolina judicial elections
-2026,North Carolina,NC,judicial,Republican primary,Candidate,Matt Smith,Republican,283660,48.46,False,False,2026 North Carolina judicial elections
-2026,North Carolina,NC,judicial,Republican primary,Total,,,585390,100.0,False,False,2026 North Carolina judicial elections
-2026,North Carolina,NC,judicial,Democratic primary,Winning,Christine Walczyk,Democratic,492809,62.33,True,False,2026 North Carolina judicial elections
-2026,North Carolina,NC,judicial,Democratic primary,Candidate,James Whalen,Democratic,297780,37.67,False,False,2026 North Carolina judicial elections
-2026,North Carolina,NC,judicial,Democratic primary,Total,,,788130,100.0,False,False,2026 North Carolina judicial elections
+2026,North Carolina,NC,judicial,Republican primary,Winning,Michael Byrne,Republican,301726,51.54,True,False,2026 North Carolina judicial elections
+2026,North Carolina,NC,judicial,Republican primary,Candidate,Matt Smith,Republican,283649,48.46,False,False,2026 North Carolina judicial elections
+2026,North Carolina,NC,judicial,Republican primary,Total,,,585375,100.0,False,False,2026 North Carolina judicial elections
+2026,North Carolina,NC,judicial,Democratic primary,Winning,Christine Walczyk,Democratic,492796,62.33,True,False,2026 North Carolina judicial elections
+2026,North Carolina,NC,judicial,Democratic primary,Candidate,James Whalen,Democratic,297765,37.67,False,False,2026 North Carolina judicial elections
+2026,North Carolina,NC,judicial,Democratic primary,Total,,,790561,100.0,False,False,2026 North Carolina judicial elections
 2026,North Dakota,ND,agriculture commissioner,Republican primary results,Winning,Doug Goehring,Republican,75154,99.5,True,True,2026 North Dakota Agriculture Commissioner election
 2026,North Dakota,ND,agriculture commissioner,Republican primary results,Write-in,,,389,0.5,False,False,2026 North Dakota Agriculture Commissioner election
 2026,North Dakota,ND,agriculture commissioner,Republican primary results,Total,,,75543,100.0,False,False,2026 North Dakota Agriculture Commissioner election

@@ -6589,34 +6589,35 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Washington,WA,State House,POSITION 2,general,Evan Jones,Democratic,29549.0,37.2,False,False
 2026,Washington,WA,State House,POSITION 1,general,Strom Peterson,Democratic,31847.0,57.8,True,True
 2026,Washington,WA,State House,POSITION 1,general,Jason Moon,Democratic,22455.0,40.8,False,False
-2026,Washington,WA,State House,POSITION 2,general,Lillian Ortiz-Self,Democratic,,,False,True
-2026,Washington,WA,State House,POSITION 2,general,Bruce Guthrie,Libertarian,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,Beth Doglio,Democratic,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,Don Hewett,Republican,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Lisa Parshley,Democratic,,,False,True
-2026,Washington,WA,State House,POSITION 2,general,Jamie Keenan-deVargas,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,Tara Simmons,Democratic,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,Daria Ilgen,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Greg Nance,Democratic,,,False,True
-2026,Washington,WA,State House,POSITION 2,general,Lance Byrd,Republican,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,Adam Bernbaum,Democratic,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,Eric Pratt,Republican,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Marcia Kelbon,No party preference,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Kaylee Kuehn,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,Michael Keaton,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,David Berg,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Cyndy Jacobsen,Republican,,,False,True
-2026,Washington,WA,State House,POSITION 2,general,Jenn Marie Strickling,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,David Olson,Republican,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,Adison Richards,Democratic,,,False,True
-2026,Washington,WA,State House,POSITION 2,general,Katy Cornell,Republican,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Renee Hernandez Greenfield,Democratic,,,False,False
-2026,Washington,WA,State House,POSITION 1,general,Laurie Jinkins,Democratic,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,Carole Sue Braaten,Republican,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Jake Fey,Democratic,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,Mari Leavitt,Democratic,,,False,True
-2026,Washington,WA,State House,POSITION 1,general,Kathy Richardson,Republican,,,False,False
-2026,Washington,WA,State House,POSITION 2,general,Dan Bronoske,Democratic,,,False,True
+2026,Washington,WA,State House,POSITION 2,general,Lillian Ortiz-Self,Democratic,41226.0,72.0,True,True
+2026,Washington,WA,State House,POSITION 2,general,Bruce Guthrie,Libertarian,15734.0,27.5,False,False
+2026,Washington,WA,State House,POSITION 1,general,Beth Doglio,Democratic,53582.0,71.9,True,True
+2026,Washington,WA,State House,POSITION 1,general,Don Hewett,Republican,20694.0,27.8,False,False
+2026,Washington,WA,State House,POSITION 2,general,Lisa Parshley,Democratic,44202.0,66.0,True,True
+2026,Washington,WA,State House,POSITION 2,general,Jamie Keenan-deVargas,Democratic,20834.0,31.1,False,False
+2026,Washington,WA,State House,POSITION 1,general,Tarra Simmons,Democratic,34751.0,49.4,True,True
+2026,Washington,WA,State House,POSITION 1,general,Daria Ilgen,Democratic,34205.0,48.7,False,False
+2026,Washington,WA,State House,POSITION 2,general,Greg Nance,Democratic,52697.0,69.8,True,True
+2026,Washington,WA,State House,POSITION 2,general,Lance Byrd,Republican,22673.0,30.0,False,False
+2026,Washington,WA,State House,POSITION 1,general,Adam Bernbaum,Democratic,50063.0,60.5,True,True
+2026,Washington,WA,State House,POSITION 1,general,Eric Pratt,Republican,32560.0,39.4,False,False
+2026,Washington,WA,State House,POSITION 2,general,Kaylee Kuehn,Democratic,44252.0,54.6,True,False
+2026,Washington,WA,State House,POSITION 2,general,Marcia Kelbon,No party preference,36579.0,45.1,False,False
+2026,Washington,WA,State House,POSITION 1,general,David Berg,Democratic,29047.0,50.8,True,False
+2026,Washington,WA,State House,POSITION 1,general,Michael Keaton,Republican,28053.0,49.1,False,True
+2026,Washington,WA,State House,POSITION 2,general,Jenn Marie Strickling,Democratic,28544.0,50.0,True,False
+2026,Washington,WA,State House,POSITION 2,general,Cyndy Jacobsen,Republican,28464.0,49.9,False,True
+2026,Washington,WA,State House,POSITION 1,general,Adison Richards,Democratic,43217.0,55.3,True,True
+2026,Washington,WA,State House,POSITION 1,general,David Olson,Republican,34917.0,44.6,False,False
+2026,Washington,WA,State House,POSITION 2,general,Renee Hernandez Greenfield,Democratic,41803.0,53.5,True,False
+2026,Washington,WA,State House,POSITION 2,general,Katy Cornell,Republican,36256.0,46.4,False,False
+2026,Washington,WA,State House,POSITION 1,general,Laurie Jinkins,Democratic,47255.0,76.5,True,True
+2026,Washington,WA,State House,POSITION 1,general,Carole Sue Braaten,Republican,14397.0,23.3,False,False
+2026,Washington,WA,State House,POSITION 2,general,Jake Fey,Democratic,47940.0,96.6,True,True
+2026,Washington,WA,State House,POSITION 1,general,Mari Leavitt,Democratic,30345.0,64.3,True,True
+2026,Washington,WA,State House,POSITION 1,general,Kathy Richardson,Republican,16752.0,35.5,False,False
+2026,Washington,WA,State House,POSITION 2,general,Dan Bronoske,Democratic,30527.0,66.7,True,True
+2026,Washington,WA,State House,POSITION 2,general,Kerry Hills,No party preference,14971.0,32.7,False,False
 2026,Washington,WA,State House,POSITION 1,general,Krista Perez,Democratic,,,False,False
 2026,Washington,WA,State House,POSITION 1,general,Melanie Morgan,Democratic,,,False,True
 2026,Washington,WA,State House,POSITION 2,general,Joe Bushnell,Democratic,,,False,False

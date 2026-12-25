@@ -1493,41 +1493,41 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Texas,TX,State Senate,28,general,Riley Rodriquez,Democratic,84273,30.32,False,False
 2026,Texas,TX,State Senate,31,general,Kevin Sparks,Republican,163900,73.11,True,True
 2026,Texas,TX,State Senate,31,general,John Betancourt,Democratic,60289,26.89,False,False
-2026,Utah,UT,State Senate,1,general,Scott Sandall,Republican,24524.0,65.8,True,True
-2026,Utah,UT,State Senate,1,general,Claudia Bigler,Democratic,9570.0,25.7,False,False
-2026,Utah,UT,State Senate,1,general,Julie Quinlan,Forward,3163.0,8.5,False,False
-2026,Utah,UT,State Senate,5,general,Christina Hernandez,Democratic,17466.0,56.0,True,False
-2026,Utah,UT,State Senate,5,general,Jill Koford,Republican,13734.0,44.0,False,False
-2026,Utah,UT,State Senate,6,general,Tami Tran,Republican,18430.0,56.0,True,False
-2026,Utah,UT,State Senate,6,general,Jared Neal,Democratic,11723.0,36.0,False,False
-2026,Utah,UT,State Senate,6,general,Josh Smith,Forward,2383.0,7.3,False,False
-2026,Utah,UT,State Senate,7,general,Stephanie Hollist,Republican,22765.0,56.8,True,False
-2026,Utah,UT,State Senate,7,general,Garret Rushforth,Democratic,15158.0,37.8,False,False
-2026,Utah,UT,State Senate,7,general,Jeffrey Ostler,Constitution,2128.0,5.3,False,False
-2026,Utah,UT,State Senate,9,general,Jen Plumb,Democratic,34404.0,84.64,True,False
-2026,Utah,UT,State Senate,9,general,Thaddeus A. Evans,Republican,5059.0,12.45,False,False
-2026,Utah,UT,State Senate,9,general,J. Lowry Snow,Forward,1185.0,2.92,False,False
-2026,Utah,UT,State Senate,11,general,Brooks Benson,Republican,16358.0,50.19,True,False
-2026,Utah,UT,State Senate,11,general,Emily Buss,Forward,16236.0,49.81,False,True
-2026,Utah,UT,State Senate,12,general,Karen Kwan,Democratic,17592.0,68.89,True,False
-2026,Utah,UT,State Senate,12,general,Deidre Tyler,Republican,7944.0,31.11,False,False
-2026,Utah,UT,State Senate,13,general,Silvia Catten,Democratic,,,True,False
-2026,Utah,UT,State Senate,13,general,Ryan L. Mahoney,Republican,,,False,False
-2026,Utah,UT,State Senate,13,general,Colin Smith,Forward,,,False,False
-2026,Utah,UT,State Senate,14,general,Stephanie Pitcher,Democratic,,,True,True
-2026,Utah,UT,State Senate,18,general,Doug Fiefia,Republican,,,True,False
-2026,Utah,UT,State Senate,18,general,A. Dane Anderson,Democratic,,,False,False
-2026,Utah,UT,State Senate,19,general,Shana Anderson,Democratic,,,True,False
-2026,Utah,UT,State Senate,19,general,Kirk Cullimore Jr.,Republican,,,False,True
-2026,Utah,UT,State Senate,20,general,Ronald Winterton,Republican,,,True,True
-2026,Utah,UT,State Senate,20,general,Annette McRae,Forward,,,False,False
-2026,Utah,UT,State Senate,21,general,Brady Brammer,Republican,,,True,True
-2026,Utah,UT,State Senate,21,general,Kandee Myers,Democratic,,,False,False
-2026,Utah,UT,State Senate,21,general,Wayne Woodfield,Forward,,,False,False
-2026,Utah,UT,State Senate,23,general,Keith Grover,Republican,,,True,True
-2026,Utah,UT,State Senate,23,general,Tucker Smith,Democratic,,,False,False
-2026,Utah,UT,State Senate,28,general,Evan Vickers,Republican,,,True,True
-2026,Utah,UT,State Senate,28,general,Richard S. Robillard,Democratic,,,False,False
+2026,Utah,UT,State Senate,1,general,Scott Sandall,Republican,24524,65.8,True,True
+2026,Utah,UT,State Senate,1,general,Claudia Bigler,Democratic,9570,25.7,False,False
+2026,Utah,UT,State Senate,1,general,Julie Quinlan,Forward,3163,8.5,False,False
+2026,Utah,UT,State Senate,5,general,Christina Hernandez,Democratic,17466,56.0,True,False
+2026,Utah,UT,State Senate,5,general,Jill Koford,Republican,13734,44.0,False,False
+2026,Utah,UT,State Senate,6,general,Tami Tran,Republican,18430,56.0,True,False
+2026,Utah,UT,State Senate,6,general,Jared Neal,Democratic,11723,36.0,False,False
+2026,Utah,UT,State Senate,6,general,Josh Smith,Forward,2383,7.3,False,False
+2026,Utah,UT,State Senate,7,general,Stephanie Hollist,Republican,22765,56.8,True,False
+2026,Utah,UT,State Senate,7,general,Garret Rushforth,Democratic,15158,37.8,False,False
+2026,Utah,UT,State Senate,7,general,Jeffrey Ostler,Constitution,2128,5.3,False,False
+2026,Utah,UT,State Senate,9,general,Jen Plumb,Democratic,34404,84.64,True,False
+2026,Utah,UT,State Senate,9,general,Thaddeus A. Evans,Republican,5059,12.45,False,False
+2026,Utah,UT,State Senate,9,general,J. Lowry Snow,Forward,1185,2.92,False,False
+2026,Utah,UT,State Senate,11,general,Brooks Benson,Republican,16358,50.19,True,False
+2026,Utah,UT,State Senate,11,general,Emily Buss,Forward,16236,49.81,False,True
+2026,Utah,UT,State Senate,12,general,Karen Kwan,Democratic,17592,68.89,True,False
+2026,Utah,UT,State Senate,12,general,Deidre Tyler,Republican,7944,31.11,False,False
+2026,Utah,UT,State Senate,13,general,Silvia Catten,Democratic,26396,77.41,True,False
+2026,Utah,UT,State Senate,13,general,Ryan L. Mahoney,Republican,6345,18.61,False,False
+2026,Utah,UT,State Senate,13,general,Colin Smith,Forward,1358,3.98,False,False
+2026,Utah,UT,State Senate,14,general,Stephanie Pitcher,Democratic,39351,100.0,True,True
+2026,Utah,UT,State Senate,18,general,Doug Fiefia,Republican,20485,58.91,True,False
+2026,Utah,UT,State Senate,18,general,A. Dane Anderson,Democratic,14290,41.09,False,False
+2026,Utah,UT,State Senate,19,general,Shana Anderson,Democratic,24859,54.07,True,False
+2026,Utah,UT,State Senate,19,general,Kirk Cullimore Jr.,Republican,21113,45.93,False,True
+2026,Utah,UT,State Senate,20,general,Ronald Winterton,Republican,22931,60.65,True,True
+2026,Utah,UT,State Senate,20,general,Annette McRae,Forward,14876,39.35,False,False
+2026,Utah,UT,State Senate,21,general,Brady Brammer,Republican,22322,57.05,True,True
+2026,Utah,UT,State Senate,21,general,Kandee Myers,Democratic,10984,28.07,False,False
+2026,Utah,UT,State Senate,21,general,Wayne Woodfield,Forward,5818,14.87,False,False
+2026,Utah,UT,State Senate,23,general,Keith Grover,Republican,15174,54.55,True,True
+2026,Utah,UT,State Senate,23,general,Tucker Smith,Democratic,12642,45.45,False,False
+2026,Utah,UT,State Senate,28,general,Evan Vickers,Republican,27707,75.16,True,True
+2026,Utah,UT,State Senate,28,general,Richard S. Robillard,Democratic,9156,24.84,False,False
 2026,Vermont,VT,State Senate,ADDISON SENATE,general,Hannah Sessions,Democratic,12671.0,31.83,True,False
 2026,Vermont,VT,State Senate,ADDISON SENATE,general,Ruth Hardy,Democratic,12500.0,31.4,True,True
 2026,Vermont,VT,State Senate,ADDISON SENATE,general,Steven Heffernan,Republican,7922.0,19.9,False,True

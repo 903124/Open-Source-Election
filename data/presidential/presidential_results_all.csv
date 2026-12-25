@@ -296511,15 +296511,21 @@ year,state,state_code,county,subdivision_type,candidate,party,votes,percentage,t
 2024,Connecticut,CT,Windham,County,Donald Trump,Republican,30911,54.34,56887,Republican
 2024,Connecticut,CT,Windham,County,Kamala Harris,Democratic,25073,44.08,56887,Republican
 2024,Connecticut,CT,Windham,County,Other,Other,903,1.59,56887,Republican
+2024,Delaware,DE,Kent,County,Chase Oliver,Libertarian,323,0.37,88289,Democratic
 2024,Delaware,DE,Kent,County,Donald Trump,Republican,42458,48.09,88289,Democratic
 2024,Delaware,DE,Kent,County,Kamala Harris,Democratic,44222,50.09,88289,Democratic
-2024,Delaware,DE,Kent,County,Other,Other,1609,1.82,88289,Democratic
+2024,Delaware,DE,Kent,County,Other,Other,306,0.34,88289,Democratic
+2024,Delaware,DE,Kent,County,Robert F. Kennedy Jr.,Independent,980,1.11,88289,Democratic
+2024,Delaware,DE,New Castle,County,Chase Oliver,Libertarian,1270,0.46,276859,Democratic
 2024,Delaware,DE,New Castle,County,Donald Trump,Republican,90868,32.82,276859,Democratic
 2024,Delaware,DE,New Castle,County,Kamala Harris,Democratic,180700,65.27,276859,Democratic
-2024,Delaware,DE,New Castle,County,Other,Other,5291,1.91,276859,Democratic
+2024,Delaware,DE,New Castle,County,Other,Other,1464,0.53,276859,Democratic
+2024,Delaware,DE,New Castle,County,Robert F. Kennedy Jr.,Independent,2557,0.92,276859,Democratic
+2024,Delaware,DE,Sussex,County,Chase Oliver,Libertarian,445,0.3,147764,Republican
 2024,Delaware,DE,Sussex,County,Donald Trump,Republican,81025,54.83,147764,Republican
 2024,Delaware,DE,Sussex,County,Kamala Harris,Democratic,64836,43.88,147764,Republican
-2024,Delaware,DE,Sussex,County,Other,Other,1903,1.29,147764,Republican
+2024,Delaware,DE,Sussex,County,Other,Other,359,0.25,147764,Republican
+2024,Delaware,DE,Sussex,County,Robert F. Kennedy Jr.,Independent,1099,0.74,147764,Republican
 2024,District of Columbia,DC,Ward 1,Ward,Donald Trump,Republican,2056,5.08,40463,Democratic
 2024,District of Columbia,DC,Ward 1,Ward,Kamala Harris,Democratic,36882,91.15,40463,Democratic
 2024,District of Columbia,DC,Ward 1,Ward,Other,Various Parties,1525,3.77,40463,Democratic
@@ -297223,20 +297229,25 @@ year,state,state_code,county,subdivision_type,candidate,party,votes,percentage,t
 2024,Georgia,GA,Worth,County,Kamala Harris,Democratic,2300,24.71,9309,Republican
 2024,Georgia,GA,Worth,County,Other,Other,18,0.19,9309,Republican
 2024,Hawaii,HI,Hawaii,County,Donald Trump,Republican,28748,34.71,82823,Democratic
+2024,Hawaii,HI,Hawaii,County,Jill Stein,Green,955,1.15,82823,Democratic
 2024,Hawaii,HI,Hawaii,County,Kamala Harris,Democratic,52163,62.98,82823,Democratic
-2024,Hawaii,HI,Hawaii,County,Other,Other,1912,2.31,82823,Democratic
+2024,Hawaii,HI,Hawaii,County,Other,Other,957,1.16,82823,Democratic
 2024,Hawaii,HI,Honolulu,County,Donald Trump,Republican,130489,38.28,340921,Democratic
+2024,Hawaii,HI,Honolulu,County,Jill Stein,Green,2503,0.73,340921,Democratic
 2024,Hawaii,HI,Honolulu,County,Kamala Harris,Democratic,204301,59.93,340921,Democratic
-2024,Hawaii,HI,Honolulu,County,Other,Other,6131,1.79,340921,Democratic
+2024,Hawaii,HI,Honolulu,County,Other,Other,3628,1.06,340921,Democratic
 2024,Hawaii,HI,Kalawao,County,Donald Trump,Republican,3,16.67,18,Democratic
+2024,Hawaii,HI,Kalawao,County,Jill Stein,Green,0,0.0,18,Democratic
 2024,Hawaii,HI,Kalawao,County,Kamala Harris,Democratic,15,83.33,18,Democratic
 2024,Hawaii,HI,Kalawao,County,Other,Other,0,0.0,18,Democratic
 2024,Hawaii,HI,Kauaʻi,County,Donald Trump,Republican,11803,39.26,30064,Democratic
+2024,Hawaii,HI,Kauaʻi,County,Jill Stein,Green,283,0.94,30064,Democratic
 2024,Hawaii,HI,Kauaʻi,County,Kamala Harris,Democratic,17675,58.79,30064,Democratic
-2024,Hawaii,HI,Kauaʻi,County,Other,Other,586,1.95,30064,Democratic
+2024,Hawaii,HI,Kauaʻi,County,Other,Other,303,1.01,30064,Democratic
 2024,Hawaii,HI,Maui,County,Donald Trump,Republican,22618,35.97,62875,Democratic
+2024,Hawaii,HI,Maui,County,Jill Stein,Green,646,1.03,62875,Democratic
 2024,Hawaii,HI,Maui,County,Kamala Harris,Democratic,38890,61.85,62875,Democratic
-2024,Hawaii,HI,Maui,County,Other,Other,1367,2.17,62875,Democratic
+2024,Hawaii,HI,Maui,County,Other,Other,721,1.14,62875,Democratic
 2024,Idaho,ID,Ada,County,Donald Trump,Republican,143759,53.36,267419,Republican
 2024,Idaho,ID,Ada,County,Kamala Harris,Democratic,116116,43.1,267419,Republican
 2024,Idaho,ID,Ada,County,Other,Other,9558,3.54,267419,Republican
