@@ -266,19 +266,21 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2024,Oregon,OR,state treasurer,2024 Oregon State Treasurer election,Candidate,Mary King,Families,155473,7.31,False,False,2024 Oregon State Treasurer election
 2024,Oregon,OR,state treasurer,2024 Oregon State Treasurer election,Write-in,,,1882,0.09,False,False,2024 Oregon State Treasurer election
 2024,Oregon,OR,state treasurer,2024 Oregon State Treasurer election,Total,,,2127268,100.0,False,False,2024 Oregon State Treasurer election
-2024,Pennsylvania,PA,attorney general,2024 Pennsylvania attorney general election,Winning,Dave Sunday,Republican,3496679,50.81,True,False,2024 Pennsylvania Attorney General election
-2024,Pennsylvania,PA,attorney general,2024 Pennsylvania attorney general election,Candidate,Eugene DePasquale,Democratic,3179376,46.2,False,False,2024 Pennsylvania Attorney General election
-2024,Pennsylvania,PA,attorney general,2024 Pennsylvania attorney general election,Candidate,Rob Cowburn,Libertarian,88835,1.29,False,False,2024 Pennsylvania Attorney General election
-2024,Pennsylvania,PA,attorney general,2024 Pennsylvania attorney general election,Candidate,Richard Weiss,Green,68046,0.99,False,False,2024 Pennsylvania Attorney General election
-2024,Pennsylvania,PA,attorney general,2024 Pennsylvania attorney general election,Candidate,Justin Magill,Constitution,31282,0.45,False,False,2024 Pennsylvania Attorney General election
-2024,Pennsylvania,PA,attorney general,2024 Pennsylvania attorney general election,Candidate,Eric Settle,Forward,18151,0.26,False,False,2024 Pennsylvania Attorney General election
-2024,Pennsylvania,PA,attorney general,2024 Pennsylvania attorney general election,Total,,,6882369,100.0,False,False,2024 Pennsylvania Attorney General election
-2024,Pennsylvania,PA,state treasurer,2024 Pennsylvania State Treasurer election,Winning,Stacy Garrity,Republican,3542336,51.91,True,True,2024 Pennsylvania State Treasurer election
-2024,Pennsylvania,PA,state treasurer,2024 Pennsylvania State Treasurer election,Candidate,Erin McClelland,Democratic,3115393,45.65,False,False,2024 Pennsylvania State Treasurer election
+2024,Pennsylvania,PA,attorney general,2024 Pennsylvania Attorney General election,Winning,Dave Sunday,Republican,3496679,50.77,True,False,2024 Pennsylvania Attorney General election
+2024,Pennsylvania,PA,attorney general,2024 Pennsylvania Attorney General election,Candidate,Eugene DePasquale,Democratic,3179376,46.16,False,False,2024 Pennsylvania Attorney General election
+2024,Pennsylvania,PA,attorney general,2024 Pennsylvania Attorney General election,Candidate,Rob Cowburn,Libertarian,88835,1.29,False,False,2024 Pennsylvania Attorney General election
+2024,Pennsylvania,PA,attorney general,2024 Pennsylvania Attorney General election,Candidate,Richard Weiss,Green,68046,0.99,False,False,2024 Pennsylvania Attorney General election
+2024,Pennsylvania,PA,attorney general,2024 Pennsylvania Attorney General election,Candidate,Justin Magill,Constitution,31282,0.45,False,False,2024 Pennsylvania Attorney General election
+2024,Pennsylvania,PA,attorney general,2024 Pennsylvania Attorney General election,Candidate,Eric Settle,Forward,18151,0.26,False,False,2024 Pennsylvania Attorney General election
+2024,Pennsylvania,PA,attorney general,2024 Pennsylvania Attorney General election,Write-in,,,5445,0.08,False,False,2024 Pennsylvania Attorney General election
+2024,Pennsylvania,PA,attorney general,2024 Pennsylvania Attorney General election,Total,,,6887814,100.0,False,False,2024 Pennsylvania Attorney General election
+2024,Pennsylvania,PA,state treasurer,2024 Pennsylvania State Treasurer election,Winning,Stacy Garrity,Republican,3542336,51.85,True,True,2024 Pennsylvania State Treasurer election
+2024,Pennsylvania,PA,state treasurer,2024 Pennsylvania State Treasurer election,Candidate,Erin McClelland,Democratic,3115393,45.6,False,False,2024 Pennsylvania State Treasurer election
 2024,Pennsylvania,PA,state treasurer,2024 Pennsylvania State Treasurer election,Candidate,Nick Ciesielski,Libertarian,99228,1.45,False,False,2024 Pennsylvania State Treasurer election
 2024,Pennsylvania,PA,state treasurer,2024 Pennsylvania State Treasurer election,Candidate,Troy Bowman,Constitution,40886,0.6,False,False,2024 Pennsylvania State Treasurer election
 2024,Pennsylvania,PA,state treasurer,2024 Pennsylvania State Treasurer election,Candidate,Chris Foster,Forward,26753,0.39,False,False,2024 Pennsylvania State Treasurer election
-2024,Pennsylvania,PA,state treasurer,2024 Pennsylvania State Treasurer election,Total,,,6824596,100.0,False,False,2024 Pennsylvania State Treasurer election
+2024,Pennsylvania,PA,state treasurer,2024 Pennsylvania State Treasurer election,Write-in,,,6745,0.1,False,False,2024 Pennsylvania State Treasurer election
+2024,Pennsylvania,PA,state treasurer,2024 Pennsylvania State Treasurer election,Total,,,6831341,100.0,False,False,2024 Pennsylvania State Treasurer election
 2024,South Dakota,SD,public utilities commission,2024 South Dakota Public Utilities Commission election,Winning,Kristie Fiegen,Republican,272099,67.8,True,True,2024 South Dakota Public Utilities Commission election
 2024,South Dakota,SD,public utilities commission,2024 South Dakota Public Utilities Commission election,Candidate,Forrest Wilson,Democratic,108029,26.92,False,False,2024 South Dakota Public Utilities Commission election
 2024,South Dakota,SD,public utilities commission,2024 South Dakota Public Utilities Commission election,Candidate,Gideon Oakes,Libertarian,21176,5.28,False,False,2024 South Dakota Public Utilities Commission election

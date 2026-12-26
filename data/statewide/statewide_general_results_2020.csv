@@ -133,16 +133,18 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2020,Oregon,OR,state treasurer,2020 Oregon State Treasurer election,Candidate,Michael Marsh,Constitution,51894,2.3,False,False,2020 Oregon State Treasurer election
 2020,Oregon,OR,state treasurer,2020 Oregon State Treasurer election,Write-in,,,2072,0.09,False,False,2020 Oregon State Treasurer election
 2020,Oregon,OR,state treasurer,2020 Oregon State Treasurer election,Total,,,2257455,100.0,False,False,2020 Oregon State Treasurer election
-2020,Pennsylvania,PA,attorney general,"Pennsylvania Attorney General election, 2020",Winning,Josh Shapiro,Democratic,3461472,50.85,True,True,2020 Pennsylvania Attorney General election
-2020,Pennsylvania,PA,attorney general,"Pennsylvania Attorney General election, 2020",Candidate,Heather Heidelbaugh,Republican,3153831,46.33,False,False,2020 Pennsylvania Attorney General election
-2020,Pennsylvania,PA,attorney general,"Pennsylvania Attorney General election, 2020",Candidate,Daniel Wassmer,Libertarian,120489,1.77,False,False,2020 Pennsylvania Attorney General election
-2020,Pennsylvania,PA,attorney general,"Pennsylvania Attorney General election, 2020",Candidate,Richard L. Weiss,Green,70804,1.04,False,False,2020 Pennsylvania Attorney General election
-2020,Pennsylvania,PA,attorney general,"Pennsylvania Attorney General election, 2020",Total,,,6806596,100.0,False,False,2020 Pennsylvania Attorney General election
-2020,Pennsylvania,PA,state treasurer,"Pennsylvania State Treasurer election, 2020",Winning,Stacy Garrity,Republican,3291877,48.68,True,False,2020 Pennsylvania State Treasurer election
-2020,Pennsylvania,PA,state treasurer,"Pennsylvania State Treasurer election, 2020",Candidate,Joe Torsella,Democratic,3239331,47.91,False,True,2020 Pennsylvania State Treasurer election
-2020,Pennsylvania,PA,state treasurer,"Pennsylvania State Treasurer election, 2020",Candidate,Joseph Soloski,Libertarian,148614,2.2,False,False,2020 Pennsylvania State Treasurer election
-2020,Pennsylvania,PA,state treasurer,"Pennsylvania State Treasurer election, 2020",Candidate,Timothy Runkle,Green,81984,1.21,False,False,2020 Pennsylvania State Treasurer election
-2020,Pennsylvania,PA,state treasurer,"Pennsylvania State Treasurer election, 2020",Total,,,6761806,100.0,False,False,2020 Pennsylvania State Treasurer election
+2020,Pennsylvania,PA,attorney general,2020 Pennsylvania Attorney General election,Winning,Josh Shapiro,Democratic,3461472,50.83,True,True,2020 Pennsylvania Attorney General election
+2020,Pennsylvania,PA,attorney general,2020 Pennsylvania Attorney General election,Candidate,Heather Heidelbaugh,Republican,3153831,46.31,False,False,2020 Pennsylvania Attorney General election
+2020,Pennsylvania,PA,attorney general,2020 Pennsylvania Attorney General election,Candidate,Daniel Wassmer,Libertarian,120489,1.77,False,False,2020 Pennsylvania Attorney General election
+2020,Pennsylvania,PA,attorney general,2020 Pennsylvania Attorney General election,Candidate,Richard L. Weiss,Green,70804,1.04,False,False,2020 Pennsylvania Attorney General election
+2020,Pennsylvania,PA,attorney general,2020 Pennsylvania Attorney General election,Write-in,,,3270,0.05,False,False,2020 Pennsylvania Attorney General election
+2020,Pennsylvania,PA,attorney general,2020 Pennsylvania Attorney General election,Total,,,6809866,100.0,False,False,2020 Pennsylvania Attorney General election
+2020,Pennsylvania,PA,state treasurer,2020 Pennsylvania State Treasurer election,Winning,Stacy Garrity,Republican,3291877,48.66,True,False,2020 Pennsylvania State Treasurer election
+2020,Pennsylvania,PA,state treasurer,2020 Pennsylvania State Treasurer election,Candidate,Joe Torsella,Democratic,3239331,47.88,False,True,2020 Pennsylvania State Treasurer election
+2020,Pennsylvania,PA,state treasurer,2020 Pennsylvania State Treasurer election,Candidate,Joseph Soloski,Libertarian,148614,2.2,False,False,2020 Pennsylvania State Treasurer election
+2020,Pennsylvania,PA,state treasurer,2020 Pennsylvania State Treasurer election,Candidate,Timothy Runkle,Green,81984,1.21,False,False,2020 Pennsylvania State Treasurer election
+2020,Pennsylvania,PA,state treasurer,2020 Pennsylvania State Treasurer election,Write-in,,,3626,0.05,False,False,2020 Pennsylvania State Treasurer election
+2020,Pennsylvania,PA,state treasurer,2020 Pennsylvania State Treasurer election,Total,,,6765432,100.0,False,False,2020 Pennsylvania State Treasurer election
 2020,South Dakota,SD,public utilities commission,2020 South Dakota Public Utilities Commission election,Winning,Gary Hanson,Republican,272378,68.01,True,True,2020 South Dakota Public Utilities Commission election
 2020,South Dakota,SD,public utilities commission,2020 South Dakota Public Utilities Commission election,Candidate,Remi W. B. Bald Eagle,Democratic,107494,26.84,False,False,2020 South Dakota Public Utilities Commission election
 2020,South Dakota,SD,public utilities commission,2020 South Dakota Public Utilities Commission election,Candidate,Devin Saxon,Libertarian,20622,5.15,False,False,2020 South Dakota Public Utilities Commission election
