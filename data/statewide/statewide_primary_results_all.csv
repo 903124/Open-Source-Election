@@ -8844,14 +8844,14 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,New Hampshire,NH,executive council,District 5 – Democratic primary results,Winning,Melanie Levesque,Democratic,22744,99.8,True,False,2026 New Hampshire Executive Council election
 2026,New Hampshire,NH,executive council,District 5 – Democratic primary results,Write-in,,,52,0.2,False,False,2026 New Hampshire Executive Council election
 2026,New Hampshire,NH,executive council,District 5 – Democratic primary results,Total,,,22796,100.0,False,False,2026 New Hampshire Executive Council election
-2026,New Hampshire,NH,governor,Republican primary results,Winning,Kelly Ayotte,Republican,100920,91.9,True,True,2026 New Hampshire gubernatorial election
-2026,New Hampshire,NH,governor,Republican primary results,Candidate,Shaun Fife,Republican,4418,4.0,False,False,2026 New Hampshire gubernatorial election
-2026,New Hampshire,NH,governor,Republican primary results,Candidate,Bob Wayne McClory,Republican,3890,3.5,False,False,2026 New Hampshire gubernatorial election
-2026,New Hampshire,NH,governor,Republican primary results,Write-in,,,644,0.6,False,False,2026 New Hampshire gubernatorial election
+2026,New Hampshire,NH,governor,Republican primary results,Winning,Kelly Ayotte,Republican,100920,91.85,True,True,2026 New Hampshire gubernatorial election
+2026,New Hampshire,NH,governor,Republican primary results,Candidate,Shaun Fife,Republican,4418,4.02,False,False,2026 New Hampshire gubernatorial election
+2026,New Hampshire,NH,governor,Republican primary results,Candidate,Bob Wayne McClory,Republican,3890,3.54,False,False,2026 New Hampshire gubernatorial election
+2026,New Hampshire,NH,governor,Republican primary results,Write-in,,,644,0.59,False,False,2026 New Hampshire gubernatorial election
 2026,New Hampshire,NH,governor,Republican primary results,Total,,,109872,100.0,False,False,2026 New Hampshire gubernatorial election
-2026,New Hampshire,NH,governor,Democratic primary results,Winning,Cinde Warmington,Democratic,126223,96.4,True,False,2026 New Hampshire gubernatorial election
-2026,New Hampshire,NH,governor,Democratic primary results,Write-in,,,4788,3.6,False,False,2026 New Hampshire gubernatorial election
-2026,New Hampshire,NH,governor,Democratic primary results,Total,,,131011,100.0,False,False,2026 New Hampshire gubernatorial election
+2026,New Hampshire,NH,governor,Democratic primary results,Winning,Cinde Warmington,Democratic,126626,96.34,True,False,2026 New Hampshire gubernatorial election
+2026,New Hampshire,NH,governor,Democratic primary results,Write-in,,,4805,3.66,False,False,2026 New Hampshire gubernatorial election
+2026,New Hampshire,NH,governor,Democratic primary results,Total,,,131431,100.0,False,False,2026 New Hampshire gubernatorial election
 2026,New Mexico,NM,attorney general,Democratic primary results,Winning,Raúl Torrez,Democratic,189828,100.0,True,True,2026 New Mexico Attorney General election
 2026,New Mexico,NM,attorney general,Democratic primary results,Total,,,189828,100.0,False,False,2026 New Mexico Attorney General election
 2026,New Mexico,NM,attorney general,Republican primary results,Winning,Samuel Kane,Republican,96092,100.0,True,False,2026 New Mexico Attorney General election
@@ -8944,10 +8944,6 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,North Dakota,ND,judicial,"Primary election, June 9, 2026",Winning,Ariston E. Johnson,Nonpartisan Politician,36086,36.15,True,False,2026 North Dakota Supreme Court election
 2026,North Dakota,ND,judicial,"Primary election, June 9, 2026",Write-in,,,403,0.4,False,False,2026 North Dakota Supreme Court election
 2026,North Dakota,ND,judicial,"Primary election, June 9, 2026",Total,,,99795,100.0,False,False,2026 North Dakota Supreme Court election
-2026,North Dakota,ND,judicial,"General election, November 3, 2026",Winning,Jerod E. Tufte,Nonpartisan Politician,125340,64.82,True,True,2026 North Dakota Supreme Court election
-2026,North Dakota,ND,judicial,"General election, November 3, 2026",Candidate,Ariston E. Johnson,Nonpartisan Politician,66802,34.54,False,False,2026 North Dakota Supreme Court election
-2026,North Dakota,ND,judicial,"General election, November 3, 2026",Write-in,,,1237,0.64,False,False,2026 North Dakota Supreme Court election
-2026,North Dakota,ND,judicial,"General election, November 3, 2026",Total,,,193379,100.0,False,False,2026 North Dakota Supreme Court election
 2026,North Dakota,ND,judicial,"Primary election, June 9, 2026",Winning,Douglas Bahr,Nonpartisan Politician,97413,99.48,True,True,2026 North Dakota Supreme Court election
 2026,North Dakota,ND,tax commissioner,Republican primary results,Winning,Brian Kroshus,Republican,73800,99.6,True,True,2026 North Dakota Tax Commissioner election
 2026,North Dakota,ND,tax commissioner,Republican primary results,Write-in,,,312,0.4,False,False,2026 North Dakota Tax Commissioner election
