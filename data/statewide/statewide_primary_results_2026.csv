@@ -25,7 +25,7 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Alabama,AL,public service commission,Place 2 – Republican primary,Candidate,Priscilla Andrews,Republican,52371,12.4,False,False,2026 Alabama Public Service Commission election
 2026,Alabama,AL,public service commission,Place 2 – Republican primary,Total,,,423115,100.0,False,False,2026 Alabama Public Service Commission election
 2026,Alabama,AL,public service commission,"Place 2 – 2026 Alabama Public Service Commission election, place 2",Winning,Jim Zeigler,Republican,910235,54.72,True,False,2026 Alabama Public Service Commission election
-2026,Alabama,AL,public service commission,"Place 2 – 2026 Alabama Public Service Commission election, place 2",Candidate,Sheila McNeil,Democratic,751914,45.2,False,False,2026 Alabama Public Service Commission election
+2026,Alabama,AL,public service commission,"Place 2 – 2026 Alabama Public Service Commission election, place 2",Candidate,Sheila McNeil,Democratic,751934,45.2,False,False,2026 Alabama Public Service Commission election
 2026,Alabama,AL,public service commission,"Place 2 – 2026 Alabama Public Service Commission election, place 2",Write-in,,,1289,0.08,False,False,2026 Alabama Public Service Commission election
 2026,Alabama,AL,public service commission,"Place 2 – 2026 Alabama Public Service Commission election, place 2",Total,,,1663458,100.0,False,False,2026 Alabama Public Service Commission election
 2026,Alabama,AL,secretary of state,Republican primary,Winning,Caroleene Dobson,Republican,286914,65.5,True,False,2026 Alabama Secretary of State election
@@ -785,11 +785,11 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Minnesota,MN,governor,Republican primary results,Candidate,Raul Estrada,Republican,2408,0.58,False,False,2026 Minnesota gubernatorial election
 2026,Minnesota,MN,governor,Republican primary results,Candidate,Loner Blue,Republican,1393,0.34,False,False,2026 Minnesota gubernatorial election
 2026,Minnesota,MN,governor,Republican primary results,Total,,,413605,100.0,False,False,2026 Minnesota gubernatorial election
-2026,Missouri,MO,state auditor,Republican primary results,Winning,Scott Fitzpatrick,Republican,551033,85.5,True,True,2026 Missouri State Auditor election
-2026,Missouri,MO,state auditor,Republican primary results,Candidate,Gerald (Jerry) Wistrand Jr.,Republican,93200,14.5,False,False,2026 Missouri State Auditor election
+2026,Missouri,MO,state auditor,Republican primary results,Winning,Scott Fitzpatrick,Republican,551033,85.53,True,True,2026 Missouri State Auditor election
+2026,Missouri,MO,state auditor,Republican primary results,Candidate,Gerald (Jerry) Wistrand Jr.,Republican,93200,14.47,False,False,2026 Missouri State Auditor election
 2026,Missouri,MO,state auditor,Republican primary results,Total,,,644233,100.0,False,False,2026 Missouri State Auditor election
-2026,Missouri,MO,state auditor,Democratic primary results,Winning,Quentin Wilson,Democratic,326881,67.9,True,False,2026 Missouri State Auditor election
-2026,Missouri,MO,state auditor,Democratic primary results,Candidate,Gregory Upchurch,Democratic,154854,32.1,False,False,2026 Missouri State Auditor election
+2026,Missouri,MO,state auditor,Democratic primary results,Winning,Quentin Wilson,Democratic,326881,67.85,True,False,2026 Missouri State Auditor election
+2026,Missouri,MO,state auditor,Democratic primary results,Candidate,Gregory Upchurch,Democratic,154854,32.15,False,False,2026 Missouri State Auditor election
 2026,Missouri,MO,state auditor,Democratic primary results,Total,,,481735,100.0,False,False,2026 Missouri State Auditor election
 2026,Missouri,MO,state auditor,Libertarian primary results,Winning,Dustin Coffell,Libertarian,6726,100.0,True,False,2026 Missouri State Auditor election
 2026,Missouri,MO,state auditor,Libertarian primary results,Total,,,6726,100.0,False,False,2026 Missouri State Auditor election
@@ -1078,61 +1078,61 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Oklahoma,OK,attorney general,Republican primary results,Winning,Jon Echols,Republican,207832,55.0,True,False,2026 Oklahoma Attorney General election
 2026,Oklahoma,OK,attorney general,Republican primary results,Candidate,Jeff Starling,Republican,170061,45.0,False,False,2026 Oklahoma Attorney General election
 2026,Oklahoma,OK,attorney general,Republican primary results,Total,,,377893,100.0,False,False,2026 Oklahoma Attorney General election
-2026,Oklahoma,OK,corporation commission,Republican primary results,Winning,Brad Boles,Republican,200025,55.3,True,False,2026 Oklahoma Corporation Commission election
-2026,Oklahoma,OK,corporation commission,Republican primary results,Candidate,Justin Hornback,Republican,161851,44.7,False,False,2026 Oklahoma Corporation Commission election
+2026,Oklahoma,OK,corporation commission,Republican primary results,Winning,Brad Boles,Republican,200025,55.27,True,False,2026 Oklahoma Corporation Commission election
+2026,Oklahoma,OK,corporation commission,Republican primary results,Candidate,Justin Hornback,Republican,161851,44.73,False,False,2026 Oklahoma Corporation Commission election
 2026,Oklahoma,OK,corporation commission,Republican primary results,Total,,,361876,100.0,False,False,2026 Oklahoma Corporation Commission election
 2026,Oklahoma,OK,corporation commission,Democratic primary results,Winning,Rhonda Eastman,Democratic,116858,70.0,True,False,2026 Oklahoma Corporation Commission election
-2026,Oklahoma,OK,corporation commission,Democratic primary results,Candidate,Harold Spradling,Democratic,33542,20.1,False,False,2026 Oklahoma Corporation Commission election
-2026,Oklahoma,OK,corporation commission,Democratic primary results,Candidate,Donald Clytus,Democratic,16538,9.9,False,False,2026 Oklahoma Corporation Commission election
+2026,Oklahoma,OK,corporation commission,Democratic primary results,Candidate,Harold Spradling,Democratic,33542,20.09,False,False,2026 Oklahoma Corporation Commission election
+2026,Oklahoma,OK,corporation commission,Democratic primary results,Candidate,Donald Clytus,Democratic,16538,9.91,False,False,2026 Oklahoma Corporation Commission election
 2026,Oklahoma,OK,corporation commission,Democratic primary results,Total,,,166938,100.0,False,False,2026 Oklahoma Corporation Commission election
-2026,Oklahoma,OK,insurance commissioner,Republican primary results,Winning,Bob Sullivan,Republican,137366,37.4,True,False,2026 Oklahoma Insurance Commissioner election
-2026,Oklahoma,OK,insurance commissioner,Republican primary results,Winning,Marty Quinn,Republican,101755,27.7,True,False,2026 Oklahoma Insurance Commissioner election
-2026,Oklahoma,OK,insurance commissioner,Republican primary results,Candidate,Greta Shuler,Republican,64582,17.6,False,False,2026 Oklahoma Insurance Commissioner election
-2026,Oklahoma,OK,insurance commissioner,Republican primary results,Candidate,Chris Merideth,Republican,63872,17.4,False,False,2026 Oklahoma Insurance Commissioner election
+2026,Oklahoma,OK,insurance commissioner,Republican primary results,Winning,Bob Sullivan,Republican,137366,37.37,True,False,2026 Oklahoma Insurance Commissioner election
+2026,Oklahoma,OK,insurance commissioner,Republican primary results,Winning,Marty Quinn,Republican,101755,27.68,True,False,2026 Oklahoma Insurance Commissioner election
+2026,Oklahoma,OK,insurance commissioner,Republican primary results,Candidate,Greta Shuler,Republican,64582,17.57,False,False,2026 Oklahoma Insurance Commissioner election
+2026,Oklahoma,OK,insurance commissioner,Republican primary results,Candidate,Chris Merideth,Republican,63872,17.38,False,False,2026 Oklahoma Insurance Commissioner election
 2026,Oklahoma,OK,insurance commissioner,Republican primary results,Total,,,367575,100.0,False,False,2026 Oklahoma Insurance Commissioner election
-2026,Oklahoma,OK,insurance commissioner,Republican primary runoff results,Winning,Bob Sullivan,Republican,194975,55.1,True,False,2026 Oklahoma Insurance Commissioner election
-2026,Oklahoma,OK,insurance commissioner,Republican primary runoff results,Candidate,Marty Quinn,Republican,158672,44.9,False,False,2026 Oklahoma Insurance Commissioner election
+2026,Oklahoma,OK,insurance commissioner,Republican primary runoff results,Winning,Bob Sullivan,Republican,194975,55.13,True,False,2026 Oklahoma Insurance Commissioner election
+2026,Oklahoma,OK,insurance commissioner,Republican primary runoff results,Candidate,Marty Quinn,Republican,158672,44.87,False,False,2026 Oklahoma Insurance Commissioner election
 2026,Oklahoma,OK,insurance commissioner,Republican primary runoff results,Total,,,353647,100.0,False,False,2026 Oklahoma Insurance Commissioner election
-2026,Oklahoma,OK,labor commissioner,Republican primary results,Winning,Kevin West,Republican,153384,41.8,True,False,2026 Oklahoma Labor Commissioner election
-2026,Oklahoma,OK,labor commissioner,Republican primary results,Winning,John Pfeiffer,Republican,129482,35.3,True,False,2026 Oklahoma Labor Commissioner election
-2026,Oklahoma,OK,labor commissioner,Republican primary results,Candidate,Lisa Mahmood Janloo,Republican,53269,14.5,False,False,2026 Oklahoma Labor Commissioner election
-2026,Oklahoma,OK,labor commissioner,Republican primary results,Candidate,Keith Swinton,Republican,30952,8.4,False,False,2026 Oklahoma Labor Commissioner election
+2026,Oklahoma,OK,labor commissioner,Republican primary results,Winning,Kevin West,Republican,153384,41.78,True,False,2026 Oklahoma Labor Commissioner election
+2026,Oklahoma,OK,labor commissioner,Republican primary results,Winning,John Pfeiffer,Republican,129482,35.27,True,False,2026 Oklahoma Labor Commissioner election
+2026,Oklahoma,OK,labor commissioner,Republican primary results,Candidate,Lisa Mahmood Janloo,Republican,53269,14.51,False,False,2026 Oklahoma Labor Commissioner election
+2026,Oklahoma,OK,labor commissioner,Republican primary results,Candidate,Keith Swinton,Republican,30952,8.43,False,False,2026 Oklahoma Labor Commissioner election
 2026,Oklahoma,OK,labor commissioner,Republican primary results,Total,,,367087,100.0,False,False,2026 Oklahoma Labor Commissioner election
-2026,Oklahoma,OK,labor commissioner,Republican primary runoff results,Winning,Kevin West,Republican,204001,58.3,True,False,2026 Oklahoma Labor Commissioner election
-2026,Oklahoma,OK,labor commissioner,Republican primary runoff results,Candidate,John Pfeiffer,Republican,146014,41.7,False,False,2026 Oklahoma Labor Commissioner election
+2026,Oklahoma,OK,labor commissioner,Republican primary runoff results,Winning,Kevin West,Republican,204001,58.28,True,False,2026 Oklahoma Labor Commissioner election
+2026,Oklahoma,OK,labor commissioner,Republican primary runoff results,Candidate,John Pfeiffer,Republican,146014,41.72,False,False,2026 Oklahoma Labor Commissioner election
 2026,Oklahoma,OK,labor commissioner,Republican primary runoff results,Total,,,350015,100.0,False,False,2026 Oklahoma Labor Commissioner election
-2026,Oklahoma,OK,state treasurer,Republican primary results,Winning,Cindy Byrd,Republican,232773,61.7,True,False,2026 Oklahoma State Treasurer election
-2026,Oklahoma,OK,state treasurer,Republican primary results,Candidate,Todd Russ,Republican,144780,38.3,False,True,2026 Oklahoma State Treasurer election
+2026,Oklahoma,OK,state treasurer,Republican primary results,Winning,Cindy Byrd,Republican,232773,61.65,True,False,2026 Oklahoma State Treasurer election
+2026,Oklahoma,OK,state treasurer,Republican primary results,Candidate,Todd Russ,Republican,144780,38.35,False,True,2026 Oklahoma State Treasurer election
 2026,Oklahoma,OK,state treasurer,Republican primary results,Total,,,377553,100.0,False,False,2026 Oklahoma State Treasurer election
-2026,Oklahoma,OK,superintendent of public instruction,Republican primary results,Winning,Robert Franklin,Republican,84407,22.6,True,False,2026 Oklahoma Superintendent of Public Instruction election
-2026,Oklahoma,OK,superintendent of public instruction,Republican primary results,Winning,James Taylor,Republican,73524,19.7,True,False,2026 Oklahoma Superintendent of Public Instruction election
-2026,Oklahoma,OK,superintendent of public instruction,Republican primary results,Candidate,John Cox,Republican,68795,18.4,False,False,2026 Oklahoma Superintendent of Public Instruction election
-2026,Oklahoma,OK,superintendent of public instruction,Republican primary results,Candidate,Toni Hasenbeck,Republican,61988,16.6,False,False,2026 Oklahoma Superintendent of Public Instruction election
-2026,Oklahoma,OK,superintendent of public instruction,Republican primary results,Candidate,Adam Pugh,Republican,42840,11.5,False,False,2026 Oklahoma Superintendent of Public Instruction election
-2026,Oklahoma,OK,superintendent of public instruction,Republican primary results,Candidate,Debra Herlihy,Republican,35272,9.4,False,False,2026 Oklahoma Superintendent of Public Instruction election
-2026,Oklahoma,OK,superintendent of public instruction,Republican primary results,Candidate,William Crozier,Republican,6746,1.8,False,False,2026 Oklahoma Superintendent of Public Instruction election
+2026,Oklahoma,OK,superintendent of public instruction,Republican primary results,Winning,Robert Franklin,Republican,84407,22.59,True,False,2026 Oklahoma Superintendent of Public Instruction election
+2026,Oklahoma,OK,superintendent of public instruction,Republican primary results,Winning,James Taylor,Republican,73524,19.68,True,False,2026 Oklahoma Superintendent of Public Instruction election
+2026,Oklahoma,OK,superintendent of public instruction,Republican primary results,Candidate,John Cox,Republican,68795,18.42,False,False,2026 Oklahoma Superintendent of Public Instruction election
+2026,Oklahoma,OK,superintendent of public instruction,Republican primary results,Candidate,Toni Hasenbeck,Republican,61988,16.59,False,False,2026 Oklahoma Superintendent of Public Instruction election
+2026,Oklahoma,OK,superintendent of public instruction,Republican primary results,Candidate,Adam Pugh,Republican,42840,11.47,False,False,2026 Oklahoma Superintendent of Public Instruction election
+2026,Oklahoma,OK,superintendent of public instruction,Republican primary results,Candidate,Debra Herlihy,Republican,35272,9.44,False,False,2026 Oklahoma Superintendent of Public Instruction election
+2026,Oklahoma,OK,superintendent of public instruction,Republican primary results,Candidate,William Crozier,Republican,6746,1.81,False,False,2026 Oklahoma Superintendent of Public Instruction election
 2026,Oklahoma,OK,superintendent of public instruction,Republican primary results,Total,,,373572,100.0,False,False,2026 Oklahoma Superintendent of Public Instruction election
-2026,Oklahoma,OK,superintendent of public instruction,Republican primary runoff results,Winning,Robert Franklin,Republican,197069,54.6,True,False,2026 Oklahoma Superintendent of Public Instruction election
-2026,Oklahoma,OK,superintendent of public instruction,Republican primary runoff results,Candidate,James Taylor,Republican,163662,45.4,False,False,2026 Oklahoma Superintendent of Public Instruction election
+2026,Oklahoma,OK,superintendent of public instruction,Republican primary runoff results,Winning,Robert Franklin,Republican,197069,54.63,True,False,2026 Oklahoma Superintendent of Public Instruction election
+2026,Oklahoma,OK,superintendent of public instruction,Republican primary runoff results,Candidate,James Taylor,Republican,163662,45.37,False,False,2026 Oklahoma Superintendent of Public Instruction election
 2026,Oklahoma,OK,superintendent of public instruction,Republican primary runoff results,Total,,,360731,100.0,False,False,2026 Oklahoma Superintendent of Public Instruction election
-2026,Oklahoma,OK,superintendent of public instruction,Democratic primary results,Winning,Jennettie Marshall,Democratic,97886,57.7,True,False,2026 Oklahoma Superintendent of Public Instruction election
-2026,Oklahoma,OK,superintendent of public instruction,Democratic primary results,Candidate,Craig McVay,Democratic,71784,42.3,False,False,2026 Oklahoma Superintendent of Public Instruction election
+2026,Oklahoma,OK,superintendent of public instruction,Democratic primary results,Winning,Jennettie Marshall,Democratic,97886,57.69,True,False,2026 Oklahoma Superintendent of Public Instruction election
+2026,Oklahoma,OK,superintendent of public instruction,Democratic primary results,Candidate,Craig McVay,Democratic,71784,42.31,False,False,2026 Oklahoma Superintendent of Public Instruction election
 2026,Oklahoma,OK,superintendent of public instruction,Democratic primary results,Total,,,169670,100.0,False,False,2026 Oklahoma Superintendent of Public Instruction election
-2026,Oklahoma,OK,governor,Republican primary results,Winning,Gentner Drummond,Republican,105832,26.3,True,False,2026 Oklahoma gubernatorial election
-2026,Oklahoma,OK,governor,Republican primary results,Winning,Mike Mazzei,Republican,104691,26.0,True,False,2026 Oklahoma gubernatorial election
-2026,Oklahoma,OK,governor,Republican primary results,Candidate,Chip Keating,Republican,74379,18.5,False,False,2026 Oklahoma gubernatorial election
-2026,Oklahoma,OK,governor,Republican primary results,Candidate,Jake A. Merrick,Republican,58341,14.5,False,False,2026 Oklahoma gubernatorial election
-2026,Oklahoma,OK,governor,Republican primary results,Candidate,Charles McCall,Republican,47519,11.8,False,False,2026 Oklahoma gubernatorial election
-2026,Oklahoma,OK,governor,Republican primary results,Candidate,Leisa Mitchell Haynes,Republican,4121,1.0,False,False,2026 Oklahoma gubernatorial election
-2026,Oklahoma,OK,governor,Republican primary results,Candidate,Jennifer Domenico,Republican,3796,0.9,False,False,2026 Oklahoma gubernatorial election
-2026,Oklahoma,OK,governor,Republican primary results,Candidate,Kenneth Sturgell,Republican,2935,0.7,False,False,2026 Oklahoma gubernatorial election
-2026,Oklahoma,OK,governor,Republican primary results,Candidate,Calup Anthony Taylor,Republican,1485,0.4,False,False,2026 Oklahoma gubernatorial election
+2026,Oklahoma,OK,governor,Republican primary results,Winning,Gentner Drummond,Republican,105832,26.25,True,False,2026 Oklahoma gubernatorial election
+2026,Oklahoma,OK,governor,Republican primary results,Winning,Mike Mazzei,Republican,104691,25.97,True,False,2026 Oklahoma gubernatorial election
+2026,Oklahoma,OK,governor,Republican primary results,Candidate,Chip Keating,Republican,74379,18.45,False,False,2026 Oklahoma gubernatorial election
+2026,Oklahoma,OK,governor,Republican primary results,Candidate,Jake A. Merrick,Republican,58341,14.47,False,False,2026 Oklahoma gubernatorial election
+2026,Oklahoma,OK,governor,Republican primary results,Candidate,Charles McCall,Republican,47519,11.79,False,False,2026 Oklahoma gubernatorial election
+2026,Oklahoma,OK,governor,Republican primary results,Candidate,Leisa Mitchell Haynes,Republican,4121,1.02,False,False,2026 Oklahoma gubernatorial election
+2026,Oklahoma,OK,governor,Republican primary results,Candidate,Jennifer Domenico,Republican,3796,0.94,False,False,2026 Oklahoma gubernatorial election
+2026,Oklahoma,OK,governor,Republican primary results,Candidate,Kenneth Sturgell,Republican,2935,0.73,False,False,2026 Oklahoma gubernatorial election
+2026,Oklahoma,OK,governor,Republican primary results,Candidate,Calup Anthony Taylor,Republican,1485,0.37,False,False,2026 Oklahoma gubernatorial election
 2026,Oklahoma,OK,governor,Republican primary results,Total,,,403099,100.0,False,False,2026 Oklahoma gubernatorial election
-2026,Oklahoma,OK,governor,Republican primary runoff results,Winning,Mike Mazzei,Republican,186734,50.3,True,False,2026 Oklahoma gubernatorial election
-2026,Oklahoma,OK,governor,Republican primary runoff results,Candidate,Gentner Drummond,Republican,184681,49.7,False,False,2026 Oklahoma gubernatorial election
+2026,Oklahoma,OK,governor,Republican primary runoff results,Winning,Mike Mazzei,Republican,186734,50.28,True,False,2026 Oklahoma gubernatorial election
+2026,Oklahoma,OK,governor,Republican primary runoff results,Candidate,Gentner Drummond,Republican,184681,49.72,False,False,2026 Oklahoma gubernatorial election
 2026,Oklahoma,OK,governor,Republican primary runoff results,Total,,,371415,100.0,False,False,2026 Oklahoma gubernatorial election
-2026,Oklahoma,OK,governor,Democratic primary results,Winning,Cyndi Munson,Democratic,129225,74.9,True,False,2026 Oklahoma gubernatorial election
-2026,Oklahoma,OK,governor,Democratic primary results,Candidate,Constance Johnson,Democratic,38414,22.3,False,False,2026 Oklahoma gubernatorial election
+2026,Oklahoma,OK,governor,Democratic primary results,Winning,Cyndi Munson,Democratic,129225,74.93,True,False,2026 Oklahoma gubernatorial election
+2026,Oklahoma,OK,governor,Democratic primary results,Candidate,Constance Johnson,Democratic,38414,22.27,False,False,2026 Oklahoma gubernatorial election
 2026,Oklahoma,OK,governor,Democratic primary results,Candidate,Arya Azma,Democratic,4824,2.8,False,False,2026 Oklahoma gubernatorial election
 2026,Oklahoma,OK,governor,Democratic primary results,Total,,,172463,100.0,False,False,2026 Oklahoma gubernatorial election
 2026,Oregon,OR,governor,Democratic primary results,Winning,Tina Kotek,Democratic,385999,83.6,True,True,2026 Oregon gubernatorial election

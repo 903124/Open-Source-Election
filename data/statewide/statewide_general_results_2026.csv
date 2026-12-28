@@ -347,10 +347,10 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Kansas,KS,attorney general,2026 Kansas Attorney General election,Winning,Chris Mann,Democratic,563794,50.76,True,False,2026 Kansas Attorney General election
 2026,Kansas,KS,attorney general,2026 Kansas Attorney General election,Candidate,Kris Kobach,Republican,546854,49.24,False,True,2026 Kansas Attorney General election
 2026,Kansas,KS,attorney general,2026 Kansas Attorney General election,Total,,,1110648,100.0,False,False,2026 Kansas Attorney General election
-2026,Kansas,KS,insurance commissioner,2026 Kansas Insurance Commissioner election results,Winning,Daniel Hawkins,Republican,538046,48.86,True,False,2026 Kansas Insurance Commissioner election
-2026,Kansas,KS,insurance commissioner,2026 Kansas Insurance Commissioner election results,Candidate,Dinah Sykes,Democratic,523535,47.55,False,False,2026 Kansas Insurance Commissioner election
-2026,Kansas,KS,insurance commissioner,2026 Kansas Insurance Commissioner election results,Candidate,Ric Koehn,Libertarian,39530,3.58,False,False,2026 Kansas Insurance Commissioner election
-2026,Kansas,KS,insurance commissioner,2026 Kansas Insurance Commissioner election results,Total,,,1101111,100.0,False,False,2026 Kansas Insurance Commissioner election
+2026,Kansas,KS,insurance commissioner,2026 Kansas Insurance Commissioner election,Winning,Daniel Hawkins,Republican,538046,48.86,True,False,2026 Kansas Insurance Commissioner election
+2026,Kansas,KS,insurance commissioner,2026 Kansas Insurance Commissioner election,Candidate,Dinah Sykes,Democratic,523535,47.55,False,False,2026 Kansas Insurance Commissioner election
+2026,Kansas,KS,insurance commissioner,2026 Kansas Insurance Commissioner election,Candidate,Ric Koehn,Libertarian,39530,3.58,False,False,2026 Kansas Insurance Commissioner election
+2026,Kansas,KS,insurance commissioner,2026 Kansas Insurance Commissioner election,Total,,,1101111,100.0,False,False,2026 Kansas Insurance Commissioner election
 2026,Kansas,KS,secretary of state,2026 Kansas Secretary of State election results,Winning,Pat Proctor,Republican,531709,48.13,True,False,2026 Kansas Secretary of State election
 2026,Kansas,KS,secretary of state,2026 Kansas Secretary of State election results,Candidate,Jennifer Day,Democratic,526060,47.61,False,False,2026 Kansas Secretary of State election
 2026,Kansas,KS,secretary of state,2026 Kansas Secretary of State election results,Candidate,Scott Morgan,United Kansas,47043,4.26,False,False,2026 Kansas Secretary of State election
@@ -792,7 +792,7 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Rhode Island,RI,secretary of state,2026 Rhode Island Secretary of State election,Winning,Gregg Amore,Democratic,275571,95.7,True,True,2026 Rhode Island Secretary of State election
 2026,Rhode Island,RI,secretary of state,2026 Rhode Island Secretary of State election,Write-in,,,12377,4.3,False,False,2026 Rhode Island Secretary of State election
 2026,Rhode Island,RI,secretary of state,2026 Rhode Island Secretary of State election,Total,,,287948,100.0,False,False,2026 Rhode Island Secretary of State election
-2026,Rhode Island,RI,governor,2026 Rhode Island gubernatorial election,Winning,Helena Buonanno Foulkes,Democratic,207600,57.71,True,False,2026 Rhode Island gubernatorial election
+2026,Rhode Island,RI,governor,2026 Rhode Island gubernatorial election,Winning,Helena Foulkes,Democratic,207600,57.71,True,False,2026 Rhode Island gubernatorial election
 2026,Rhode Island,RI,governor,2026 Rhode Island gubernatorial election,Candidate,Kenneth Block,Independent,99835,27.75,False,False,2026 Rhode Island gubernatorial election
 2026,Rhode Island,RI,governor,2026 Rhode Island gubernatorial election,Candidate,Aaron C. Guckian,Republican,47402,13.18,False,False,2026 Rhode Island gubernatorial election
 2026,Rhode Island,RI,governor,2026 Rhode Island gubernatorial election,Candidate,C.D. Reynolds,Independent,2050,0.57,False,False,2026 Rhode Island gubernatorial election
