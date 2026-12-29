@@ -17513,16 +17513,16 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Vermont,VT,State Senate,CHITTENDEN CENTRAL SENATE,general,Nikhil Goyal,Democratic/progressive,16850.0,30.13,True,False
 2026,Vermont,VT,State Senate,CHITTENDEN CENTRAL SENATE,general,Tanya Vyhovsky,Progressive/democratic,14776.0,26.42,True,True
 2026,Vermont,VT,State Senate,CHITTENDEN CENTRAL SENATE,general,Louie Manno,Republican,5725.0,10.24,False,False
-2026,Vermont,VT,State Senate,CHITTENDEN NORTH SENATE,general,Irene Wrenner,Democratic,,,True,False
-2026,Vermont,VT,State Senate,CHITTENDEN NORTH SENATE,general,Ashley Bartley,Republican,,,False,False
-2026,Vermont,VT,State Senate,ESSEX SENATE,general,Russ Ingalls,Republican,,,True,True
-2026,Vermont,VT,State Senate,FRANKLIN SENATE,general,Randy Brock,Republican,,,True,True
-2026,Vermont,VT,State Senate,FRANKLIN SENATE,general,Robert Norris,Republican,,,True,True
-2026,Vermont,VT,State Senate,FRANKLIN SENATE,general,Alexander Bobella,Democratic,,,False,False
-2026,Vermont,VT,State Senate,FRANKLIN SENATE,general,Gregory Rainville,Democratic,,,False,False
-2026,Vermont,VT,State Senate,GRAND ISLE SENATE,general,Kim Gleason,Democratic,,,True,False
-2026,Vermont,VT,State Senate,GRAND ISLE SENATE,general,Patrick Brennan,Republican,,,False,True
-2026,Vermont,VT,State Senate,LAMOILLE SENATE,general,Richard Westman,Republican,,,True,True
+2026,Vermont,VT,State Senate,CHITTENDEN NORTH SENATE,general,Irene Wrenner,Democratic,5718.0,50.95,True,False
+2026,Vermont,VT,State Senate,CHITTENDEN NORTH SENATE,general,Ashley Bartley,Republican,5475.0,48.79,False,False
+2026,Vermont,VT,State Senate,ESSEX SENATE,general,Russ Ingalls,Republican/democratic,7226.0,96.5,True,True
+2026,Vermont,VT,State Senate,FRANKLIN SENATE,general,Randy Brock,Republican,9020.0,28.12,True,True
+2026,Vermont,VT,State Senate,FRANKLIN SENATE,general,Robert Norris,Republican,8910.0,27.78,True,True
+2026,Vermont,VT,State Senate,FRANKLIN SENATE,general,Gregory Rainville,Democratic,7765.0,24.21,False,False
+2026,Vermont,VT,State Senate,FRANKLIN SENATE,general,Alexander Bobella,Democratic,6357.0,19.82,False,False
+2026,Vermont,VT,State Senate,GRAND ISLE SENATE,general,Kim Gleason,Democratic,5881.0,53.57,True,False
+2026,Vermont,VT,State Senate,GRAND ISLE SENATE,general,Patrick Brennan,Republican,5089.0,46.35,False,True
+2026,Vermont,VT,State Senate,LAMOILLE SENATE,general,Richard Westman,Republican/democratic,8589.0,97.91,True,True
 2026,Vermont,VT,State Senate,ORANGE SENATE,general,Monique Priestley,Democratic,,,True,False
 2026,Vermont,VT,State Senate,ORANGE SENATE,general,John Benson,Republican,,,False,True
 2026,Vermont,VT,State Senate,ORLEANS SENATE,general,John Morley,Republican,,,True,True

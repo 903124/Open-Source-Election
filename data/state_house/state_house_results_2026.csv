@@ -1544,8 +1544,8 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Georgia,GA,State House,158,general,Butch Parrish,Republican,15706,100.0,True,True
 2026,Georgia,GA,State House,159,general,Jon G. Burns,Republican,17561,100.0,True,True
 2026,Georgia,GA,State House,160,general,Lehman Franklin,Republican,13487,100.0,True,True
-2026,Georgia,GA,State House,161,general,David Dillie (disqualified),Democratic,11488,51.8,False,False
-2026,Georgia,GA,State House,161,general,Bill Hitchens,Republican,10670,48.2,True,True
+2026,Georgia,GA,State House,161,general,David Dillie,Democratic,11488,51.8,True,False
+2026,Georgia,GA,State House,161,general,Bill Hitchens,Republican,10670,48.2,False,True
 2026,Georgia,GA,State House,162,general,Orlando Scott,Democratic,16231,100.0,True,False
 2026,Georgia,GA,State House,163,general,Anne Allen Westbrook,Democratic,17297,100.0,True,True
 2026,Georgia,GA,State House,164,general,Stephanie Burgess,Democratic,12461,52.6,True,False

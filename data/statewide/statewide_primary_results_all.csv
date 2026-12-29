@@ -8373,38 +8373,41 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Hawaii,HI,governor,Republican primary results,Candidate,Hopelin Cresencia,Republican,8070,18.02,False,False,2026 Hawaii gubernatorial election
 2026,Idaho,ID,attorney general,Republican primary results,Winning,Raúl Labrador,Republican,186106,100.0,True,True,2026 Idaho Attorney General election
 2026,Idaho,ID,attorney general,Republican primary results,Total,,,186106,100.0,False,False,2026 Idaho Attorney General election
-2026,Idaho,ID,attorney general,Democratic primary results,Winning,Lori Hickman,Democratic,43348,100.0,True,False,2026 Idaho Attorney General election
-2026,Idaho,ID,attorney general,Democratic primary results,Total,,,43348,100.0,False,False,2026 Idaho Attorney General election
-2026,Idaho,ID,secretary of state,Republican primary results,Winning,Phil McGrane,Republican,188149,100.0,True,True,2026 Idaho Secretary of State election
-2026,Idaho,ID,secretary of state,Republican primary results,Total,,,188149,100.0,False,False,2026 Idaho Secretary of State election
-2026,Idaho,ID,secretary of state,Democratic primary results,Winning,Shawn Keenan,Democratic,43139,100.0,True,False,2026 Idaho Secretary of State election
-2026,Idaho,ID,secretary of state,Democratic primary results,Total,,,43139,100.0,False,False,2026 Idaho Secretary of State election
-2026,Idaho,ID,state auditor,Republican primary results,Winning,Brandon Woolf,Republican,187668,100.0,True,True,2026 Idaho State Controller election
-2026,Idaho,ID,state auditor,Republican primary results,Total,,,187668,100.0,False,False,2026 Idaho State Controller election
-2026,Idaho,ID,state auditor,Democratic primary results,Winning,Rakesh Mohan,Democratic,42938,100.0,True,False,2026 Idaho State Controller election
-2026,Idaho,ID,state auditor,Democratic primary results,Total,,,42938,100.0,False,False,2026 Idaho State Controller election
-2026,Idaho,ID,state treasurer,Republican primary results,Winning,Julie Ellsworth,Republican,186498,100.0,True,True,2026 Idaho State Treasurer election
-2026,Idaho,ID,state treasurer,Republican primary results,Total,,,186498,100.0,False,False,2026 Idaho State Treasurer election
-2026,Idaho,ID,state treasurer,Democratic primary results,Winning,Kevin Jones,Democratic,42780,100.0,True,False,2026 Idaho State Treasurer election
-2026,Idaho,ID,state treasurer,Democratic primary results,Total,,,42780,100.0,False,False,2026 Idaho State Treasurer election
-2026,Idaho,ID,superintendent of public instruction,Republican primary results,Winning,Debbie Critchfield,Republican,179632,100.0,True,True,2026 Idaho Superintendent of Public Instruction election
-2026,Idaho,ID,superintendent of public instruction,Republican primary results,Total,,,179632,100.0,False,False,2026 Idaho Superintendent of Public Instruction election
-2026,Idaho,ID,superintendent of public instruction,Democratic primary results,Winning,Becky Sundin Mitchell,Democratic,43355,100.0,True,False,2026 Idaho Superintendent of Public Instruction election
-2026,Idaho,ID,superintendent of public instruction,Democratic primary results,Total,,,43355,100.0,False,False,2026 Idaho Superintendent of Public Instruction election
-2026,Idaho,ID,governor,Republican primary,Winning,Brad Little,Republican,140778,58.96,True,True,2026 Idaho gubernatorial election
-2026,Idaho,ID,governor,Republican primary,Candidate,Mark Fitzpatrick,Republican,68546,28.67,False,False,2026 Idaho gubernatorial election
-2026,Idaho,ID,governor,Republican primary,Candidate,Lisa Marie,Republican,7215,3.02,False,False,2026 Idaho gubernatorial election
-2026,Idaho,ID,governor,Republican primary,Candidate,Justin Plante,Republican,5286,2.21,False,False,2026 Idaho gubernatorial election
-2026,Idaho,ID,governor,Republican primary,Candidate,Sean Crystal,Republican,4558,1.91,False,False,2026 Idaho gubernatorial election
-2026,Idaho,ID,governor,Republican primary,Candidate,Ron James,Republican,4510,1.89,False,False,2026 Idaho gubernatorial election
-2026,Idaho,ID,governor,Republican primary,Candidate,Daniel Fowler,Republican,4197,1.75,False,False,2026 Idaho gubernatorial election
-2026,Idaho,ID,governor,Republican primary,Candidate,Ethan Giles,Republican,3672,1.54,False,False,2026 Idaho gubernatorial election
-2026,Idaho,ID,governor,Republican primary,Total,,,238762,100.0,False,False,2026 Idaho gubernatorial election
-2026,Idaho,ID,governor,Democratic primary,Winning,Terri Pickens,Democratic,30331,61.42,True,False,2026 Idaho gubernatorial election
-2026,Idaho,ID,governor,Democratic primary,Candidate,Jill Kirkham,Democratic,8377,16.96,False,False,2026 Idaho gubernatorial election
-2026,Idaho,ID,governor,Democratic primary,Candidate,Maxine Durand,Democratic,7178,14.53,False,False,2026 Idaho gubernatorial election
-2026,Idaho,ID,governor,Democratic primary,Candidate,Chanelle Torrez,Democratic,3500,7.09,False,False,2026 Idaho gubernatorial election
-2026,Idaho,ID,governor,Democratic primary,Total,,,49386,100.0,False,False,2026 Idaho gubernatorial election
+2026,Idaho,ID,attorney general,Democratic primary results,Winning,Lori Hickman,Democratic,44212,100.0,True,False,2026 Idaho Attorney General election
+2026,Idaho,ID,attorney general,Democratic primary results,Total,,,44212,100.0,False,False,2026 Idaho Attorney General election
+2026,Idaho,ID,secretary of state,Republican primary results,Winning,Phil McGrane,Republican,188089,100.0,True,True,2026 Idaho Secretary of State election
+2026,Idaho,ID,secretary of state,Republican primary results,Total,,,188089,100.0,False,False,2026 Idaho Secretary of State election
+2026,Idaho,ID,secretary of state,Democratic primary results,Winning,Shawn Keenan,Democratic,43133,100.0,True,False,2026 Idaho Secretary of State election
+2026,Idaho,ID,secretary of state,Democratic primary results,Total,,,43133,100.0,False,False,2026 Idaho Secretary of State election
+2026,Idaho,ID,state auditor,Republican primary results,Winning,Brandon Woolf,Republican,187612,100.0,True,True,2026 Idaho State Controller election
+2026,Idaho,ID,state auditor,Republican primary results,Total,,,187612,100.0,False,False,2026 Idaho State Controller election
+2026,Idaho,ID,state auditor,Democratic primary results,Winning,Rakesh Mohan,Democratic,42933,100.0,True,False,2026 Idaho State Controller election
+2026,Idaho,ID,state auditor,Democratic primary results,Total,,,42933,100.0,False,False,2026 Idaho State Controller election
+2026,Idaho,ID,state treasurer,Republican primary results,Winning,Julie Ellsworth,Republican,186437,100.0,True,True,2026 Idaho State Treasurer election
+2026,Idaho,ID,state treasurer,Republican primary results,Total,,,186437,100.0,False,False,2026 Idaho State Treasurer election
+2026,Idaho,ID,state treasurer,Democratic primary results,Winning,Kevin Jones,Democratic,42774,100.0,True,False,2026 Idaho State Treasurer election
+2026,Idaho,ID,state treasurer,Democratic primary results,Total,,,42774,100.0,False,False,2026 Idaho State Treasurer election
+2026,Idaho,ID,superintendent of public instruction,Republican primary results,Winning,Debbie Critchfield,Republican,179571,100.0,True,True,2026 Idaho Superintendent of Public Instruction election
+2026,Idaho,ID,superintendent of public instruction,Republican primary results,Total,,,179571,100.0,False,False,2026 Idaho Superintendent of Public Instruction election
+2026,Idaho,ID,superintendent of public instruction,Democratic primary results,Winning,Becky Sundin Mitchell,Democratic,43348,100.0,True,False,2026 Idaho Superintendent of Public Instruction election
+2026,Idaho,ID,superintendent of public instruction,Democratic primary results,Total,,,43348,100.0,False,False,2026 Idaho Superintendent of Public Instruction election
+2026,Idaho,ID,governor,Republican primary,Winning,Brad Little,Republican,140709,58.96,True,True,2026 Idaho gubernatorial election
+2026,Idaho,ID,governor,Republican primary,Candidate,Mark Fitzpatrick,Republican,68711,28.79,False,False,2026 Idaho gubernatorial election
+2026,Idaho,ID,governor,Republican primary,Candidate,Lisa Marie,Republican,7212,3.02,False,False,2026 Idaho gubernatorial election
+2026,Idaho,ID,governor,Republican primary,Candidate,Justin Plante,Republican,5283,2.21,False,False,2026 Idaho gubernatorial election
+2026,Idaho,ID,governor,Republican primary,Candidate,Sean Crystal,Republican,4556,1.91,False,False,2026 Idaho gubernatorial election
+2026,Idaho,ID,governor,Republican primary,Candidate,Ron James,Republican,4506,1.89,False,False,2026 Idaho gubernatorial election
+2026,Idaho,ID,governor,Republican primary,Candidate,Daniel Fowler,Republican,4199,1.76,False,False,2026 Idaho gubernatorial election
+2026,Idaho,ID,governor,Republican primary,Candidate,Ethan Giles,Republican,3492,1.46,False,False,2026 Idaho gubernatorial election
+2026,Idaho,ID,governor,Republican primary,Total,,,238668,100.0,False,False,2026 Idaho gubernatorial election
+2026,Idaho,ID,governor,Democratic primary,Winning,Terri Pickens,Democratic,30326,61.42,True,False,2026 Idaho gubernatorial election
+2026,Idaho,ID,governor,Democratic primary,Candidate,Jill Kirkham,Democratic,8375,16.96,False,False,2026 Idaho gubernatorial election
+2026,Idaho,ID,governor,Democratic primary,Candidate,Maxine Durand,Democratic,7177,14.54,False,False,2026 Idaho gubernatorial election
+2026,Idaho,ID,governor,Democratic primary,Candidate,Chanelle Torrez,Democratic,3499,7.09,False,False,2026 Idaho gubernatorial election
+2026,Idaho,ID,governor,Democratic primary,Total,,,49377,100.0,False,False,2026 Idaho gubernatorial election
+2026,Idaho,ID,governor,Libertarian primary results,Winning,Paul Sand,Libertarian,523,57.16,True,False,2026 Idaho gubernatorial election
+2026,Idaho,ID,governor,Libertarian primary results,Candidate,Melissa-Sue Robinson,Libertarian,392,42.84,False,False,2026 Idaho gubernatorial election
+2026,Idaho,ID,governor,Libertarian primary results,Total,,,915,100.0,False,False,2026 Idaho gubernatorial election
 2026,Illinois,IL,attorney general,Democratic primary results,Winning,Kwame Raoul,Democratic,1155998,100.0,True,True,2026 Illinois Attorney General election
 2026,Illinois,IL,attorney general,Democratic primary results,Total,,,1155998,100.0,False,False,2026 Illinois Attorney General election
 2026,Illinois,IL,attorney general,Republican primary results,Winning,Bob Fioretti,Republican,495600,99.41,True,False,2026 Illinois Attorney General election
@@ -9202,61 +9205,61 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Texas,TX,railroad commissioner,Republican primary runoff,Total,,,1316470,100.0,False,False,2026 Texas Railroad Commissioner election
 2026,Texas,TX,railroad commissioner,Democratic primary,Winning,Jon Rosenthal,Democratic,1907233,100.0,True,False,2026 Texas Railroad Commissioner election
 2026,Texas,TX,railroad commissioner,Democratic primary,Total,,,1907233,100.0,False,False,2026 Texas Railroad Commissioner election
-2026,Texas,TX,state board of education,District 2 – Republican primary,Winning,Victoria Hinojosa,Republican,46782,59.0,True,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 2 – Republican primary,Candidate,Carrie Moore,Republican,21692,27.3,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 2 – Republican primary,Candidate,LJ Francis,Republican,10830,13.7,False,True,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 2 – Republican primary,Total,,,79304,100.0,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 2 – Democratic primary,Winning,Thomas Garcia,Democratic,107654,100.0,True,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 2 – Democratic primary,Total,,,107654,100.0,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 5 – Democratic primary,Winning,Allison Bush,Democratic,83648,35.5,True,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 5 – Democratic primary,Winning,Stephanie Bazan,Democratic,49407,21.0,True,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 5 – Democratic primary,Candidate,Abigail Gray,Democratic,32394,13.8,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 5 – Democratic primary,Candidate,Kevin Jackson,Democratic,32185,13.7,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 5 – Democratic primary,Candidate,Neto Longoria,Democratic,25156,10.7,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 5 – Democratic primary,Candidate,Victor Sampson,Democratic,12455,5.3,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 5 – Democratic primary,Total,,,235245,100.0,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 5 – Democratic primary runoff,Winning,Allison Bush,Democratic,43022,61.2,True,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 2 – Republican primary,Winning,Victoria Hinojosa,Republican,47537,58.8,True,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 2 – Republican primary,Candidate,Carrie Moore,Republican,22229,27.5,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 2 – Republican primary,Candidate,LJ Francis,Republican,11047,13.7,False,True,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 2 – Republican primary,Total,,,80813,100.0,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 2 – Democratic primary,Winning,Thomas Garcia,Democratic,107999,100.0,True,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 2 – Democratic primary,Total,,,107999,100.0,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 5 – Democratic primary,Winning,Allison Bush,Democratic,83852,35.6,True,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 5 – Democratic primary,Winning,Stephanie Bazan,Democratic,49530,21.0,True,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 5 – Democratic primary,Candidate,Abigail Gray,Democratic,32477,13.8,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 5 – Democratic primary,Candidate,Kevin Jackson,Democratic,32269,13.7,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 5 – Democratic primary,Candidate,Neto Longoria,Democratic,25220,10.7,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 5 – Democratic primary,Candidate,Victor Sampson,Democratic,12492,5.3,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 5 – Democratic primary,Total,,,235840,100.0,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 5 – Democratic primary runoff,Winning,Allison Bush,Democratic,43202,61.2,True,False,2026 Texas State Board of Education election
 2026,Texas,TX,state board of education,District 5 – Democratic primary runoff,Candidate,Stephanie Bazan,Democratic,27427,38.8,False,False,2026 Texas State Board of Education election
 2026,Texas,TX,state board of education,District 5 – Democratic primary runoff,Total,,,70629,100.0,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 5 – Republican primary,Winning,Mica Arellano,Republican,78523,100.0,True,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 5 – Republican primary,Total,,,78523,100.0,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 6 – Republican primary,Winning,Tiffany Nelson,Republican,85337,64.8,True,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 6 – Republican primary,Candidate,Barbara Denson,Republican,46436,35.2,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 6 – Republican primary,Total,,,131773,100.0,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 6 – Democratic primary,Winning,Michelle Palmer,Democratic,123979,100.0,True,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 6 – Democratic primary,Total,,,123979,100.0,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 7 – Republican primary,Winning,Julie Pickren,Republican,132216,100.0,True,True,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 7 – Republican primary,Total,,,132216,100.0,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 7 – Democratic primary,Winning,Tiffany Perkinz,Democratic,40096,31.3,True,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 7 – Democratic primary,Winning,Debra Ambriose,Democratic,33505,26.2,True,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 7 – Democratic primary,Candidate,Janell Burse,Democratic,22355,17.5,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 7 – Democratic primary,Candidate,Ben Estrada,Democratic,19918,15.5,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 7 – Democratic primary,Candidate,Adam Khan,Democratic,12142,9.5,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 7 – Democratic primary,Total,,,128016,100.0,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 5 – Republican primary,Winning,Mica Arellano,Republican,78777,100.0,True,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 5 – Republican primary,Total,,,78777,100.0,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 6 – Republican primary,Winning,Tiffany Nelson,Republican,85545,64.8,True,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 6 – Republican primary,Candidate,Barbara Denson,Republican,46566,35.2,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 6 – Republican primary,Total,,,132111,100.0,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 6 – Democratic primary,Winning,Michelle Palmer,Democratic,124263,100.0,True,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 6 – Democratic primary,Total,,,124263,100.0,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 7 – Republican primary,Winning,Julie Pickren,Republican,132755,100.0,True,True,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 7 – Republican primary,Total,,,132755,100.0,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 7 – Democratic primary,Winning,Tiffany Perkinz,Democratic,40253,31.3,True,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 7 – Democratic primary,Winning,Debra Ambriose,Democratic,33662,26.2,True,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 7 – Democratic primary,Candidate,Janell Burse,Democratic,22443,17.5,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 7 – Democratic primary,Candidate,Ben Estrada,Democratic,19998,15.6,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 7 – Democratic primary,Candidate,Adam Khan,Democratic,12197,9.5,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 7 – Democratic primary,Total,,,128553,100.0,False,False,2026 Texas State Board of Education election
 2026,Texas,TX,state board of education,District 7 – Democratic primary runoff,Winning,Tiffany Perkinz,Democratic,21304,50.7,True,False,2026 Texas State Board of Education election
 2026,Texas,TX,state board of education,District 7 – Democratic primary runoff,Candidate,Debra Ambriose,Democratic,20733,49.3,False,False,2026 Texas State Board of Education election
 2026,Texas,TX,state board of education,District 7 – Democratic primary runoff,Total,,,42037,100.0,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 8 – Republican primary,Winning,Audrey Young,Republican,77643,69.3,True,True,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 8 – Republican primary,Candidate,George Vachris,Republican,34443,30.7,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 8 – Republican primary,Total,,,112086,100.0,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 8 – Democratic primary,Winning,Dana Van De Walker,Democratic,72868,71.9,True,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 8 – Democratic primary,Candidate,Shahzeb Meghani,Democratic,30084,29.1,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 8 – Democratic primary,Total,,,102952,100.0,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 9 – Republican primary,Winning,Kason Huddleston,Republican,97567,58.4,True,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 9 – Republican primary,Candidate,Rachel Hogue,Republican,44736,26.8,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 9 – Republican primary,Candidate,Stephen Yearout,Republican,24731,14.8,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 9 – Republican primary,Total,,,167034,100.0,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 9 – Democratic primary,Winning,Ericka Ledford,Democratic,109807,100.0,True,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 9 – Democratic primary,Total,,,109807,100.0,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 13 – Democratic primary,Winning,Tiffany Clark,Democratic,135286,71.2,True,True,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 13 – Democratic primary,Candidate,Kimberly Boswell,Democratic,54699,28.8,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 8 – Republican primary,Winning,Audrey Young,Republican,77880,69.3,True,True,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 8 – Republican primary,Candidate,George Vachris,Republican,34533,30.7,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 8 – Republican primary,Total,,,112413,100.0,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 8 – Democratic primary,Winning,Dana Van De Walker,Democratic,73111,70.8,True,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 8 – Democratic primary,Candidate,Shahzeb Meghani,Democratic,30157,29.2,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 8 – Democratic primary,Total,,,103268,100.0,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 9 – Republican primary,Winning,Kason Huddleston,Republican,97769,58.4,True,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 9 – Republican primary,Candidate,Rachel Hogue,Republican,44829,26.8,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 9 – Republican primary,Candidate,Stephen Yearout,Republican,24787,14.8,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 9 – Republican primary,Total,,,167385,100.0,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 9 – Democratic primary,Winning,Ericka Ledford,Democratic,110085,100.0,True,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 9 – Democratic primary,Total,,,110085,100.0,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 13 – Democratic primary,Winning,Tiffany Clark,Democratic,135603,71.2,True,True,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 13 – Democratic primary,Candidate,Kimberly Boswell,Democratic,54841,28.8,False,False,2026 Texas State Board of Education election
 2026,Texas,TX,state board of education,District 13 – Democratic primary,Total,,,189985,100.0,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 13 – Republican primary,Winning,April Williams Moore,Republican,32354,100.0,True,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 13 – Republican primary,Total,,,32354,100.0,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 14 – Republican primary,Winning,Mindy Bumgarner,Republican,153047,100.0,True,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 14 – Republican primary,Total,,,153047,100.0,False,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 14 – Democratic primary,Winning,Amy Taylor,Democratic,114185,100.0,True,False,2026 Texas State Board of Education election
-2026,Texas,TX,state board of education,District 14 – Democratic primary,Total,,,114185,100.0,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 13 – Republican primary,Winning,April Williams Moore,Republican,32455,100.0,True,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 13 – Republican primary,Total,,,32455,100.0,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 14 – Republican primary,Winning,Mindy Bumgarner,Republican,153900,100.0,True,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 14 – Republican primary,Total,,,153900,100.0,False,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 14 – Democratic primary,Winning,Amy Taylor,Democratic,114498,100.0,True,False,2026 Texas State Board of Education election
+2026,Texas,TX,state board of education,District 14 – Democratic primary,Total,,,114498,100.0,False,False,2026 Texas State Board of Education election
 2026,Texas,TX,judicial,Republican primary,Winning,Jimmy Blacklock,Republican,1755485,100.0,True,True,2026 Texas Supreme Court election
 2026,Texas,TX,judicial,Republican primary,Total,,,1755485,100.0,False,False,2026 Texas Supreme Court election
 2026,Texas,TX,judicial,Democratic primary,Winning,Maggie Ellis,Democratic,1570349,76.83,True,False,2026 Texas Supreme Court election
