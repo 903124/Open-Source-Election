@@ -8350,8 +8350,8 @@ year,state,state_code,office,election,row_type,candidate,party,votes,percentage,
 2026,Guam,GU,governor,Democratic primary results,Candidate,Joe S. San Agustin,Democratic,1050,7.78,False,False,2026 Guam gubernatorial election
 2026,Guam,GU,governor,Democratic primary results,Write-in,,,9,0.07,False,False,2026 Guam gubernatorial election
 2026,Guam,GU,governor,Democratic primary results,Total,,,13499,100.0,False,False,2026 Guam gubernatorial election
-2026,Guam,GU,governor,Republican primary results,Winning,Vicente Ada,Republican,5179,60.51,True,False,2026 Guam gubernatorial election
-2026,Guam,GU,governor,Republican primary results,Candidate,Frank F. Blas Jr.,Republican,3367,39.34,False,False,2026 Guam gubernatorial election
+2026,Guam,GU,governor,Republican primary results,Winning,Vicente Ada,Republican Party (guam),5179,60.51,True,False,2026 Guam gubernatorial election
+2026,Guam,GU,governor,Republican primary results,Candidate,Frank F. Blas Jr.,Republican Party (guam),3367,39.34,False,False,2026 Guam gubernatorial election
 2026,Guam,GU,governor,Republican primary results,Write-in,,,13,0.15,False,False,2026 Guam gubernatorial election
 2026,Guam,GU,governor,Republican primary results,Total,,,8559,100.0,False,False,2026 Guam gubernatorial election
 2026,Hawaii,HI,governor,Democratic primary results,Winning,Josh Green,Democratic,184289,88.51,True,True,2026 Hawaii gubernatorial election
