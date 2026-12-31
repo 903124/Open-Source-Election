@@ -57682,7 +57682,7 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2018,house,New York,NY,27,285178,Larry Piegza,Reform,5973,2.1,False,False,False
 2018,house,New York,NY,27,285178,Nate McMurray,Democratic,139059,48.8,False,False,False
 2018,house,New York,NY,3,266970,Dan DeBono,Republican,109514,41.0,False,False,False
-2018,house,New York,NY,3,266970,Thomas Suozzi,Democratic,,59.0,True,True,False
+2018,house,New York,NY,3,266970,Tom Suozzi,Democratic,157456,59.0,True,True,False
 2018,house,New York,NY,4,260106,Ameer Benno,Republican,100571,38.7,False,False,False
 2018,house,New York,NY,4,260106,Kathleen Rice,Democratic,159535,61.3,True,True,False
 2018,house,New York,NY,5,160500,Gregory Meeks,Democratic,160500,100.0,True,True,False
@@ -57971,7 +57971,7 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2018,house,Texas,TX,30,183174,Shawn Jones,Libertarian,16390,8.9,False,False,False
 2018,house,Texas,TX,31,286007,Jason Hope,Libertarian,4965,1.7,False,False,False
 2018,house,Texas,TX,31,286007,John Carter,Republican,144680,50.6,True,False,False
-2018,house,Texas,TX,31,286007,MJ Hegar,Democratic,,47.7,False,False,False
+2018,house,Texas,TX,31,286007,M. J. Hegar,Democratic,,47.7,False,False,False
 2018,house,Texas,TX,32,275620,Colin Allred,Democratic,144067,52.3,True,False,False
 2018,house,Texas,TX,32,275620,Melina Baker,Libertarian,5452,2.0,False,False,False
 2018,house,Texas,TX,32,275620,Pete Sessions,Republican,126101,45.8,False,True,False
@@ -58294,7 +58294,7 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2020,house,Connecticut,CT,5,349524,Bruce Walczak,Independent,5052,1.4,False,False,False
 2020,house,Connecticut,CT,5,349524,David Sullivan,Republican,,43.5,False,False,False
 2020,house,Connecticut,CT,5,349524,Jahana Hayes,Democratic,192484,55.1,True,True,False
-2020,house,Delaware,DE,AL,488270,Catherine Purcell,Independent,,1.4,False,False,False
+2020,house,Delaware,DE,AL,488270,Catherine Purcell,Independent Party of Delaware,,1.4,False,False,False
 2020,house,Delaware,DE,AL,488270,David Rogers,Libertarian,,0.8,False,False,False
 2020,house,Delaware,DE,AL,488270,Lee Murphy,Republican,196392,40.2,False,False,False
 2020,house,Delaware,DE,AL,488270,Lisa Blunt Rochester,Democratic,281382,57.6,True,True,False
@@ -58748,7 +58748,7 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2020,house,New Mexico,NM,2,264946,Xochitl Torres Small,Democratic,122546,46.3,False,True,False
 2020,house,New Mexico,NM,2,264946,Yvette Herrell,Republican,142283,53.7,True,False,False
 2020,house,New Mexico,NM,3,317448,Alexis Johnson,Republican,131166,41.3,False,False,True
-2020,house,New Mexico,NM,3,317448,Teresa Leger Fernandez,Democratic,186282,58.7,True,False,True
+2020,house,New Mexico,NM,3,317448,Teresa Leger Fernández,Democratic,,58.7,True,False,True
 2020,house,New York,NY,1,375009,Lee Zeldin,Republican,205715,54.9,True,True,False
 2020,house,New York,NY,1,375009,Nancy Goroff,Democratic,169294,45.1,False,False,False
 2020,house,New York,NY,10,276569,Cathy Bernstein,Republican,66889,24.2,False,False,False
@@ -58808,7 +58808,7 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2020,house,New York,NY,27,383211,Nate McMurray,Democratic,149449,39.0,False,False,False
 2020,house,New York,NY,3,372642,George Santos,Republican,161931,43.4,False,False,False
 2020,house,New York,NY,3,372642,Howard Rabin,Libertarian,2156,0.5,False,False,False
-2020,house,New York,NY,3,372642,Thomas Suozzi,Democratic,,55.9,True,True,False
+2020,house,New York,NY,3,372642,Tom Suozzi,Democratic,208555,55.9,True,True,False
 2020,house,New York,NY,4,355793,Douglas Tuman,Republican,153007,43.0,False,False,False
 2020,house,New York,NY,4,355793,Joseph Naham,Green,,0.9,False,False,False
 2020,house,New York,NY,4,355793,Kathleen Rice,Democratic,199762,56.1,True,True,False

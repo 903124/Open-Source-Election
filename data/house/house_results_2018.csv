@@ -650,7 +650,7 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2018,house,New York,NY,1,270006,Kate Browning,Women's Equality,2988,1.1,False,False,False
 2018,house,New York,NY,2,241152,Peter King,Republican,,53.1,True,True,False
 2018,house,New York,NY,2,241152,Liuba Grechen Shirley,Democratic,113074,46.9,False,False,False
-2018,house,New York,NY,3,266970,Thomas Suozzi,Democratic,,59.0,True,True,False
+2018,house,New York,NY,3,266970,Tom Suozzi,Democratic,157456,59.0,True,True,False
 2018,house,New York,NY,3,266970,Dan DeBono,Republican,109514,41.0,False,False,False
 2018,house,New York,NY,4,260106,Kathleen Rice,Democratic,159535,61.3,True,True,False
 2018,house,New York,NY,4,260106,Ameer Benno,Republican,100571,38.7,False,False,False
@@ -997,7 +997,7 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2018,house,Texas,TX,30,183174,Eddie Bernice Johnson,Democratic,166784,91.1,True,True,False
 2018,house,Texas,TX,30,183174,Shawn Jones,Libertarian,16390,8.9,False,False,False
 2018,house,Texas,TX,31,286007,John Carter,Republican,144680,50.6,True,False,False
-2018,house,Texas,TX,31,286007,MJ Hegar,Democratic,,47.7,False,False,False
+2018,house,Texas,TX,31,286007,M. J. Hegar,Democratic,,47.7,False,False,False
 2018,house,Texas,TX,31,286007,Jason Hope,Libertarian,4965,1.7,False,False,False
 2018,house,Texas,TX,32,275620,Colin Allred,Democratic,144067,52.3,True,False,False
 2018,house,Texas,TX,32,275620,Pete Sessions,Republican,126101,45.8,False,True,False
