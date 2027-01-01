@@ -863,7 +863,7 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Connecticut,CT,State House,70,general,Seth Bronko,Republican,3847.0,52.4,True,True
 2026,Connecticut,CT,State House,70,general,Jeff Litke,Democratic,3489.0,47.6,False,False
 2026,Connecticut,CT,State House,71,general,William Pizzuto,Republican,4049.0,52.7,True,True
-2026,Connecticut,CT,State House,71,general,Stephen Farrucci III,Democratic,3634.0,47.3,False,False
+2026,Connecticut,CT,State House,71,general,Stephen Ferrucci III,Democratic,3634.0,47.3,False,False
 2026,Connecticut,CT,State House,72,general,Larry Butler,Democratic,2730.0,100.0,True,True
 2026,Connecticut,CT,State House,73,general,Ronald Napoli Jr.,Democratic,3907.0,71.0,True,False
 2026,Connecticut,CT,State House,73,general,Terence Lott Sr.,Republican,1599.0,29.0,False,False
@@ -987,16 +987,16 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Connecticut,CT,State House,139,general,Mark Adams,Independent,,,False,False
 2026,Connecticut,CT,State House,140,general,Travis Simms,Democratic,3916.0,82.3,True,True
 2026,Connecticut,CT,State House,140,general,Enrique Santiago,Republican,844.0,17.7,False,False
-2026,Connecticut,CT,State House,141,general,Tracy Marra,Republican,6321.0,100.0,True,True
-2026,Connecticut,CT,State House,141,general,Erika Procaccini,Democratic,6321.0,100.0,False,False
+2026,Connecticut,CT,State House,141,general,Tracy Marra,Republican,6321.0,100.0,False,True
+2026,Connecticut,CT,State House,141,general,Erika Procaccini,Democratic,6321.0,100.0,True,False
 2026,Connecticut,CT,State House,142,general,Lucy Dathan,Democratic,6167.0,67.8,True,True
 2026,Connecticut,CT,State House,142,general,Donald Mastronardi,Republican,2926.0,32.2,False,False
 2026,Connecticut,CT,State House,143,general,Dominique Johnson,Democratic,6327.0,66.4,True,True
 2026,Connecticut,CT,State House,143,general,Greg Helms,Republican,3205.0,33.6,False,False
 2026,Connecticut,CT,State House,144,general,Hubert Delany,Democratic,5175.0,71.3,True,True
 2026,Connecticut,CT,State House,144,general,Layne Rodney,Republican,2082.0,28.7,False,False
-2026,Connecticut,CT,State House,145,general,Corey Paris,Democratic,3815.0,100.0,True,True
-2026,Connecticut,CT,State House,145,general,Andrew Krill,Republican,3815.0,100.0,False,False
+2026,Connecticut,CT,State House,145,general,Corey Paris,Democratic,3815.0,100.0,False,True
+2026,Connecticut,CT,State House,145,general,Andrew Krill,Republican,3815.0,100.0,True,False
 2026,Connecticut,CT,State House,146,general,Eilish Collins Main,Democratic,4973.0,100.0,True,True
 2026,Connecticut,CT,State House,147,general,Matt Blumenthal,Democratic,6126.0,100.0,False,True
 2026,Connecticut,CT,State House,147,general,Carola Cammann,Republican,6126.0,100.0,True,False
@@ -5949,9 +5949,9 @@ year,state,state_code,chamber,district,race,candidate,party,votes,percentage,win
 2026,Texas,TX,State House,59,general,Andrew Turner,Democratic,16650,25.33,False,False
 2026,Texas,TX,State House,60,general,Mike Olcott,Republican,69534,78.77,True,True
 2026,Texas,TX,State House,60,general,Krissy Guess,Democratic,18745,21.23,False,False
-2026,Texas,TX,State House,61,general,Keresa Richardson,Republican,44935,49.072,True,True
-2026,Texas,TX,State House,61,general,Brittany Black,Democratic,44930,49.066,False,False
-2026,Texas,TX,State House,61,general,Anissa Chilmeran,Green,1705,1.862,False,False
+2026,Texas,TX,State House,61,general,Keresa Richardson,Republican,89871,49.073,True,True
+2026,Texas,TX,State House,61,general,Brittany Black,Democratic,89859,49.066,False,False
+2026,Texas,TX,State House,61,general,Anissa Chilmeran,Green,3409,1.862,False,False
 2026,Texas,TX,State House,62,general,Shelley Luther,Republican,52907,73.49,True,True
 2026,Texas,TX,State House,62,general,Catherine Thorne,Democratic,19083,26.51,False,False
 2026,Texas,TX,State House,63,general,Denise Wooten,Democratic,37477,51.08,True,False
