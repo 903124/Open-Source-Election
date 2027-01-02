@@ -61434,8 +61434,8 @@ year,level,state,state_code,district,total_votes,candidate,party,votes,percentag
 2025,house,Virginia,VA,11,151180,,,287,0.19,False,False,True
 2026,house,Alabama,AL,1,233581,Clyde Jones Jr.,Democratic,,41.0,False,False,True
 2026,house,Alabama,AL,1,233581,Jerry Carl,Republican,137025,58.9,True,False,True
-2026,house,Alabama,AL,2,232370,Rhett Marques,Republican,107209,46.1,False,False,False
-2026,house,Alabama,AL,2,232370,Shomari Figures,Democratic,124822,53.7,True,False,False
+2026,house,Alabama,AL,2,232370,Rhett Marques,Republican,107209,46.1,False,False,True
+2026,house,Alabama,AL,2,232370,Shomari Figures,Democratic,124822,53.7,True,False,True
 2026,house,Alabama,AL,3,222394,Lee McInnis,Democratic,80124,36.0,False,False,False
 2026,house,Alabama,AL,3,222394,Mike Rogers,Republican,141964,63.8,True,False,False
 2026,house,Alabama,AL,4,214214,Amanda Pusczek,Democratic,53740,25.1,False,False,False
